@@ -1,0 +1,21 @@
+test,p,p_holm
+E8 L1 layer 18: clipping raises the cut code under z,3.230981506909271e-12,4.8464722603639064e-11
+E8 L1 layer 18: the cut code is ahead of the full code under z,1.5670109524204556e-20,2.9773208095988657e-19
+E8 L1 layer 24: clipping raises the cut code under z,1.5535957242568204e-10,2.0196744415338665e-09
+E8 L1 layer 24: the cut code is ahead of the full code under z,2.4422670374772693e-16,4.396080667459085e-15
+E8 L1 layer 30: clipping raises the cut code under z,2.378889919863532e-11,3.330445887808945e-10
+E8 L1 layer 30: the cut code is ahead of the full code under z,2.117582368135751e-22,4.235164736271502e-21
+"E9 ESMC-6B block 20: clipping raises the topk code under z, positions held out",0.004626293921895512,0.027757763531373075
+"E9 ESMC-6B block 20: clipping raises the preact code under z, positions held out",0.0009142745821630902,0.007314196657304721
+"E9 ESMC-6B block 40: clipping raises the topk code under z, positions held out",0.241644723140752,0.241644723140752
+"E9 ESMC-6B block 40: clipping raises the preact code under z, positions held out",0.0009142745821630902,0.007314196657304721
+"E9 ESMC-6B block 60: clipping raises the topk code under z, positions held out",0.004626293921895512,0.027757763531373075
+"E9 ESMC-6B block 60: clipping raises the preact code under z, positions held out",1.6913617102985627e-05,0.00020296340523582752
+"E9 ESMC-6B block 70: clipping raises the topk code under z, positions held out",0.034415913668175036,0.1032477410045251
+"E9 ESMC-6B block 70: clipping raises the preact code under z, positions held out",3.947260651543665e-14,6.71034310762423e-13
+"E9 InterProt layer 16: clipping raises the topk code under z, positions held out",0.00014163707253552724,0.0012747336528197452
+"E9 InterProt layer 16: clipping raises the preact code under z, positions held out",5.0622659111780655e-05,0.0005568492502295872
+"E9 InterProt layer 24: clipping raises the topk code under z, positions held out",0.10064367752023572,0.20128735504047143
+"E9 InterProt layer 24: clipping raises the preact code under z, positions held out",5.0622659111780655e-05,0.0005568492502295872
+"E9 InterProt layer 32: clipping raises the topk code under z, positions held out",0.009542211425865477,0.03816884570346191
+"E9 InterProt layer 32: clipping raises the preact code under z, positions held out",3.947260651543665e-14,6.71034310762423e-13

@@ -1,0 +1,5 @@
+assay,rep,conv,r2,spearman
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,dense,z,0.38202619242562597,0.6251796660546061
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,dense,center,0.38746014696073483,0.62742564092651
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,sae,z,0.376283789511885,0.6366185226295134
+P53_HUMAN_Giacomelli_2018_Null_Etoposide,sae,center,0.3784666708867658,0.6248663428361262

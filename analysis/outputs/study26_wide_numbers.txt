@@ -1,0 +1,365 @@
+== E10 (study26_wide): per-residue secondary structure, ESM-2 650M layer 24; runs 15 (seeds [0, 1, 2], sizes [10, 30, 100, 300, 1000]); grid of C 1e-08 to 100, 11 values
+  training proteins 10: training residues 2,266 to 2,780
+  training proteins 30: training residues 6,778 to 7,446
+  training proteins 100: training residues 22,126 to 25,789
+  training proteins 300: training residues 69,512 to 72,828
+  training proteins 1000: training residues 237,007 to 239,913
+  test proteins 509, test residues 83,427; share of the largest class is printed by the check
+
+== Convergence of the fits (largest absolute gradient of the objective divided by C n)
+  rows 2640, of which 1980 are fits of their own (the clipped arm re-evaluates the z-scored fit)
+  all fits: 1980; gradient at most 1e-4 in 98.2%, at most 1e-3 in 100.0%; iteration limit reached in 0.6%; largest gradient 5.9e-04
+  fits at the selected C: 180; gradient at most 1e-4 in 99.4%, at most 1e-3 in 100.0%; iteration limit reached in 0.0%; largest gradient 1.3e-04
+  fits at C = 1: 180; gradient at most 1e-4 in 98.3%, at most 1e-3 in 100.0%; iteration limit reached in 0.0%; largest gradient 1.7e-04
+
+== Selected C (fits at the smallest validation log-loss), counts over the three draws
+  dense   none    n=10: 0.0001,1e-05,0.0001  n=30: 1e-05,1e-05,1e-05  n=100: 1e-05,1e-05,1e-05  n=300: 1e-05,1e-05,1e-05  n=1000: 1e-05,1e-05,1e-05
+  dense   z       n=10: 0.001,0.001,0.001  n=30: 0.001,0.001,0.001  n=100: 0.001,0.001,0.001  n=300: 0.001,0.001,0.001  n=1000: 0.001,0.001,0.001
+  dense   zclip   n=10: 0.001,0.001,0.001  n=30: 0.001,0.001,0.001  n=100: 0.001,0.001,0.001  n=300: 0.001,0.001,0.001  n=1000: 0.001,0.001,0.001
+  dense   maxabs  n=10: 0.01,0.01,0.01  n=30: 0.01,0.01,0.01  n=100: 0.01,0.01,0.01  n=300: 0.01,0.01,0.01  n=1000: 0.01,0.01,0.01
+  l1      none    n=10: 1,1,1  n=30: 1,1,1  n=100: 1,1,1  n=300: 1,1,1  n=1000: 1,0.1,1
+  l1      z       n=10: 1e-08,1e-08,1e-07  n=30: 1e-06,1e-06,1e-06  n=100: 1e-05,1e-05,1e-05  n=300: 1e-05,1e-05,1e-05  n=1000: 1e-05,1e-05,1e-05
+  l1      zclip   n=10: 0.001,0.0001,0.001  n=30: 0.0001,0.0001,0.0001  n=100: 0.0001,0.0001,0.0001  n=300: 0.0001,0.0001,0.0001  n=1000: 0.0001,0.0001,0.0001
+  l1      maxabs  n=10: 1e-05,0.0001,0.001  n=30: 0.01,0.01,0.01  n=100: 0.1,0.1,0.1  n=300: 0.1,0.1,0.1  n=1000: 0.1,0.1,0.1
+  topk    none    n=10: 0.001,0.001,0.01  n=30: 0.001,0.001,0.001  n=100: 0.001,0.001,0.001  n=300: 0.001,0.001,0.001  n=1000: 0.001,0.0001,0.001
+  topk    z       n=10: 0.0001,0.0001,0.0001  n=30: 0.0001,0.0001,0.0001  n=100: 0.0001,0.0001,0.0001  n=300: 0.0001,0.0001,0.0001  n=1000: 0.0001,0.0001,0.0001
+  topk    zclip   n=10: 0.001,0.001,0.001  n=30: 0.001,0.001,0.001  n=100: 0.0001,0.0001,0.0001  n=300: 0.0001,0.0001,0.0001  n=1000: 0.0001,0.0001,0.0001
+  topk    maxabs  n=10: 0.1,0.1,0.1  n=30: 0.1,0.1,0.1  n=100: 0.1,0.1,0.1  n=300: 0.1,0.1,0.1  n=1000: 0.1,0.1,0.1
+  preact  none    n=10: 0.01,0.001,0.01  n=30: 0.001,0.001,0.001  n=100: 0.001,0.001,0.001  n=300: 0.001,0.001,0.001  n=1000: 0.001,0.0001,0.0001
+  preact  z       n=10: 0.0001,0.001,0.001  n=30: 0.0001,0.0001,0.0001  n=100: 0.0001,0.0001,0.0001  n=300: 0.0001,0.0001,0.0001  n=1000: 0.0001,0.0001,0.0001
+  preact  zclip   n=10: 0.001,0.001,0.001  n=30: 0.001,0.001,0.001  n=100: 0.0001,0.0001,0.0001  n=300: 0.0001,0.0001,0.0001  n=1000: 0.0001,0.0001,0.0001
+  preact  maxabs  n=10: 0.1,0.1,0.1  n=30: 0.1,0.1,0.1  n=100: 0.1,0.1,0.1  n=300: 0.1,0.1,0.1  n=1000: 0.1,0.1,0.1
+  selected C at an end of the grid: 2 of 240 (2 at the smallest, 0 at the largest)
+
+== CB513 accuracy, C selected, mean over three draws
+-- 10 training proteins
+  dense input                none 0.6904  z 0.7057  zclip 0.7059  maxabs 0.7037
+  InterPLM L1 code           none 0.6877  z 0.4010  zclip 0.6467  maxabs 0.4283
+  InterProt Top-k code       none 0.7229  z 0.6412  zclip 0.6526  maxabs 0.6578
+  InterProt pre-Top-k code   none 0.7200  z 0.6532  zclip 0.6715  maxabs 0.6494
+  dense input: z - none +0.0153 [+0.0133, +0.0174]; clipped - z +0.0002 [-0.0000, +0.0003]; clipped - none +0.0155 [+0.0134, +0.0175]; max-abs - none +0.0133 [+0.0108, +0.0158]
+  InterPLM L1 code: z - none -0.2867 [-0.2937, -0.2799]; clipped - z +0.2457 [+0.2375, +0.2542]; clipped - none -0.0410 [-0.0461, -0.0358]; max-abs - none -0.2594 [-0.2678, -0.2511]
+  InterProt Top-k code: z - none -0.0817 [-0.0875, -0.0761]; clipped - z +0.0114 [+0.0076, +0.0154]; clipped - none -0.0703 [-0.0748, -0.0658]; max-abs - none -0.0651 [-0.0691, -0.0610]
+  InterProt pre-Top-k code: z - none -0.0667 [-0.0718, -0.0618]; clipped - z +0.0182 [+0.0151, +0.0215]; clipped - none -0.0485 [-0.0522, -0.0448]; max-abs - none -0.0706 [-0.0753, -0.0661]
+  under none: dense - l1 +0.0027 [-0.0023, +0.0077]; dense - topk -0.0325 [-0.0364, -0.0286]; dense - preact -0.0296 [-0.0331, -0.0260]
+  under z: dense - l1 +0.3047 [+0.2963, +0.3132]; dense - topk +0.0645 [+0.0589, +0.0701]; dense - preact +0.0525 [+0.0472, +0.0578]
+  under zclip: dense - l1 +0.0591 [+0.0542, +0.0641]; dense - topk +0.0532 [+0.0483, +0.0581]; dense - preact +0.0344 [+0.0302, +0.0387]
+  under maxabs: dense - l1 +0.2754 [+0.2653, +0.2854]; dense - topk +0.0459 [+0.0410, +0.0507]; dense - preact +0.0543 [+0.0493, +0.0594]
+-- 30 training proteins
+  dense input                none 0.7402  z 0.7374  zclip 0.7374  maxabs 0.7401
+  InterPLM L1 code           none 0.7363  z 0.4376  zclip 0.7003  maxabs 0.6462
+  InterProt Top-k code       none 0.7521  z 0.7125  zclip 0.6966  maxabs 0.7058
+  InterProt pre-Top-k code   none 0.7571  z 0.7260  zclip 0.7140  maxabs 0.7070
+  dense input: z - none -0.0028 [-0.0047, -0.0008]; clipped - z +0.0000 [-0.0001, +0.0001]; clipped - none -0.0028 [-0.0047, -0.0007]; max-abs - none -0.0000 [-0.0016, +0.0016]
+  InterPLM L1 code: z - none -0.2987 [-0.3091, -0.2883]; clipped - z +0.2628 [+0.2517, +0.2740]; clipped - none -0.0360 [-0.0404, -0.0314]; max-abs - none -0.0901 [-0.0954, -0.0845]
+  InterProt Top-k code: z - none -0.0396 [-0.0436, -0.0356]; clipped - z -0.0159 [-0.0187, -0.0129]; clipped - none -0.0554 [-0.0595, -0.0514]; max-abs - none -0.0463 [-0.0499, -0.0428]
+  InterProt pre-Top-k code: z - none -0.0311 [-0.0341, -0.0280]; clipped - z -0.0120 [-0.0149, -0.0090]; clipped - none -0.0431 [-0.0465, -0.0395]; max-abs - none -0.0501 [-0.0538, -0.0464]
+  under none: dense - l1 +0.0039 [-0.0005, +0.0083]; dense - topk -0.0119 [-0.0157, -0.0083]; dense - preact -0.0169 [-0.0205, -0.0134]
+  under z: dense - l1 +0.2998 [+0.2894, +0.3101]; dense - topk +0.0249 [+0.0204, +0.0293]; dense - preact +0.0114 [+0.0076, +0.0152]
+  under zclip: dense - l1 +0.0371 [+0.0321, +0.0418]; dense - topk +0.0408 [+0.0360, +0.0453]; dense - preact +0.0234 [+0.0191, +0.0276]
+  under maxabs: dense - l1 +0.0939 [+0.0886, +0.0993]; dense - topk +0.0344 [+0.0299, +0.0387]; dense - preact +0.0332 [+0.0287, +0.0376]
+-- 100 training proteins
+  dense input                none 0.7708  z 0.7613  zclip 0.7612  maxabs 0.7723
+  InterPLM L1 code           none 0.7593  z 0.7071  zclip 0.7383  maxabs 0.7182
+  InterProt Top-k code       none 0.7672  z 0.7524  zclip 0.7576  maxabs 0.7421
+  InterProt pre-Top-k code   none 0.7712  z 0.7608  zclip 0.7644  maxabs 0.7424
+  dense input: z - none -0.0095 [-0.0109, -0.0082]; clipped - z -0.0000 [-0.0001, +0.0000]; clipped - none -0.0095 [-0.0109, -0.0082]; max-abs - none +0.0015 [+0.0008, +0.0022]
+  InterPLM L1 code: z - none -0.0522 [-0.0582, -0.0461]; clipped - z +0.0313 [+0.0266, +0.0360]; clipped - none -0.0209 [-0.0240, -0.0178]; max-abs - none -0.0411 [-0.0457, -0.0366]
+  InterProt Top-k code: z - none -0.0148 [-0.0173, -0.0123]; clipped - z +0.0051 [+0.0040, +0.0064]; clipped - none -0.0097 [-0.0119, -0.0075]; max-abs - none -0.0251 [-0.0278, -0.0226]
+  InterProt pre-Top-k code: z - none -0.0105 [-0.0129, -0.0081]; clipped - z +0.0037 [+0.0026, +0.0048]; clipped - none -0.0068 [-0.0091, -0.0046]; max-abs - none -0.0288 [-0.0322, -0.0256]
+  under none: dense - l1 +0.0115 [+0.0081, +0.0150]; dense - topk +0.0036 [+0.0009, +0.0063]; dense - preact -0.0004 [-0.0028, +0.0020]
+  under z: dense - l1 +0.0542 [+0.0478, +0.0605]; dense - topk +0.0088 [+0.0053, +0.0124]; dense - preact +0.0005 [-0.0027, +0.0037]
+  under zclip: dense - l1 +0.0229 [+0.0190, +0.0267]; dense - topk +0.0037 [+0.0003, +0.0070]; dense - preact -0.0032 [-0.0063, -0.0001]
+  under maxabs: dense - l1 +0.0541 [+0.0490, +0.0592]; dense - topk +0.0302 [+0.0264, +0.0341]; dense - preact +0.0299 [+0.0256, +0.0344]
+-- 300 training proteins
+  dense input                none 0.7822  z 0.7777  zclip 0.7777  maxabs 0.7838
+  InterPLM L1 code           none 0.7686  z 0.7479  zclip 0.7549  maxabs 0.7462
+  InterProt Top-k code       none 0.7728  z 0.7679  zclip 0.7695  maxabs 0.7650
+  InterProt pre-Top-k code   none 0.7774  z 0.7741  zclip 0.7753  maxabs 0.7667
+  dense input: z - none -0.0045 [-0.0052, -0.0037]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none -0.0045 [-0.0052, -0.0037]; max-abs - none +0.0016 [+0.0011, +0.0022]
+  InterPLM L1 code: z - none -0.0207 [-0.0249, -0.0166]; clipped - z +0.0070 [+0.0038, +0.0102]; clipped - none -0.0138 [-0.0161, -0.0113]; max-abs - none -0.0224 [-0.0260, -0.0188]
+  InterProt Top-k code: z - none -0.0049 [-0.0065, -0.0033]; clipped - z +0.0016 [+0.0009, +0.0023]; clipped - none -0.0034 [-0.0051, -0.0016]; max-abs - none -0.0079 [-0.0091, -0.0066]
+  InterProt pre-Top-k code: z - none -0.0033 [-0.0049, -0.0018]; clipped - z +0.0012 [+0.0006, +0.0019]; clipped - none -0.0021 [-0.0037, -0.0006]; max-abs - none -0.0108 [-0.0124, -0.0092]
+  under none: dense - l1 +0.0135 [+0.0102, +0.0169]; dense - topk +0.0093 [+0.0067, +0.0121]; dense - preact +0.0047 [+0.0026, +0.0069]
+  under z: dense - l1 +0.0298 [+0.0252, +0.0346]; dense - topk +0.0098 [+0.0072, +0.0126]; dense - preact +0.0036 [+0.0012, +0.0061]
+  under zclip: dense - l1 +0.0229 [+0.0192, +0.0265]; dense - topk +0.0082 [+0.0055, +0.0110]; dense - preact +0.0024 [-0.0000, +0.0048]
+  under maxabs: dense - l1 +0.0376 [+0.0326, +0.0426]; dense - topk +0.0188 [+0.0161, +0.0217]; dense - preact +0.0171 [+0.0144, +0.0201]
+-- 1000 training proteins
+  dense input                none 0.7900  z 0.7892  zclip 0.7892  maxabs 0.7909
+  InterPLM L1 code           none 0.7806  z 0.7753  zclip 0.7719  maxabs 0.7741
+  InterProt Top-k code       none 0.7816  z 0.7773  zclip 0.7778  maxabs 0.7779
+  InterProt pre-Top-k code   none 0.7876  z 0.7832  zclip 0.7835  maxabs 0.7827
+  dense input: z - none -0.0008 [-0.0012, -0.0005]; clipped - z +0.0000 [+0.0000, +0.0000]; clipped - none -0.0008 [-0.0012, -0.0005]; max-abs - none +0.0009 [+0.0005, +0.0014]
+  InterPLM L1 code: z - none -0.0053 [-0.0080, -0.0027]; clipped - z -0.0034 [-0.0061, -0.0006]; clipped - none -0.0087 [-0.0107, -0.0068]; max-abs - none -0.0065 [-0.0089, -0.0042]
+  InterProt Top-k code: z - none -0.0044 [-0.0055, -0.0032]; clipped - z +0.0006 [+0.0003, +0.0009]; clipped - none -0.0038 [-0.0050, -0.0027]; max-abs - none -0.0037 [-0.0048, -0.0027]
+  InterProt pre-Top-k code: z - none -0.0045 [-0.0058, -0.0032]; clipped - z +0.0004 [+0.0002, +0.0006]; clipped - none -0.0041 [-0.0055, -0.0028]; max-abs - none -0.0049 [-0.0063, -0.0036]
+  under none: dense - l1 +0.0094 [+0.0064, +0.0123]; dense - topk +0.0083 [+0.0057, +0.0110]; dense - preact +0.0023 [+0.0001, +0.0046]
+  under z: dense - l1 +0.0138 [+0.0103, +0.0175]; dense - topk +0.0119 [+0.0090, +0.0147]; dense - preact +0.0060 [+0.0038, +0.0082]
+  under zclip: dense - l1 +0.0173 [+0.0140, +0.0206]; dense - topk +0.0113 [+0.0085, +0.0142]; dense - preact +0.0056 [+0.0034, +0.0079]
+  under maxabs: dense - l1 +0.0169 [+0.0136, +0.0202]; dense - topk +0.0130 [+0.0104, +0.0158]; dense - preact +0.0082 [+0.0060, +0.0104]
+
+== CB513 log-loss, C selected, mean over three draws
+-- 10 training proteins
+  dense input                none 0.7679  z 0.7349  zclip 0.7351  maxabs 0.7608
+  InterPLM L1 code           none 0.7726  z 1.0745  zclip 0.8371  maxabs 1.0681
+  InterProt Top-k code       none 0.7029  z 0.8686  zclip 0.8027  maxabs 0.8011
+  InterProt pre-Top-k code   none 0.6952  z 0.8369  zclip 0.7664  maxabs 0.8170
+  dense input: z - none -0.0329 [-0.0385, -0.0279]; clipped - z +0.0001 [+0.0000, +0.0002]; clipped - none -0.0328 [-0.0384, -0.0278]; max-abs - none -0.0070 [-0.0134, -0.0010]
+  InterPLM L1 code: z - none +0.3019 [+0.2935, +0.3105]; clipped - z -0.2375 [-0.2500, -0.2249]; clipped - none +0.0645 [+0.0568, +0.0721]; max-abs - none +0.2955 [+0.2868, +0.3044]
+  InterProt Top-k code: z - none +0.1657 [+0.1576, +0.1738]; clipped - z -0.0659 [-0.0735, -0.0584]; clipped - none +0.0998 [+0.0928, +0.1068]; max-abs - none +0.0983 [+0.0916, +0.1051]
+  InterProt pre-Top-k code: z - none +0.1417 [+0.1324, +0.1514]; clipped - z -0.0705 [-0.0776, -0.0641]; clipped - none +0.0711 [+0.0649, +0.0774]; max-abs - none +0.1218 [+0.1133, +0.1307]
+  under none: dense - l1 -0.0047 [-0.0134, +0.0041]; dense - topk +0.0650 [+0.0582, +0.0720]; dense - preact +0.0727 [+0.0663, +0.0793]
+  under z: dense - l1 -0.3396 [-0.3502, -0.3291]; dense - topk -0.1337 [-0.1403, -0.1268]; dense - preact -0.1020 [-0.1116, -0.0927]
+  under zclip: dense - l1 -0.1020 [-0.1089, -0.0951]; dense - topk -0.0677 [-0.0751, -0.0603]; dense - preact -0.0313 [-0.0378, -0.0247]
+  under maxabs: dense - l1 -0.3073 [-0.3172, -0.2974]; dense - topk -0.0403 [-0.0485, -0.0321]; dense - preact -0.0562 [-0.0666, -0.0461]
+-- 30 training proteins
+  dense input                none 0.6579  z 0.6449  zclip 0.6449  maxabs 0.6564
+  InterPLM L1 code           none 0.6575  z 1.1021  zclip 0.7317  maxabs 0.9256
+  InterProt Top-k code       none 0.6181  z 0.7283  zclip 0.7301  maxabs 0.7052
+  InterProt pre-Top-k code   none 0.6055  z 0.7075  zclip 0.6923  maxabs 0.7100
+  dense input: z - none -0.0130 [-0.0166, -0.0097]; clipped - z +0.0000 [-0.0000, +0.0001]; clipped - none -0.0130 [-0.0165, -0.0097]; max-abs - none -0.0015 [-0.0045, +0.0011]
+  InterPLM L1 code: z - none +0.4446 [+0.3951, +0.5341]; clipped - z -0.3705 [-0.4601, -0.3208]; clipped - none +0.0742 [+0.0683, +0.0797]; max-abs - none +0.2680 [+0.2150, +0.3666]
+  InterProt Top-k code: z - none +0.1102 [+0.1037, +0.1165]; clipped - z +0.0018 [-0.0066, +0.0103]; clipped - none +0.1120 [+0.1037, +0.1205]; max-abs - none +0.0871 [+0.0805, +0.0938]
+  InterProt pre-Top-k code: z - none +0.1020 [+0.0966, +0.1072]; clipped - z -0.0152 [-0.0225, -0.0079]; clipped - none +0.0868 [+0.0798, +0.0936]; max-abs - none +0.1044 [+0.0965, +0.1127]
+  under none: dense - l1 +0.0004 [-0.0065, +0.0072]; dense - topk +0.0398 [+0.0350, +0.0448]; dense - preact +0.0524 [+0.0477, +0.0573]
+  under z: dense - l1 -0.4572 [-0.5489, -0.4055]; dense - topk -0.0834 [-0.0908, -0.0759]; dense - preact -0.0626 [-0.0689, -0.0563]
+  under zclip: dense - l1 -0.0868 [-0.0937, -0.0796]; dense - topk -0.0852 [-0.0943, -0.0760]; dense - preact -0.0474 [-0.0549, -0.0398]
+  under maxabs: dense - l1 -0.2691 [-0.3680, -0.2153]; dense - topk -0.0488 [-0.0570, -0.0407]; dense - preact -0.0536 [-0.0628, -0.0447]
+-- 100 training proteins
+  dense input                none 0.5724  z 0.5897  zclip 0.5897  maxabs 0.5727
+  InterPLM L1 code           none 0.5945  z 0.7868  zclip 0.6419  maxabs 0.7151
+  InterProt Top-k code       none 0.5712  z 0.6190  zclip 0.6141  maxabs 0.6281
+  InterProt pre-Top-k code   none 0.5604  z 0.6006  zclip 0.5973  maxabs 0.6326
+  dense input: z - none +0.0173 [+0.0148, +0.0199]; clipped - z -0.0000 [-0.0000, +0.0000]; clipped - none +0.0173 [+0.0148, +0.0199]; max-abs - none +0.0003 [-0.0011, +0.0016]
+  InterPLM L1 code: z - none +0.1923 [+0.1734, +0.2206]; clipped - z -0.1449 [-0.1725, -0.1275]; clipped - none +0.0474 [+0.0411, +0.0535]; max-abs - none +0.1206 [+0.1042, +0.1392]
+  InterProt Top-k code: z - none +0.0478 [+0.0435, +0.0520]; clipped - z -0.0049 [-0.0064, -0.0035]; clipped - none +0.0429 [+0.0388, +0.0470]; max-abs - none +0.0569 [+0.0516, +0.0623]
+  InterProt pre-Top-k code: z - none +0.0402 [+0.0363, +0.0440]; clipped - z -0.0033 [-0.0045, -0.0021]; clipped - none +0.0369 [+0.0331, +0.0406]; max-abs - none +0.0722 [+0.0648, +0.0802]
+  under none: dense - l1 -0.0221 [-0.0285, -0.0160]; dense - topk +0.0012 [-0.0029, +0.0054]; dense - preact +0.0120 [+0.0083, +0.0157]
+  under z: dense - l1 -0.1971 [-0.2254, -0.1782]; dense - topk -0.0293 [-0.0354, -0.0231]; dense - preact -0.0109 [-0.0166, -0.0052]
+  under zclip: dense - l1 -0.0522 [-0.0592, -0.0451]; dense - topk -0.0245 [-0.0305, -0.0183]; dense - preact -0.0076 [-0.0132, -0.0020]
+  under maxabs: dense - l1 -0.1424 [-0.1608, -0.1262]; dense - topk -0.0554 [-0.0627, -0.0482]; dense - preact -0.0600 [-0.0694, -0.0509]
+-- 300 training proteins
+  dense input                none 0.5429  z 0.5538  zclip 0.5538  maxabs 0.5405
+  InterPLM L1 code           none 0.5693  z 0.6693  zclip 0.5995  maxabs 0.6341
+  InterProt Top-k code       none 0.5559  z 0.5726  zclip 0.5696  maxabs 0.5758
+  InterProt pre-Top-k code   none 0.5468  z 0.5602  zclip 0.5577  maxabs 0.5737
+  dense input: z - none +0.0109 [+0.0095, +0.0124]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none +0.0110 [+0.0095, +0.0124]; max-abs - none -0.0024 [-0.0034, -0.0014]
+  InterPLM L1 code: z - none +0.1001 [+0.0908, +0.1093]; clipped - z -0.0698 [-0.0770, -0.0627]; clipped - none +0.0303 [+0.0249, +0.0358]; max-abs - none +0.0649 [+0.0549, +0.0754]
+  InterProt Top-k code: z - none +0.0167 [+0.0136, +0.0197]; clipped - z -0.0030 [-0.0042, -0.0019]; clipped - none +0.0138 [+0.0106, +0.0168]; max-abs - none +0.0200 [+0.0177, +0.0225]
+  InterProt pre-Top-k code: z - none +0.0134 [+0.0105, +0.0163]; clipped - z -0.0025 [-0.0037, -0.0015]; clipped - none +0.0109 [+0.0080, +0.0139]; max-abs - none +0.0269 [+0.0240, +0.0299]
+  under none: dense - l1 -0.0264 [-0.0327, -0.0202]; dense - topk -0.0130 [-0.0173, -0.0087]; dense - preact -0.0039 [-0.0075, -0.0004]
+  under z: dense - l1 -0.1155 [-0.1242, -0.1068]; dense - topk -0.0187 [-0.0241, -0.0134]; dense - preact -0.0064 [-0.0113, -0.0015]
+  under zclip: dense - l1 -0.0457 [-0.0518, -0.0395]; dense - topk -0.0158 [-0.0212, -0.0103]; dense - preact -0.0039 [-0.0088, +0.0012]
+  under maxabs: dense - l1 -0.0936 [-0.1045, -0.0830]; dense - topk -0.0353 [-0.0403, -0.0305]; dense - preact -0.0331 [-0.0381, -0.0282]
+-- 1000 training proteins
+  dense input                none 0.5245  z 0.5270  zclip 0.5270  maxabs 0.5225
+  InterPLM L1 code           none 0.5440  z 0.5834  zclip 0.5575  maxabs 0.5656
+  InterProt Top-k code       none 0.5374  z 0.5434  zclip 0.5424  maxabs 0.5417
+  InterProt pre-Top-k code   none 0.5269  z 0.5334  zclip 0.5325  maxabs 0.5343
+  dense input: z - none +0.0025 [+0.0020, +0.0031]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none +0.0025 [+0.0020, +0.0031]; max-abs - none -0.0020 [-0.0027, -0.0013]
+  InterPLM L1 code: z - none +0.0394 [+0.0332, +0.0460]; clipped - z -0.0259 [-0.0326, -0.0197]; clipped - none +0.0135 [+0.0094, +0.0177]; max-abs - none +0.0216 [+0.0153, +0.0285]
+  InterProt Top-k code: z - none +0.0060 [+0.0043, +0.0077]; clipped - z -0.0010 [-0.0014, -0.0006]; clipped - none +0.0051 [+0.0034, +0.0067]; max-abs - none +0.0043 [+0.0030, +0.0057]
+  InterProt pre-Top-k code: z - none +0.0065 [+0.0046, +0.0084]; clipped - z -0.0009 [-0.0012, -0.0006]; clipped - none +0.0057 [+0.0038, +0.0075]; max-abs - none +0.0075 [+0.0056, +0.0094]
+  under none: dense - l1 -0.0196 [-0.0248, -0.0143]; dense - topk -0.0129 [-0.0171, -0.0087]; dense - preact -0.0024 [-0.0058, +0.0012]
+  under z: dense - l1 -0.0564 [-0.0637, -0.0493]; dense - topk -0.0164 [-0.0210, -0.0118]; dense - preact -0.0064 [-0.0105, -0.0022]
+  under zclip: dense - l1 -0.0306 [-0.0363, -0.0246]; dense - topk -0.0154 [-0.0200, -0.0108]; dense - preact -0.0055 [-0.0096, -0.0014]
+  under maxabs: dense - l1 -0.0431 [-0.0511, -0.0356]; dense - topk -0.0192 [-0.0235, -0.0151]; dense - preact -0.0119 [-0.0156, -0.0082]
+
+== CB513 accuracy, C = 1, mean over three draws
+-- 10 training proteins
+  dense input                none 0.5533  z 0.5676  zclip 0.5677  maxabs 0.6049
+  InterPLM L1 code           none 0.6877  z 0.4374  zclip 0.5863  maxabs 0.5058
+  InterProt Top-k code       none 0.6420  z 0.5459  zclip 0.5848  maxabs 0.6145
+  InterProt pre-Top-k code   none 0.6474  z 0.5676  zclip 0.5969  maxabs 0.6119
+  dense input: z - none +0.0144 [+0.0127, +0.0160]; clipped - z +0.0000 [-0.0002, +0.0003]; clipped - none +0.0144 [+0.0127, +0.0161]; max-abs - none +0.0516 [+0.0488, +0.0544]
+  InterPLM L1 code: z - none -0.2503 [-0.2583, -0.2419]; clipped - z +0.1488 [+0.1426, +0.1551]; clipped - none -0.1014 [-0.1072, -0.0956]; max-abs - none -0.1819 [-0.1892, -0.1744]
+  InterProt Top-k code: z - none -0.0961 [-0.1018, -0.0904]; clipped - z +0.0389 [+0.0354, +0.0425]; clipped - none -0.0572 [-0.0616, -0.0528]; max-abs - none -0.0275 [-0.0317, -0.0233]
+  InterProt pre-Top-k code: z - none -0.0799 [-0.0856, -0.0744]; clipped - z +0.0294 [+0.0260, +0.0330]; clipped - none -0.0505 [-0.0548, -0.0460]; max-abs - none -0.0355 [-0.0401, -0.0310]
+  under none: dense - l1 -0.1344 [-0.1410, -0.1278]; dense - topk -0.0887 [-0.0945, -0.0831]; dense - preact -0.0941 [-0.0997, -0.0887]
+  under z: dense - l1 +0.1302 [+0.1220, +0.1380]; dense - topk +0.0217 [+0.0151, +0.0285]; dense - preact +0.0001 [-0.0066, +0.0066]
+  under zclip: dense - l1 -0.0186 [-0.0255, -0.0119]; dense - topk -0.0171 [-0.0234, -0.0111]; dense - preact -0.0293 [-0.0352, -0.0235]
+  under maxabs: dense - l1 +0.0991 [+0.0918, +0.1061]; dense - topk -0.0096 [-0.0155, -0.0037]; dense - preact -0.0070 [-0.0129, -0.0014]
+-- 30 training proteins
+  dense input                none 0.5683  z 0.5803  zclip 0.5804  maxabs 0.6362
+  InterPLM L1 code           none 0.7363  z 0.4908  zclip 0.6003  maxabs 0.5839
+  InterProt Top-k code       none 0.6335  z 0.5912  zclip 0.6166  maxabs 0.6512
+  InterProt pre-Top-k code   none 0.6422  z 0.6057  zclip 0.6276  maxabs 0.6538
+  dense input: z - none +0.0120 [+0.0105, +0.0136]; clipped - z +0.0001 [-0.0000, +0.0002]; clipped - none +0.0121 [+0.0106, +0.0137]; max-abs - none +0.0679 [+0.0644, +0.0715]
+  InterPLM L1 code: z - none -0.2455 [-0.2538, -0.2370]; clipped - z +0.1095 [+0.1040, +0.1151]; clipped - none -0.1359 [-0.1419, -0.1299]; max-abs - none -0.1524 [-0.1597, -0.1450]
+  InterProt Top-k code: z - none -0.0422 [-0.0469, -0.0376]; clipped - z +0.0254 [+0.0216, +0.0295]; clipped - none -0.0168 [-0.0208, -0.0129]; max-abs - none +0.0177 [+0.0147, +0.0207]
+  InterProt pre-Top-k code: z - none -0.0365 [-0.0405, -0.0326]; clipped - z +0.0219 [+0.0191, +0.0249]; clipped - none -0.0146 [-0.0184, -0.0108]; max-abs - none +0.0116 [+0.0079, +0.0151]
+  under none: dense - l1 -0.1680 [-0.1741, -0.1619]; dense - topk -0.0652 [-0.0721, -0.0585]; dense - preact -0.0739 [-0.0800, -0.0679]
+  under z: dense - l1 +0.0895 [+0.0815, +0.0974]; dense - topk -0.0109 [-0.0178, -0.0040]; dense - preact -0.0254 [-0.0315, -0.0191]
+  under zclip: dense - l1 -0.0199 [-0.0264, -0.0136]; dense - topk -0.0362 [-0.0423, -0.0301]; dense - preact -0.0472 [-0.0529, -0.0414]
+  under maxabs: dense - l1 +0.0523 [+0.0454, +0.0590]; dense - topk -0.0150 [-0.0203, -0.0095]; dense - preact -0.0176 [-0.0230, -0.0121]
+-- 100 training proteins
+  dense input                none 0.6975  z 0.6979  zclip 0.6979  maxabs 0.7075
+  InterPLM L1 code           none 0.7593  z 0.5305  zclip 0.5991  maxabs 0.6382
+  InterProt Top-k code       none 0.6244  z 0.5939  zclip 0.6083  maxabs 0.6872
+  InterProt pre-Top-k code   none 0.6232  z 0.5976  zclip 0.6125  maxabs 0.6875
+  dense input: z - none +0.0003 [+0.0002, +0.0004]; clipped - z +0.0000 [-0.0001, +0.0001]; clipped - none +0.0003 [+0.0002, +0.0005]; max-abs - none +0.0100 [+0.0093, +0.0107]
+  InterPLM L1 code: z - none -0.2288 [-0.2370, -0.2206]; clipped - z +0.0686 [+0.0634, +0.0740]; clipped - none -0.1602 [-0.1656, -0.1547]; max-abs - none -0.1211 [-0.1282, -0.1139]
+  InterProt Top-k code: z - none -0.0305 [-0.0329, -0.0282]; clipped - z +0.0144 [+0.0121, +0.0170]; clipped - none -0.0161 [-0.0191, -0.0130]; max-abs - none +0.0628 [+0.0596, +0.0662]
+  InterProt pre-Top-k code: z - none -0.0256 [-0.0279, -0.0233]; clipped - z +0.0150 [+0.0123, +0.0178]; clipped - none -0.0106 [-0.0138, -0.0074]; max-abs - none +0.0643 [+0.0612, +0.0675]
+  under none: dense - l1 -0.0617 [-0.0665, -0.0570]; dense - topk +0.0732 [+0.0677, +0.0787]; dense - preact +0.0744 [+0.0689, +0.0800]
+  under z: dense - l1 +0.1674 [+0.1595, +0.1753]; dense - topk +0.1040 [+0.0983, +0.1098]; dense - preact +0.1003 [+0.0946, +0.1061]
+  under zclip: dense - l1 +0.0988 [+0.0929, +0.1047]; dense - topk +0.0896 [+0.0845, +0.0947]; dense - preact +0.0853 [+0.0802, +0.0904]
+  under maxabs: dense - l1 +0.0693 [+0.0620, +0.0765]; dense - topk +0.0203 [+0.0158, +0.0250]; dense - preact +0.0200 [+0.0153, +0.0249]
+-- 300 training proteins
+  dense input                none 0.7667  z 0.7667  zclip 0.7667  maxabs 0.7674
+  InterPLM L1 code           none 0.7686  z 0.5489  zclip 0.5951  maxabs 0.6800
+  InterProt Top-k code       none 0.7182  z 0.7164  zclip 0.7212  maxabs 0.7385
+  InterProt pre-Top-k code   none 0.7142  z 0.7125  zclip 0.7175  maxabs 0.7367
+  dense input: z - none +0.0000 [-0.0000, +0.0001]; clipped - z -0.0000 [-0.0000, +0.0000]; clipped - none +0.0000 [-0.0000, +0.0001]; max-abs - none +0.0007 [+0.0005, +0.0010]
+  InterPLM L1 code: z - none -0.2198 [-0.2280, -0.2113]; clipped - z +0.0463 [+0.0415, +0.0512]; clipped - none -0.1735 [-0.1791, -0.1679]; max-abs - none -0.0886 [-0.0957, -0.0815]
+  InterProt Top-k code: z - none -0.0018 [-0.0021, -0.0015]; clipped - z +0.0048 [+0.0035, +0.0062]; clipped - none +0.0030 [+0.0017, +0.0044]; max-abs - none +0.0203 [+0.0189, +0.0216]
+  InterProt pre-Top-k code: z - none -0.0017 [-0.0020, -0.0014]; clipped - z +0.0050 [+0.0034, +0.0067]; clipped - none +0.0033 [+0.0017, +0.0050]; max-abs - none +0.0225 [+0.0208, +0.0242]
+  under none: dense - l1 -0.0020 [-0.0055, +0.0015]; dense - topk +0.0484 [+0.0445, +0.0523]; dense - preact +0.0525 [+0.0481, +0.0568]
+  under z: dense - l1 +0.2178 [+0.2089, +0.2265]; dense - topk +0.0503 [+0.0463, +0.0542]; dense - preact +0.0542 [+0.0498, +0.0586]
+  under zclip: dense - l1 +0.1716 [+0.1649, +0.1781]; dense - topk +0.0455 [+0.0417, +0.0493]; dense - preact +0.0492 [+0.0451, +0.0533]
+  under maxabs: dense - l1 +0.0874 [+0.0794, +0.0954]; dense - topk +0.0289 [+0.0255, +0.0323]; dense - preact +0.0307 [+0.0272, +0.0343]
+-- 1000 training proteins
+  dense input                none 0.7877  z 0.7877  zclip 0.7877  maxabs 0.7878
+  InterPLM L1 code           none 0.7770  z 0.7030  zclip 0.7264  maxabs 0.7400
+  InterProt Top-k code       none 0.7669  z 0.7668  zclip 0.7675  maxabs 0.7699
+  InterProt pre-Top-k code   none 0.7708  z 0.7707  zclip 0.7716  maxabs 0.7744
+  dense input: z - none +0.0000 [-0.0000, +0.0000]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none +0.0000 [-0.0000, +0.0000]; max-abs - none +0.0001 [-0.0000, +0.0002]
+  InterPLM L1 code: z - none -0.0740 [-0.0802, -0.0681]; clipped - z +0.0234 [+0.0197, +0.0273]; clipped - none -0.0506 [-0.0542, -0.0470]; max-abs - none -0.0370 [-0.0415, -0.0327]
+  InterProt Top-k code: z - none -0.0001 [-0.0002, -0.0000]; clipped - z +0.0007 [+0.0004, +0.0011]; clipped - none +0.0006 [+0.0003, +0.0010]; max-abs - none +0.0030 [+0.0025, +0.0035]
+  InterProt pre-Top-k code: z - none -0.0001 [-0.0001, +0.0000]; clipped - z +0.0009 [+0.0005, +0.0013]; clipped - none +0.0008 [+0.0005, +0.0012]; max-abs - none +0.0036 [+0.0030, +0.0042]
+  under none: dense - l1 +0.0107 [+0.0076, +0.0137]; dense - topk +0.0208 [+0.0177, +0.0239]; dense - preact +0.0169 [+0.0143, +0.0195]
+  under z: dense - l1 +0.0847 [+0.0775, +0.0923]; dense - topk +0.0209 [+0.0178, +0.0241]; dense - preact +0.0170 [+0.0144, +0.0196]
+  under zclip: dense - l1 +0.0613 [+0.0563, +0.0665]; dense - topk +0.0202 [+0.0172, +0.0233]; dense - preact +0.0161 [+0.0135, +0.0186]
+  under maxabs: dense - l1 +0.0478 [+0.0419, +0.0538]; dense - topk +0.0179 [+0.0149, +0.0209]; dense - preact +0.0134 [+0.0108, +0.0159]
+
+== CB513 log-loss, C = 1, mean over three draws
+-- 10 training proteins
+  dense input                none 6.3865  z 3.2611  zclip 3.2539  maxabs 1.4832
+  InterPLM L1 code           none 0.7726  z 467.5452  zclip 2.0543  maxabs 34.8928
+  InterProt Top-k code       none 1.7714  z 3.6083  zclip 2.2793  maxabs 1.1743
+  InterProt pre-Top-k code   none 1.8159  z 3.0954  zclip 2.1881  maxabs 1.2098
+  dense input: z - none -3.1254 [-3.2185, -3.0324]; clipped - z -0.0072 [-0.0083, -0.0061]; clipped - none -3.1325 [-3.2256, -3.0393]; max-abs - none -4.9033 [-5.0478, -4.7581]
+  InterPLM L1 code: z - none +466.7726 [+235.9460, +775.5700]; clipped - z -465.4909 [-774.2989, -234.6508]; clipped - none +1.2816 [+1.2280, +1.3349]; max-abs - none +34.1202 [+18.4401, +54.9393]
+  InterProt Top-k code: z - none +1.8370 [+1.7000, +1.9833]; clipped - z -1.3290 [-1.4599, -1.2092]; clipped - none +0.5080 [+0.4658, +0.5495]; max-abs - none -0.5971 [-0.6248, -0.5699]
+  InterProt pre-Top-k code: z - none +1.2795 [+1.1670, +1.3983]; clipped - z -0.9072 [-1.0121, -0.8100]; clipped - none +0.3723 [+0.3238, +0.4212]; max-abs - none -0.6060 [-0.6450, -0.5675]
+  under none: dense - l1 +5.6139 [+5.4396, +5.7877]; dense - topk +4.6151 [+4.4539, +4.7753]; dense - preact +4.5706 [+4.4118, +4.7295]
+  under z: dense - l1 -464.2841 [-773.0351, -233.4653]; dense - topk -0.3472 [-0.5011, -0.2009]; dense - preact +0.1657 [+0.0411, +0.2858]
+  under zclip: dense - l1 +1.1997 [+1.1085, +1.2918]; dense - topk +0.9746 [+0.8919, +1.0586]; dense - preact +1.0658 [+0.9788, +1.1528]
+  under maxabs: dense - l1 -33.4097 [-54.2300, -17.7386]; dense - topk +0.3089 [+0.2743, +0.3434]; dense - preact +0.2733 [+0.2415, +0.3050]
+-- 30 training proteins
+  dense input                none 18.3815  z 5.9947  zclip 5.9921  maxabs 1.5831
+  InterPLM L1 code           none 0.6575  z 26.6336  zclip 3.2047  maxabs 2.9346
+  InterProt Top-k code       none 2.5446  z 4.4929  zclip 3.3526  maxabs 1.1379
+  InterProt pre-Top-k code   none 2.5109  z 3.9810  zclip 3.2162  maxabs 1.1726
+  dense input: z - none -12.3868 [-12.7586, -12.0029]; clipped - z -0.0026 [-0.0037, -0.0016]; clipped - none -12.3895 [-12.7610, -12.0056]; max-abs - none -16.7985 [-17.3103, -16.2753]
+  InterPLM L1 code: z - none +25.9760 [+22.4441, +30.0109]; clipped - z -23.4289 [-27.4468, -19.9277]; clipped - none +2.5471 [+2.4390, +2.6545]; max-abs - none +2.2771 [+1.7690, +3.0646]
+  InterProt Top-k code: z - none +1.9483 [+1.7817, +2.1289]; clipped - z -1.1403 [-1.3199, -0.9777]; clipped - none +0.8081 [+0.7326, +0.8838]; max-abs - none -1.4067 [-1.4738, -1.3443]
+  InterProt pre-Top-k code: z - none +1.4701 [+1.3649, +1.5855]; clipped - z -0.7648 [-0.8783, -0.6640]; clipped - none +0.7052 [+0.6387, +0.7736]; max-abs - none -1.3383 [-1.3967, -1.2815]
+  under none: dense - l1 +17.7240 [+17.1639, +18.2661]; dense - topk +15.8370 [+15.3074, +16.3508]; dense - preact +15.8706 [+15.3423, +16.3847]
+  under z: dense - l1 -20.6389 [-24.6763, -17.1583]; dense - topk +1.5018 [+1.2773, +1.7182]; dense - preact +2.0137 [+1.8382, +2.1845]
+  under zclip: dense - l1 +2.7874 [+2.6070, +2.9693]; dense - topk +2.6394 [+2.4792, +2.7973]; dense - preact +2.7759 [+2.6170, +2.9360]
+  under maxabs: dense - l1 -1.3515 [-2.1384, -0.8453]; dense - topk +0.4452 [+0.4068, +0.4824]; dense - preact +0.4105 [+0.3712, +0.4491]
+-- 100 training proteins
+  dense input                none 0.9583  z 0.9550  zclip 0.9549  maxabs 0.8694
+  InterPLM L1 code           none 0.5945  z 20.1545  zclip 6.2083  maxabs 1.5704
+  InterProt Top-k code       none 2.7149  z 10.1261  zclip 8.7634  maxabs 0.9426
+  InterProt pre-Top-k code   none 3.1731  z 9.7954  zclip 8.4797  maxabs 0.9951
+  dense input: z - none -0.0033 [-0.0035, -0.0032]; clipped - z -0.0001 [-0.0002, -0.0000]; clipped - none -0.0034 [-0.0036, -0.0032]; max-abs - none -0.0889 [-0.0930, -0.0849]
+  InterPLM L1 code: z - none +19.5600 [+17.2561, +22.6010]; clipped - z -13.9462 [-16.9449, -11.7428]; clipped - none +5.6138 [+5.3816, +5.8538]; max-abs - none +0.9759 [+0.8643, +1.1069]
+  InterProt Top-k code: z - none +7.4113 [+7.0846, +7.7497]; clipped - z -1.3627 [-1.6018, -1.1529]; clipped - none +6.0485 [+5.8071, +6.2960]; max-abs - none -1.7723 [-1.8594, -1.6906]
+  InterProt pre-Top-k code: z - none +6.6223 [+6.3147, +6.9440]; clipped - z -1.3156 [-1.5756, -1.0823]; clipped - none +5.3067 [+5.0944, +5.5187]; max-abs - none -2.1780 [-2.2786, -2.0779]
+  under none: dense - l1 +0.3638 [+0.3427, +0.3859]; dense - topk -1.7565 [-1.8555, -1.6654]; dense - preact -2.2148 [-2.3299, -2.0999]
+  under z: dense - l1 -19.1995 [-22.2418, -16.9041]; dense - topk -9.1711 [-9.5979, -8.7595]; dense - preact -8.8403 [-9.2695, -8.4274]
+  under zclip: dense - l1 -5.2534 [-5.4871, -5.0283]; dense - topk -7.8085 [-8.1236, -7.4993]; dense - preact -7.5248 [-7.8170, -7.2312]
+  under maxabs: dense - l1 -0.7009 [-0.8303, -0.5921]; dense - topk -0.0731 [-0.0948, -0.0520]; dense - preact -0.1257 [-0.1536, -0.0993]
+-- 300 training proteins
+  dense input                none 0.5936  z 0.5936  zclip 0.5936  maxabs 0.5902
+  InterPLM L1 code           none 0.5693  z 19.5854  zclip 8.9911  maxabs 1.1438
+  InterProt Top-k code       none 0.7941  z 0.8074  zclip 0.7796  maxabs 0.6731
+  InterProt pre-Top-k code   none 0.8542  z 0.8701  zclip 0.8339  maxabs 0.6943
+  dense input: z - none -0.0000 [-0.0001, -0.0000]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none -0.0000 [-0.0001, -0.0000]; max-abs - none -0.0034 [-0.0036, -0.0032]
+  InterPLM L1 code: z - none +19.0162 [+17.3425, +20.7501]; clipped - z -10.5943 [-12.0843, -9.1682]; clipped - none +8.4218 [+8.0310, +8.8270]; max-abs - none +0.5746 [+0.5080, +0.6434]
+  InterProt Top-k code: z - none +0.0133 [+0.0124, +0.0142]; clipped - z -0.0278 [-0.0356, -0.0210]; clipped - none -0.0145 [-0.0221, -0.0080]; max-abs - none -0.1210 [-0.1279, -0.1145]
+  InterProt pre-Top-k code: z - none +0.0159 [+0.0136, +0.0197]; clipped - z -0.0362 [-0.0470, -0.0267]; clipped - none -0.0203 [-0.0308, -0.0115]; max-abs - none -0.1599 [-0.1702, -0.1504]
+  under none: dense - l1 +0.0243 [+0.0160, +0.0329]; dense - topk -0.2005 [-0.2154, -0.1863]; dense - preact -0.2606 [-0.2793, -0.2424]
+  under z: dense - l1 -18.9919 [-20.7242, -17.3176]; dense - topk -0.2138 [-0.2292, -0.1991]; dense - preact -0.2765 [-0.2961, -0.2573]
+  under zclip: dense - l1 -8.3976 [-8.8022, -8.0054]; dense - topk -0.1860 [-0.1987, -0.1738]; dense - preact -0.2403 [-0.2560, -0.2250]
+  under maxabs: dense - l1 -0.5536 [-0.6219, -0.4864]; dense - topk -0.0829 [-0.0926, -0.0737]; dense - preact -0.1041 [-0.1147, -0.0938]
+-- 1000 training proteins
+  dense input                none 0.5314  z 0.5314  zclip 0.5314  maxabs 0.5311
+  InterPLM L1 code           none 0.5468  z 1.0806  zclip 0.7809  maxabs 0.7177
+  InterProt Top-k code       none 0.5711  z 0.5715  zclip 0.5692  maxabs 0.5610
+  InterProt pre-Top-k code   none 0.5699  z 0.5703  zclip 0.5676  maxabs 0.5577
+  dense input: z - none +0.0000 [+0.0000, +0.0000]; clipped - z +0.0000 [-0.0000, +0.0000]; clipped - none +0.0000 [+0.0000, +0.0000]; max-abs - none -0.0003 [-0.0003, -0.0002]
+  InterPLM L1 code: z - none +0.5339 [+0.4653, +0.6082]; clipped - z -0.2997 [-0.3623, -0.2435]; clipped - none +0.2341 [+0.2135, +0.2562]; max-abs - none +0.1710 [+0.1442, +0.2000]
+  InterProt Top-k code: z - none +0.0004 [+0.0003, +0.0005]; clipped - z -0.0024 [-0.0032, -0.0016]; clipped - none -0.0020 [-0.0028, -0.0012]; max-abs - none -0.0101 [-0.0109, -0.0094]
+  InterProt pre-Top-k code: z - none +0.0003 [+0.0003, +0.0004]; clipped - z -0.0026 [-0.0036, -0.0018]; clipped - none -0.0023 [-0.0033, -0.0015]; max-abs - none -0.0122 [-0.0132, -0.0113]
+  under none: dense - l1 -0.0154 [-0.0214, -0.0094]; dense - topk -0.0398 [-0.0456, -0.0342]; dense - preact -0.0386 [-0.0443, -0.0330]
+  under z: dense - l1 -0.5493 [-0.6239, -0.4801]; dense - topk -0.0401 [-0.0460, -0.0346]; dense - preact -0.0389 [-0.0446, -0.0333]
+  under zclip: dense - l1 -0.2496 [-0.2728, -0.2275]; dense - topk -0.0378 [-0.0435, -0.0322]; dense - preact -0.0362 [-0.0418, -0.0309]
+  under maxabs: dense - l1 -0.1867 [-0.2173, -0.1579]; dense - topk -0.0299 [-0.0353, -0.0247]; dense - preact -0.0266 [-0.0318, -0.0215]
+
+== Per-draw spread: accuracy at the selected C, each draw
+  n=10 dense none: 0.6682 0.7125 0.6905
+  n=10 dense z: 0.6946 0.7144 0.7081
+  n=10 l1 none: 0.6881 0.6966 0.6785
+  n=10 l1 z: 0.4269 0.4269 0.3492
+  n=10 topk none: 0.7233 0.7330 0.7125
+  n=10 topk z: 0.6294 0.6514 0.6429
+  n=10 preact none: 0.7019 0.7403 0.7178
+  n=10 preact z: 0.6520 0.6515 0.6563
+  n=30 dense none: 0.7258 0.7510 0.7438
+  n=30 dense z: 0.7240 0.7453 0.7428
+  n=30 l1 none: 0.7351 0.7394 0.7344
+  n=30 l1 z: 0.3993 0.4907 0.4227
+  n=30 topk none: 0.7456 0.7566 0.7540
+  n=30 topk z: 0.6978 0.7226 0.7170
+  n=30 preact none: 0.7510 0.7603 0.7598
+  n=30 preact z: 0.7146 0.7330 0.7304
+  n=100 dense none: 0.7703 0.7711 0.7709
+  n=100 dense z: 0.7615 0.7624 0.7599
+  n=100 l1 none: 0.7639 0.7577 0.7561
+  n=100 l1 z: 0.7128 0.7009 0.7074
+  n=100 topk none: 0.7659 0.7693 0.7665
+  n=100 topk z: 0.7504 0.7558 0.7511
+  n=100 preact none: 0.7699 0.7723 0.7715
+  n=100 preact z: 0.7593 0.7635 0.7595
+  n=300 dense none: 0.7796 0.7832 0.7837
+  n=300 dense z: 0.7755 0.7786 0.7791
+  n=300 l1 none: 0.7716 0.7660 0.7683
+  n=300 l1 z: 0.7504 0.7484 0.7449
+  n=300 topk none: 0.7719 0.7733 0.7732
+  n=300 topk z: 0.7665 0.7696 0.7676
+  n=300 preact none: 0.7767 0.7779 0.7777
+  n=300 preact z: 0.7730 0.7758 0.7735
+  n=1000 dense none: 0.7902 0.7905 0.7892
+  n=1000 dense z: 0.7896 0.7896 0.7882
+  n=1000 l1 none: 0.7746 0.7880 0.7792
+  n=1000 l1 z: 0.7746 0.7739 0.7775
+  n=1000 topk none: 0.7782 0.7856 0.7811
+  n=1000 topk z: 0.7757 0.7771 0.7791
+  n=1000 preact none: 0.7838 0.7899 0.7893
+  n=1000 preact z: 0.7827 0.7832 0.7835
+
+== Predictions of the plan (C selected on validation; accuracy unless stated)
+(a) at 300 and 1,000 proteins, |z - centring| below 0.01 for every representation:
+   n=300: dense -0.0045; l1 -0.0207; topk -0.0049; preact -0.0033
+   n=1000: dense -0.0008; l1 -0.0053; topk -0.0044; preact -0.0045
+(b) at 10 and 30 proteins, z lowers the L1 code by more than the dense input, and clipping removes at least half of that difference:
+   C selected, n=10: L1 z - centring -0.2867 [-0.2937, -0.2799]; dense z - centring +0.0153 [+0.0133, +0.0174]; difference -0.3020; with clipping: L1 -0.0410, dense +0.0155, difference -0.0564; share removed by clipping 0.813
+   C selected, n=30: L1 z - centring -0.2987 [-0.3091, -0.2883]; dense z - centring -0.0028 [-0.0047, -0.0008]; difference -0.2959; with clipping: L1 -0.0360, dense -0.0028, difference -0.0332; share removed by clipping 0.888
+   C = 1, n=10: L1 z - centring -0.2503 [-0.2583, -0.2419]; dense z - centring +0.0144 [+0.0127, +0.0160]; difference -0.2646; with clipping: L1 -0.1014, dense +0.0144, difference -0.1158; share removed by clipping 0.562
+   C = 1, n=30: L1 z - centring -0.2455 [-0.2538, -0.2370]; dense z - centring +0.0120 [+0.0105, +0.0136]; difference -0.2575; with clipping: L1 -0.1359, dense +0.0121, difference -0.1481; share removed by clipping 0.425
+(c) at 10 and 30 proteins, the L1 code has a higher log-loss under z than under centring:
+   n=10: L1 z - centring, log-loss +0.3019 [+0.2935, +0.3105]
+   n=30: L1 z - centring, log-loss +0.4446 [+0.3951, +0.5341]
+(d) the released Top-k code changes by less than the L1 code at every size (z - centring):
+   n=10: Top-k -0.0817; L1 -0.2867; pre-Top-k -0.0667; dense +0.0153
+   n=30: Top-k -0.0396; L1 -0.2987; pre-Top-k -0.0311; dense -0.0028
+   n=100: Top-k -0.0148; L1 -0.0522; pre-Top-k -0.0105; dense -0.0095
+   n=300: Top-k -0.0049; L1 -0.0207; pre-Top-k -0.0033; dense -0.0045
+   n=1000: Top-k -0.0044; L1 -0.0053; pre-Top-k -0.0045; dense -0.0008
+Decision rule (L1 code under z trails its centred version by more than 0.02 in accuracy):
+   C selected: n=10 -0.2867; n=30 -0.2987; n=100 -0.0522; n=300 -0.0207; n=1000 -0.0053; sizes beyond 0.02: [10, 30, 100, 300]
+   C default: n=10 -0.2503; n=30 -0.2455; n=100 -0.2288; n=300 -0.2198; n=1000 -0.0740; sizes beyond 0.02: [10, 30, 100, 300, 1000]
+   largest loss of accuracy under z over all representations and sizes: -0.2987 (l1, n=30, C selected)

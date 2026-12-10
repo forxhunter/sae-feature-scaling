@@ -1,0 +1,23 @@
+test,p,p_holm
+"E1 L1 layer 18: dense ahead of L1 code under z, positions held out",5.0622659111780655e-05,0.00025311329555890327
+"E1 L1 layer 24: dense ahead of L1 code under z, positions held out",2.3070738505242644e-08,2.9991960056815437e-07
+"E1 L1 layer 30: dense ahead of L1 code under z, positions held out",3.947260651543665e-14,7.499795237932963e-13
+E2 block 20: clipping changes the Top-k code,1.0136448982171495e-07,1.1150093880388645e-06
+E2 block 20: clipping rare latents raises the pre-Top-k code,2.117582368135751e-22,4.658681209898652e-21
+E2 block 40: clipping changes the Top-k code,9.089007009078587e-10,1.363351051361788e-08
+E2 block 40: clipping rare latents raises the pre-Top-k code,2.117582368135751e-22,4.658681209898652e-21
+E2 block 70: clipping changes the Top-k code,0.00014163707253552724,0.0004249112176065817
+E2 block 70: clipping rare latents raises the pre-Top-k code,5.721707558702799e-19,1.1443415117405598e-17
+"E2 block 20: apparent encoding loss under z, positions held out",1.6913617102985627e-05,0.00010148170261791376
+"E2 block 40: apparent encoding loss under z, positions held out",0.0003713401159383162,0.0007426802318766324
+"E2 block 60: apparent encoding loss under z, positions held out",4.0931991166650604e-07,3.2745592933320483e-06
+"E2 block 70: apparent encoding loss under z, positions held out",2.3070738505242644e-08,2.9991960056815437e-07
+E4: nested-k code against dense input,5.0622659111780655e-05,0.00025311329555890327
+E4: nested-k code against full pre-Top-k code,4.0931991166650604e-07,3.2745592933320483e-06
+E4: nested-k code against released k = 64 code,0.004626293921895512,0.004626293921895512
+"E7 layer 16: dense ahead of the InterProt Top-k code, nested",3.230981506909271e-12,5.4926685617457606e-11
+E7 layer 16: clipping changes the InterProt Top-k code,1.5535957242568204e-10,2.4857531588109126e-09
+"E7 layer 24: dense ahead of the InterProt Top-k code, nested",9.089007009078587e-10,1.363351051361788e-08
+E7 layer 24: clipping changes the InterProt Top-k code,1.0136448982171495e-07,1.1150093880388645e-06
+"E7 layer 32: dense ahead of the InterProt Top-k code, nested",3.947260651543665e-14,7.499795237932963e-13
+E7 layer 32: clipping changes the InterProt Top-k code,1.0136448982171495e-07,1.1150093880388645e-06

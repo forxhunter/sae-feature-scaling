@@ -1,0 +1,4 @@
+training file: proteins 10,792; longer than 1,022 residues 36; kept 10,756
+CB513 file: proteins 511; longer than 1,022 residues 0; kept 511
+store: proteins 3,470 (train 2,959, cb513 511); residues 895,054; share of residues that enter the analysis 0.8774
+CB513 in the store: proteins with at least one residue in the analysis 509; residues in the analysis 83,427; class shares H 0.3488, E 0.2240, C 0.4271

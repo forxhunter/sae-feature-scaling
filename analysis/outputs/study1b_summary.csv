@@ -1,0 +1,7 @@
+quantity,value,p,n
+"excess, all pairs",0.10213107555793761,9.196631905544194e-08,32
+"excess, different-property",0.06863836416981779,,14
+"excess, same-property",0.12818096219314193,,18
+property-conflict coefficient,-0.07392290573637204,0.021978751836091662,32
+"property-conflict coefficient, confidence-adjusted",-0.06084993581363119,0.03243514321988571,32
+minimum detectable pair-type difference,0.08402010682529344,,32

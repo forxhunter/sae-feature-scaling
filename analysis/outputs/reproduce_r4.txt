@@ -1,0 +1,1116 @@
+== Section 3: data
+assays 84, proteins 73; construct length 39 to 3,423; variants 326 to 1,494; coverage 0.02 to 1.00
+
+== Section 4.1: live-latent diagnostics (all variants of each assay)
+pre-Top-k live latents (median) 9,796; active on <1% of variants 2,042
+smallest live SD (median assay) 3.44e-06; median live SD 0.053; penalty-weight ratio 3.7e-09 (median of per-assay ratios); ratio of medians 4.2e-09
+random projection rare latents (median) 39
+
+assays: 84
+
+== Median R2, random folds, fold seed 11
+z          site_aa +0.4325  dense +0.5075  zscored +0.5055  rand_proj +0.4228  rand_proj_nobias +0.4215  preact +0.1666  topk +0.4470
+zclip      site_aa +0.4325  dense +0.5078  zscored +0.5058  rand_proj +0.5081  rand_proj_nobias +nan  preact +0.4805  topk +0.4466
+floor0.10  site_aa +0.4328  dense +0.5078  zscored +0.5057  rand_proj +0.5104  rand_proj_nobias +0.5097  preact +0.4822  topk +0.4497
+floor0.25  site_aa +0.4329  dense +0.5079  zscored +0.5059  rand_proj +0.5042  rand_proj_nobias +0.5069  preact +0.4931  topk +0.4632
+floor0.50  site_aa +0.4330  dense +0.5081  zscored +0.5063  rand_proj +0.5080  rand_proj_nobias +0.5074  preact +0.5006  topk +0.4641
+floor0.75  site_aa +0.4330  dense +0.5082  zscored +0.5081  rand_proj +0.5040  rand_proj_nobias +0.5058  preact +0.4968  topk +0.4708
+center     site_aa +0.4323  dense +0.5119  zscored +0.5090  rand_proj +0.5066  rand_proj_nobias +0.5064  preact +0.4897  topk +0.4671
+sup1       site_aa +0.0683  dense +0.5080  zscored +0.5056  rand_proj +0.5031  rand_proj_nobias +nan  preact +0.4912  topk +0.4532
+sup5       site_aa -0.0016  dense +0.5061  zscored +0.5036  rand_proj +0.5049  rand_proj_nobias +nan  preact +0.4950  topk +0.4160
+maxabs     site_aa +0.4322  dense +0.5078  zscored +0.5015  rand_proj +0.4997  rand_proj_nobias +nan  preact +0.3581  topk +0.4747
+binary     site_aa +nan  dense +0.4631  zscored +0.4655  rand_proj +0.4941  rand_proj_nobias +nan  preact +0.4607  topk +0.4415
+nested     site_aa +0.4330  dense +0.5136  zscored +0.5106  rand_proj +0.5000  rand_proj_nobias +0.4989  preact +0.4914  topk +0.4675
+
+== Contrasts (R2), random folds
+-- z
+  encode (zscored - preact):     +0.2950 [+0.2237, +0.4022] assays 83/84 proteins 72/73 p=1.57e-20
+  Top-k step (preact - topk):    -0.2164 [-0.2774, -0.1511] assays 1/84 proteins 1/73 p=1.57e-20
+  dense - topk:                  +0.0594 [+0.0484, +0.0807] assays 78/84 proteins 68/73 p=3.42e-15
+  dense - preact:                +0.2949 [+0.2225, +0.3997] assays 83/84 proteins 72/73 p=1.57e-20
+  rand_proj - preact:            +0.2234 [+0.1835, +0.2789] assays 73/84 proteins 63/73 p=1.55e-10
+  dense - rand_proj:             +0.0147 [+0.0060, +0.0229] assays 59/84 proteins 54/73 p=5.06e-05
+  dense - site_aa:               +0.0812 [+0.0563, +0.1040] assays 72/84 proteins 63/73 p=1.55e-10
+-- zclip
+  encode (zscored - preact):     +0.0422 [+0.0254, +0.0534] assays 70/84 proteins 61/73 p=4.80e-09
+  Top-k step (preact - topk):    +0.0182 [+0.0093, +0.0337] assays 62/84 proteins 55/73 p=1.69e-05
+  dense - topk:                  +0.0609 [+0.0462, +0.0794] assays 78/84 proteins 68/73 p=3.42e-15
+  dense - preact:                +0.0441 [+0.0263, +0.0536] assays 70/84 proteins 61/73 p=4.80e-09
+  rand_proj - preact:            +0.0454 [+0.0339, +0.0549] assays 80/84 proteins 71/73 p=5.72e-19
+  dense - rand_proj:             -0.0007 [-0.0062, +0.0035] assays 39/84 proteins 35/73 p=8.15e-01
+  dense - site_aa:               +0.0849 [+0.0599, +0.1052] assays 72/84 proteins 63/73 p=1.55e-10
+  dense(c) - dense(z):           +0.0002 [+0.0000, +0.0003] assays 56/84 proteins 50/73 p=2.12e-03
+-- floor0.10
+  encode (zscored - preact):     +0.0418 [+0.0283, +0.0546] assays 71/84 proteins 61/73 p=4.80e-09
+  Top-k step (preact - topk):    +0.0144 [+0.0070, +0.0266] assays 60/84 proteins 52/73 p=3.71e-04
+  dense - topk:                  +0.0566 [+0.0396, +0.0698] assays 78/84 proteins 68/73 p=3.42e-15
+  dense - preact:                +0.0410 [+0.0285, +0.0534] assays 71/84 proteins 61/73 p=4.80e-09
+  rand_proj - preact:            +0.0433 [+0.0368, +0.0555] assays 76/84 proteins 67/73 p=3.95e-14
+  dense - rand_proj:             -0.0044 [-0.0080, -0.0018] assays 27/84 proteins 24/73 p=4.63e-03
+  dense - site_aa:               +0.0828 [+0.0551, +0.1051] assays 72/84 proteins 62/73 p=9.09e-10
+  dense(c) - dense(z):           +0.0001 [-0.0000, +0.0002] assays 49/84 proteins 45/73 p=6.04e-02
+-- floor0.25
+  encode (zscored - preact):     +0.0273 [+0.0194, +0.0319] assays 69/84 proteins 60/73 p=2.31e-08
+  Top-k step (preact - topk):    +0.0214 [+0.0107, +0.0290] assays 66/84 proteins 57/73 p=1.53e-06
+  dense - topk:                  +0.0485 [+0.0382, +0.0646] assays 78/84 proteins 67/73 p=3.95e-14
+  dense - preact:                +0.0251 [+0.0212, +0.0329] assays 69/84 proteins 60/73 p=2.31e-08
+  rand_proj - preact:            +0.0321 [+0.0287, +0.0385] assays 80/84 proteins 72/73 p=1.57e-20
+  dense - rand_proj:             -0.0060 [-0.0091, -0.0029] assays 23/84 proteins 21/73 p=3.71e-04
+  dense - site_aa:               +0.0836 [+0.0586, +0.1065] assays 73/84 proteins 64/73 p=2.38e-11
+  dense(c) - dense(z):           +0.0004 [+0.0001, +0.0006] assays 52/84 proteins 48/73 p=9.54e-03
+-- floor0.50
+  encode (zscored - preact):     +0.0115 [+0.0080, +0.0175] assays 60/84 proteins 53/73 p=1.42e-04
+  Top-k step (preact - topk):    +0.0248 [+0.0114, +0.0364] assays 64/84 proteins 55/73 p=1.69e-05
+  dense - topk:                  +0.0408 [+0.0336, +0.0522] assays 77/84 proteins 67/73 p=3.95e-14
+  dense - preact:                +0.0130 [+0.0081, +0.0190] assays 58/84 proteins 52/73 p=3.71e-04
+  rand_proj - preact:            +0.0215 [+0.0157, +0.0293] assays 74/84 proteins 66/73 p=3.85e-13
+  dense - rand_proj:             -0.0064 [-0.0088, -0.0038] assays 22/84 proteins 18/73 p=1.69e-05
+  dense - site_aa:               +0.0840 [+0.0510, +0.1077] assays 71/84 proteins 62/73 p=9.09e-10
+  dense(c) - dense(z):           +0.0008 [+0.0003, +0.0012] assays 55/84 proteins 49/73 p=4.63e-03
+-- floor0.75
+  encode (zscored - preact):     +0.0063 [+0.0013, +0.0129] assays 53/84 proteins 47/73 p=1.86e-02
+  Top-k step (preact - topk):    +0.0250 [+0.0094, +0.0430] assays 64/84 proteins 56/73 p=5.27e-06
+  dense - topk:                  +0.0335 [+0.0244, +0.0478] assays 69/84 proteins 61/73 p=4.80e-09
+  dense - preact:                +0.0082 [+0.0029, +0.0129] assays 54/84 proteins 49/73 p=4.63e-03
+  rand_proj - preact:            +0.0132 [+0.0090, +0.0186] assays 67/84 proteins 60/73 p=2.31e-08
+  dense - rand_proj:             -0.0046 [-0.0089, -0.0015] assays 28/84 proteins 22/73 p=9.14e-04
+  dense - site_aa:               +0.0781 [+0.0425, +0.1073] assays 71/84 proteins 62/73 p=9.09e-10
+  dense(c) - dense(z):           +0.0014 [+0.0005, +0.0022] assays 55/84 proteins 47/73 p=1.86e-02
+-- center
+  encode (zscored - preact):     +0.0023 [-0.0018, +0.0076] assays 47/84 proteins 43/73 p=1.60e-01
+  Top-k step (preact - topk):    +0.0199 [+0.0123, +0.0323] assays 74/84 proteins 65/73 p=3.23e-12
+  dense - topk:                  +0.0327 [+0.0189, +0.0458] assays 67/84 proteins 58/73 p=4.09e-07
+  dense - preact:                +0.0034 [-0.0010, +0.0085] assays 50/84 proteins 44/73 p=1.01e-01
+  rand_proj - preact:            +0.0103 [+0.0065, +0.0159] assays 65/84 proteins 59/73 p=1.01e-07
+  dense - rand_proj:             -0.0057 [-0.0084, -0.0026] assays 20/84 proteins 17/73 p=5.27e-06
+  dense - site_aa:               +0.0730 [+0.0407, +0.1066] assays 73/84 proteins 64/73 p=2.38e-11
+  dense(c) - dense(z):           +0.0018 [+0.0003, +0.0028] assays 53/84 proteins 46/73 p=3.44e-02
+-- sup1
+  encode (zscored - preact):     +0.0266 [+0.0201, +0.0352] assays 68/84 proteins 60/73 p=2.31e-08
+  Top-k step (preact - topk):    +0.0100 [+0.0027, +0.0202] assays 54/84 proteins 46/73 p=3.44e-02
+  dense - topk:                  +0.0404 [+0.0299, +0.0537] assays 72/84 proteins 64/73 p=2.38e-11
+  dense - preact:                +0.0269 [+0.0190, +0.0361] assays 68/84 proteins 60/73 p=2.31e-08
+  rand_proj - preact:            +0.0304 [+0.0247, +0.0357] assays 76/84 proteins 69/73 p=2.44e-16
+  dense - rand_proj:             -0.0007 [-0.0055, +0.0033] assays 38/84 proteins 33/73 p=4.83e-01
+  dense - site_aa:               +0.3221 [+0.2620, +0.4289] assays 83/84 proteins 72/73 p=1.57e-20
+  dense(c) - dense(z):           +0.0000 [-0.0000, +0.0001] assays 40/84 proteins 35/65 p=6.20e-01
+-- sup5
+  encode (zscored - preact):     +0.0093 [+0.0054, +0.0140] assays 60/84 proteins 54/73 p=5.06e-05
+  Top-k step (preact - topk):    +0.0865 [+0.0748, +0.0948] assays 77/84 proteins 68/73 p=3.42e-15
+  dense - topk:                  +0.0968 [+0.0843, +0.1040] assays 80/84 proteins 69/73 p=2.44e-16
+  dense - preact:                +0.0088 [+0.0049, +0.0150] assays 58/84 proteins 53/73 p=1.42e-04
+  rand_proj - preact:            +0.0155 [+0.0106, +0.0207] assays 72/84 proteins 64/73 p=2.38e-11
+  dense - rand_proj:             -0.0044 [-0.0069, +0.0005] assays 35/84 proteins 32/73 p=3.49e-01
+  dense - site_aa:               +0.4978 [+0.4488, +0.6148] assays 83/84 proteins 72/73 p=1.57e-20
+  dense(c) - dense(z):           -0.0000 [-0.0002, +0.0002] assays 42/84 proteins 36/73 p=1.00e+00
+-- maxabs
+  encode (zscored - preact):     +0.1139 [+0.0666, +0.1449] assays 80/84 proteins 70/73 p=1.37e-17
+  Top-k step (preact - topk):    -0.0655 [-0.1062, -0.0397] assays 13/84 proteins 9/73 p=2.38e-11
+  dense - topk:                  +0.0313 [+0.0182, +0.0497] assays 69/84 proteins 58/73 p=4.09e-07
+  dense - preact:                +0.1090 [+0.0686, +0.1526] assays 80/84 proteins 70/73 p=1.37e-17
+  rand_proj - preact:            +0.1098 [+0.0713, +0.1540] assays 78/84 proteins 68/73 p=3.42e-15
+  dense - rand_proj:             -0.0054 [-0.0084, -0.0036] assays 29/84 proteins 24/73 p=4.63e-03
+  dense - site_aa:               +0.0744 [+0.0458, +0.1012] assays 72/84 proteins 63/73 p=1.55e-10
+  dense(c) - dense(z):           -0.0002 [-0.0010, +0.0004] assays 38/84 proteins 31/73 p=2.42e-01
+-- binary
+  encode (zscored - preact):     +0.0034 [-0.0034, +0.0069] assays 46/84 proteins 43/73 p=1.60e-01
+  Top-k step (preact - topk):    +0.0103 [+0.0050, +0.0216] assays 60/84 proteins 54/73 p=5.06e-05
+  dense - topk:                  +0.0171 [+0.0148, +0.0231] assays 68/84 proteins 59/73 p=1.01e-07
+  dense - preact:                +0.0012 [-0.0038, +0.0060] assays 45/84 proteins 41/73 p=3.49e-01
+  rand_proj - preact:            +0.0436 [+0.0342, +0.0521] assays 83/84 proteins 72/73 p=1.57e-20
+  dense - rand_proj:             -0.0420 [-0.0540, -0.0306] assays 8/84 proteins 7/73 p=3.85e-13
+  (no site_aa)
+  dense(c) - dense(z):           -0.0459 [-0.0733, -0.0199] assays 11/84 proteins 10/73 p=1.55e-10
+-- nested
+  encode (zscored - preact):     +0.0087 [+0.0034, +0.0132] assays 54/84 proteins 48/73 p=9.54e-03
+  Top-k step (preact - topk):    +0.0254 [+0.0141, +0.0357] assays 70/84 proteins 62/73 p=9.09e-10
+  dense - topk:                  +0.0385 [+0.0258, +0.0458] assays 67/84 proteins 60/73 p=2.31e-08
+  dense - preact:                +0.0073 [+0.0035, +0.0152] assays 57/84 proteins 51/73 p=9.14e-04
+  rand_proj - preact:            +0.0150 [+0.0103, +0.0204] assays 65/84 proteins 58/73 p=4.09e-07
+  dense - rand_proj:             -0.0064 [-0.0077, -0.0042] assays 21/84 proteins 18/73 p=1.69e-05
+  dense - site_aa:               +0.0693 [+0.0451, +0.1067] assays 72/84 proteins 63/73 p=1.55e-10
+  dense(c) - dense(z):           +0.0012 [+0.0008, +0.0023] assays 57/84 proteins 51/73 p=9.14e-04
+
+== Median Spearman, random folds, fold seed 11
+z          site_aa +0.6477  dense +0.6986  zscored +0.7007  rand_proj +0.6818  rand_proj_nobias +0.6793  preact +0.5909  topk +0.6519
+zclip      site_aa +0.6477  dense +0.6979  zscored +0.7008  rand_proj +0.7005  rand_proj_nobias +nan  preact +0.6797  topk +0.6577
+floor0.10  site_aa +0.6479  dense +0.6982  zscored +0.7009  rand_proj +0.7083  rand_proj_nobias +0.7069  preact +0.6773  topk +0.6579
+floor0.25  site_aa +0.6474  dense +0.6984  zscored +0.6995  rand_proj +0.7053  rand_proj_nobias +0.7060  preact +0.6890  topk +0.6615
+floor0.50  site_aa +0.6507  dense +0.6976  zscored +0.6989  rand_proj +0.7000  rand_proj_nobias +0.7002  preact +0.6976  topk +0.6623
+floor0.75  site_aa +0.6509  dense +0.6952  zscored +0.6972  rand_proj +0.6996  rand_proj_nobias +0.6998  preact +0.6974  topk +0.6655
+center     site_aa +0.6495  dense +0.6947  zscored +0.6963  rand_proj +0.7061  rand_proj_nobias +0.7061  preact +0.6950  topk +0.6551
+sup1       site_aa +0.2256  dense +0.6984  zscored +0.7006  rand_proj +0.7045  rand_proj_nobias +nan  preact +0.6877  topk +0.6458
+sup5       site_aa -0.0243  dense +0.7011  zscored +0.7005  rand_proj +0.7109  rand_proj_nobias +nan  preact +0.6920  topk +0.6064
+maxabs     site_aa +0.6495  dense +0.7043  zscored +0.7020  rand_proj +0.7084  rand_proj_nobias +nan  preact +0.6719  topk +0.6680
+binary     site_aa +nan  dense +0.6563  zscored +0.6555  rand_proj +0.6928  rand_proj_nobias +nan  preact +0.6695  topk +0.6521
+nested     site_aa +0.6500  dense +0.6955  zscored +0.6992  rand_proj +0.7021  rand_proj_nobias +0.7063  preact +0.6972  topk +0.6665
+
+== Contrasts (Spearman), random folds
+-- z
+  encode (zscored - preact):     +0.0879 [+0.0743, +0.1130] assays 83/84 proteins 73/73 p=2.12e-22
+  Top-k step (preact - topk):    -0.0471 [-0.0571, -0.0365] assays 2/84 proteins 2/73 p=5.72e-19
+  dense - topk:                  +0.0453 [+0.0336, +0.0533] assays 80/84 proteins 70/73 p=1.37e-17
+  dense - preact:                +0.0851 [+0.0755, +0.1139] assays 83/84 proteins 73/73 p=2.12e-22
+  rand_proj - preact:            +0.0794 [+0.0661, +0.0953] assays 82/84 proteins 73/73 p=2.12e-22
+  dense - rand_proj:             +0.0049 [+0.0004, +0.0081] assays 53/84 proteins 47/73 p=1.86e-02
+  dense - site_aa:               +0.0437 [+0.0346, +0.0653] assays 75/84 proteins 65/73 p=3.23e-12
+-- zclip
+  encode (zscored - preact):     +0.0264 [+0.0220, +0.0315] assays 74/84 proteins 66/73 p=3.85e-13
+  Top-k step (preact - topk):    +0.0160 [+0.0083, +0.0215] assays 63/84 proteins 56/73 p=5.27e-06
+  dense - topk:                  +0.0450 [+0.0333, +0.0533] assays 80/84 proteins 70/73 p=1.37e-17
+  dense - preact:                +0.0276 [+0.0226, +0.0322] assays 73/84 proteins 65/73 p=3.23e-12
+  rand_proj - preact:            +0.0292 [+0.0230, +0.0342] assays 78/84 proteins 70/73 p=1.37e-17
+  dense - rand_proj:             -0.0021 [-0.0055, +0.0003] assays 34/84 proteins 32/73 p=3.49e-01
+  dense - site_aa:               +0.0466 [+0.0364, +0.0666] assays 75/84 proteins 65/73 p=3.23e-12
+  dense(c) - dense(z):           +0.0000 [-0.0001, +0.0001] assays 45/84 proteins 38/73 p=8.15e-01
+-- floor0.10
+  encode (zscored - preact):     +0.0242 [+0.0188, +0.0288] assays 72/84 proteins 63/73 p=1.55e-10
+  Top-k step (preact - topk):    +0.0165 [+0.0109, +0.0186] assays 65/84 proteins 57/73 p=1.53e-06
+  dense - topk:                  +0.0402 [+0.0321, +0.0500] assays 80/84 proteins 70/73 p=1.37e-17
+  dense - preact:                +0.0250 [+0.0186, +0.0317] assays 72/84 proteins 63/73 p=1.55e-10
+  rand_proj - preact:            +0.0296 [+0.0235, +0.0349] assays 76/84 proteins 68/73 p=3.42e-15
+  dense - rand_proj:             -0.0043 [-0.0067, -0.0024] assays 24/84 proteins 20/73 p=1.42e-04
+  dense - site_aa:               +0.0440 [+0.0343, +0.0659] assays 75/84 proteins 66/73 p=3.85e-13
+  dense(c) - dense(z):           +0.0000 [-0.0000, +0.0001] assays 49/84 proteins 44/73 p=1.01e-01
+-- floor0.25
+  encode (zscored - preact):     +0.0145 [+0.0114, +0.0212] assays 70/84 proteins 63/73 p=1.55e-10
+  Top-k step (preact - topk):    +0.0177 [+0.0124, +0.0223] assays 65/84 proteins 56/73 p=5.27e-06
+  dense - topk:                  +0.0382 [+0.0284, +0.0453] assays 80/84 proteins 71/73 p=5.72e-19
+  dense - preact:                +0.0149 [+0.0114, +0.0216] assays 69/84 proteins 62/73 p=9.09e-10
+  rand_proj - preact:            +0.0213 [+0.0184, +0.0253] assays 75/84 proteins 69/73 p=2.44e-16
+  dense - rand_proj:             -0.0053 [-0.0067, -0.0024] assays 20/84 proteins 16/73 p=1.53e-06
+  dense - site_aa:               +0.0466 [+0.0343, +0.0624] assays 76/84 proteins 66/73 p=3.85e-13
+  dense(c) - dense(z):           +0.0001 [-0.0001, +0.0002] assays 45/84 proteins 39/73 p=6.40e-01
+-- floor0.50
+  encode (zscored - preact):     +0.0083 [+0.0062, +0.0133] assays 62/84 proteins 56/73 p=5.27e-06
+  Top-k step (preact - topk):    +0.0188 [+0.0103, +0.0258] assays 67/84 proteins 58/73 p=4.09e-07
+  dense - topk:                  +0.0290 [+0.0242, +0.0373] assays 78/84 proteins 70/73 p=1.37e-17
+  dense - preact:                +0.0082 [+0.0059, +0.0139] assays 63/84 proteins 56/73 p=5.27e-06
+  rand_proj - preact:            +0.0143 [+0.0111, +0.0197] assays 74/84 proteins 65/73 p=3.23e-12
+  dense - rand_proj:             -0.0049 [-0.0064, -0.0031] assays 25/84 proteins 19/73 p=5.06e-05
+  dense - site_aa:               +0.0488 [+0.0349, +0.0625] assays 76/84 proteins 66/73 p=3.85e-13
+  dense(c) - dense(z):           +0.0002 [-0.0003, +0.0005] assays 45/84 proteins 39/73 p=6.40e-01
+-- floor0.75
+  encode (zscored - preact):     +0.0056 [+0.0007, +0.0097] assays 54/84 proteins 50/73 p=2.12e-03
+  Top-k step (preact - topk):    +0.0213 [+0.0128, +0.0303] assays 65/84 proteins 58/73 p=4.09e-07
+  dense - topk:                  +0.0254 [+0.0178, +0.0352] assays 73/84 proteins 65/73 p=3.23e-12
+  dense - preact:                +0.0069 [+0.0023, +0.0098] assays 58/84 proteins 54/73 p=5.06e-05
+  rand_proj - preact:            +0.0111 [+0.0057, +0.0152] assays 67/84 proteins 59/73 p=1.01e-07
+  dense - rand_proj:             -0.0028 [-0.0056, -0.0010] assays 27/84 proteins 20/73 p=1.42e-04
+  dense - site_aa:               +0.0494 [+0.0326, +0.0641] assays 75/84 proteins 65/73 p=3.23e-12
+  dense(c) - dense(z):           +0.0006 [-0.0005, +0.0015] assays 47/84 proteins 40/73 p=4.83e-01
+-- center
+  encode (zscored - preact):     +0.0017 [+0.0003, +0.0050] assays 51/84 proteins 46/73 p=3.44e-02
+  Top-k step (preact - topk):    +0.0181 [+0.0111, +0.0258] assays 74/84 proteins 66/73 p=3.85e-13
+  dense - topk:                  +0.0238 [+0.0162, +0.0334] assays 68/84 proteins 62/73 p=9.09e-10
+  dense - preact:                +0.0030 [-0.0018, +0.0059] assays 46/84 proteins 42/73 p=2.42e-01
+  rand_proj - preact:            +0.0072 [+0.0042, +0.0101] assays 63/84 proteins 56/73 p=5.27e-06
+  dense - rand_proj:             -0.0050 [-0.0065, -0.0024] assays 27/84 proteins 24/73 p=4.63e-03
+  dense - site_aa:               +0.0523 [+0.0341, +0.0663] assays 78/84 proteins 68/73 p=3.42e-15
+  dense(c) - dense(z):           +0.0005 [-0.0003, +0.0013] assays 48/84 proteins 43/73 p=1.60e-01
+-- sup1
+  encode (zscored - preact):     +0.0190 [+0.0127, +0.0227] assays 72/84 proteins 64/73 p=2.38e-11
+  Top-k step (preact - topk):    +0.0141 [+0.0037, +0.0214] assays 63/84 proteins 53/73 p=1.42e-04
+  dense - topk:                  +0.0304 [+0.0260, +0.0444] assays 76/84 proteins 68/73 p=3.42e-15
+  dense - preact:                +0.0202 [+0.0127, +0.0234] assays 75/84 proteins 65/73 p=3.23e-12
+  rand_proj - preact:            +0.0215 [+0.0158, +0.0279] assays 79/84 proteins 70/73 p=1.37e-17
+  dense - rand_proj:             -0.0021 [-0.0053, -0.0001] assays 33/84 proteins 30/73 p=1.60e-01
+  dense - site_aa:               +0.3970 [+0.3130, +0.4161] assays 84/84 proteins 73/73 p=2.12e-22
+  dense(c) - dense(z):           +0.0000 [+0.0000, +0.0000] assays 45/84 proteins 39/65 p=1.36e-01
+-- sup5
+  encode (zscored - preact):     +0.0087 [+0.0046, +0.0118] assays 66/84 proteins 59/73 p=1.01e-07
+  Top-k step (preact - topk):    +0.0580 [+0.0522, +0.0670] assays 80/84 proteins 71/73 p=5.72e-19
+  dense - topk:                  +0.0682 [+0.0590, +0.0783] assays 84/84 proteins 73/73 p=2.12e-22
+  dense - preact:                +0.0084 [+0.0045, +0.0115] assays 63/84 proteins 56/73 p=5.27e-06
+  rand_proj - preact:            +0.0144 [+0.0101, +0.0159] assays 77/84 proteins 68/73 p=3.42e-15
+  dense - rand_proj:             -0.0044 [-0.0056, -0.0021] assays 26/84 proteins 22/73 p=9.14e-04
+  dense - site_aa:               +0.6825 [+0.6250, +0.7795] assays 84/84 proteins 73/73 p=2.12e-22
+  dense(c) - dense(z):           -0.0000 [-0.0002, +0.0000] assays 39/84 proteins 34/73 p=6.40e-01
+-- maxabs
+  encode (zscored - preact):     +0.0309 [+0.0207, +0.0397] assays 77/84 proteins 67/73 p=3.95e-14
+  Top-k step (preact - topk):    -0.0011 [-0.0050, +0.0035] assays 41/84 proteins 35/73 p=8.15e-01
+  dense - topk:                  +0.0223 [+0.0160, +0.0316] assays 73/84 proteins 63/73 p=1.55e-10
+  dense - preact:                +0.0294 [+0.0206, +0.0370] assays 79/84 proteins 69/73 p=2.44e-16
+  rand_proj - preact:            +0.0369 [+0.0261, +0.0415] assays 79/84 proteins 69/73 p=2.44e-16
+  dense - rand_proj:             -0.0040 [-0.0081, -0.0023] assays 23/84 proteins 19/73 p=5.06e-05
+  dense - site_aa:               +0.0462 [+0.0360, +0.0661] assays 78/84 proteins 68/73 p=3.42e-15
+  dense(c) - dense(z):           -0.0006 [-0.0009, -0.0000] assays 33/84 proteins 28/73 p=6.04e-02
+-- binary
+  encode (zscored - preact):     -0.0012 [-0.0051, +0.0045] assays 38/84 proteins 34/73 p=6.40e-01
+  Top-k step (preact - topk):    +0.0098 [+0.0059, +0.0148] assays 59/84 proteins 51/73 p=9.14e-04
+  dense - topk:                  +0.0105 [+0.0040, +0.0159] assays 61/84 proteins 54/73 p=5.06e-05
+  dense - preact:                -0.0019 [-0.0056, +0.0033] assays 40/84 proteins 35/73 p=8.15e-01
+  rand_proj - preact:            +0.0309 [+0.0245, +0.0349] assays 79/84 proteins 70/73 p=1.37e-17
+  dense - rand_proj:             -0.0318 [-0.0379, -0.0196] assays 10/84 proteins 9/73 p=2.38e-11
+  (no site_aa)
+  dense(c) - dense(z):           -0.0353 [-0.0453, -0.0283] assays 8/84 proteins 6/73 p=3.95e-14
+-- nested
+  encode (zscored - preact):     +0.0037 [-0.0003, +0.0059] assays 51/84 proteins 45/73 p=6.04e-02
+  Top-k step (preact - topk):    +0.0178 [+0.0098, +0.0282] assays 75/84 proteins 66/73 p=3.85e-13
+  dense - topk:                  +0.0213 [+0.0168, +0.0312] assays 73/84 proteins 65/73 p=3.23e-12
+  dense - preact:                +0.0045 [+0.0012, +0.0065] assays 54/84 proteins 47/73 p=1.86e-02
+  rand_proj - preact:            +0.0090 [+0.0066, +0.0117] assays 65/84 proteins 58/73 p=4.09e-07
+  dense - rand_proj:             -0.0050 [-0.0065, -0.0029] assays 21/84 proteins 18/73 p=1.69e-05
+  dense - site_aa:               +0.0510 [+0.0332, +0.0650] assays 76/84 proteins 66/73 p=3.85e-13
+  dense(c) - dense(z):           +0.0008 [+0.0002, +0.0014] assays 56/84 proteins 49/73 p=4.63e-03
+
+== Clipping restricted to rare / common columns (pre-Top-k code, R2)
+  zclip         median +0.4805   minus z: +0.2418 [+0.1688, +0.3591] assays 83/84 proteins 72/73 p=1.57e-20
+  zclip_rare    median +0.4690   minus z: +0.2444 [+0.1666, +0.3571] assays 83/84 proteins 72/73 p=1.57e-20
+  zclip_common  median +0.1525   minus z: -0.0002 [-0.0006, +0.0002] assays 36/84 proteins 31/73 p=2.42e-01
+
+== Precision and small activations (pre-Top-k code, R2)
+  preact_perturbed z: median +0.1080; minus preact: -0.0277 [-0.0724, +0.0054] assays 36/84 proteins 33/73 p=4.83e-01
+  preact_perturbed floor0.25: median +0.4932; minus preact: -0.0000 [-0.0000, +0.0000] assays 42/84 proteins 35/73 p=8.15e-01
+  preact_thr z: median +0.2893; minus preact: +0.0427 [+0.0241, +0.0873] assays 64/84 proteins 57/73 p=1.53e-06
+  preact_thr floor0.25: median +0.4931; minus preact: +0.0000 [+0.0000, +0.0000] assays 72/84 proteins 62/73 p=9.09e-10
+  rare latents with identical support after float16-scale perturbation: median 0.9843, min 0.9596
+
+== Mechanism, per assay (z-scored pre-Top-k code)
+  R2 recovered by clipping vs max_test_z: rho +0.293 p=6.80e-03; median max_test_z 1.882e+04
+  R2 recovered by clipping vs frac_test_over100: rho -0.098 p=3.76e-01; median frac_test_over100 0.06498
+
+== Random-projection draws (pre-Top-k vs random projection, R2)
+  z         rand - preact over 5 draws: +0.2234, +0.2319, +0.2336, +0.2512, +0.2437  (range +0.2234 to +0.2512)
+  z         untrained without b_dec - preact: +0.2421 [+0.1891, +0.3187] assays 77/84 proteins 66/73 p=3.85e-13
+  floor0.25 rand - preact over 5 draws: +0.0321, +0.0344, +0.0331, +0.0315, +0.0334  (range +0.0315 to +0.0344)
+  floor0.25 untrained without b_dec - preact: +0.0321 [+0.0273, +0.0386] assays 80/84 proteins 72/73 p=1.57e-20
+  center    rand - preact over 5 draws: +0.0103, +0.0116, +0.0083, +0.0114, +0.0109  (range +0.0083 to +0.0116)
+  center    untrained without b_dec - preact: +0.0113 [+0.0072, +0.0154] assays 65/84 proteins 57/73 p=1.53e-06
+  nested    rand - preact over 5 draws: +0.0150, +0.0162, +0.0146, +0.0155, +0.0159  (range +0.0146 to +0.0162)
+  nested    untrained without b_dec - preact: +0.0155 [+0.0113, +0.0203] assays 68/84 proteins 61/73 p=4.80e-09
+
+== Fold permutations (seeds 11, 12, 13), R2
+  z         dense-topk: +0.0594, +0.0679, +0.0644
+  z         dense-preact: +0.2949, +0.3643, +0.3645
+  z         preact-topk: -0.2164, -0.2920, -0.2616
+  floor0.25 dense-topk: +0.0485, +0.0500, +0.0458
+  floor0.25 dense-preact: +0.0251, +0.0248, +0.0238
+  floor0.25 preact-topk: +0.0214, +0.0188, +0.0194
+  center    dense-topk: +0.0327, +0.0284, +0.0273
+  center    dense-preact: +0.0034, +0.0070, +0.0050
+  center    preact-topk: +0.0199, +0.0193, +0.0203
+  nested    dense-topk: +0.0385, +0.0334, +0.0303
+  nested    dense-preact: +0.0073, +0.0051, +0.0094
+  nested    preact-topk: +0.0254, +0.0224, +0.0223
+
+== Matched reductions (Top-k minus alternative), R2
+  global_thresh   z         +0.0019 [-0.0038, +0.0068] assays 43/84 proteins 38/73 p=8.15e-01
+  global_thresh   floor0.25 -0.0001 [-0.0020, +0.0014] assays 42/84 proteins 37/73 p=1.00e+00
+  global_thresh   center    -0.0011 [-0.0026, +0.0002] assays 36/84 proteins 32/73 p=3.49e-01
+  pca_64          z         +0.1022 [+0.0658, +0.1222] assays 78/84 proteins 67/73 p=3.95e-14
+  pca_64          floor0.25 +0.1225 [+0.0713, +0.1445] assays 78/84 proteins 68/73 p=3.42e-15
+  pca_64          center    +0.1251 [+0.0844, +0.1732] assays 83/84 proteins 72/73 p=1.57e-20
+  random_k        z         +0.4713 [+0.4179, +0.5702] assays 83/84 proteins 72/73 p=1.57e-20
+  random_k        floor0.25 +0.4742 [+0.4147, +0.5608] assays 83/84 proteins 72/73 p=1.57e-20
+  random_k        center    +0.4768 [+0.4352, +0.5874] assays 83/84 proteins 72/73 p=1.57e-20
+  rand_proj_topk  z         +0.0287 [+0.0150, +0.0432] assays 63/84 proteins 54/73 p=5.06e-05
+  rand_proj_topk  floor0.25 +0.0398 [+0.0275, +0.0524] assays 65/84 proteins 57/73 p=1.53e-06
+  rand_proj_topk  center    +0.0572 [+0.0426, +0.0650] assays 74/84 proteins 65/73 p=3.23e-12
+
+== k sweep, median R2 (z | floor0.25)
+  k=    1 +0.1291 | +0.1286
+  k=    2 +0.1764 | +0.1776
+  k=    4 +0.2203 | +0.2233
+  k=    8 +0.3072 | +0.3268
+  k=   16 +0.3823 | +0.3772
+  k=   32 +0.4327 | +0.4380
+  k=   64 +0.4470 | +0.4632
+  k=  128 +0.4646 | +0.4701
+  k=  256 +0.4687 | +0.4798
+  k=  512 +0.4277 | +0.4909
+  k= 1024 +0.1431 | +0.4934
+  k= 2048 +0.1683 | +0.4931
+  k= 4096 +0.1666 | +0.4931
+  k=16384 +0.1666 | +0.4931
+
+== Position-held-out folds
+  R2 z         site_aa -0.0101  dense +0.0257  zscored +0.0244  rand_proj -0.0557  preact -0.1322  topk -0.0179
+     zscored-preact: +0.2228 [+0.1406, +0.3938] assays 71/84 proteins 62/73 p=9.09e-10
+     preact-topk: -0.1168 [-0.2466, -0.0565] assays 19/84 proteins 13/73 p=2.31e-08
+     dense-topk: +0.0444 [+0.0271, +0.1097] assays 62/84 proteins 57/73 p=1.53e-06
+     rand_proj-preact: +0.0805 [+0.0219, +0.2093] assays 57/84 proteins 49/73 p=4.63e-03
+  R2 floor0.25 site_aa -0.0224  dense +0.0247  zscored +0.0257  rand_proj +0.0298  preact -0.0182  topk -0.0115
+     zscored-preact: +0.0660 [+0.0331, +0.0880] assays 68/84 proteins 60/73 p=2.31e-08
+     preact-topk: -0.0095 [-0.0261, +0.0011] assays 38/84 proteins 32/73 p=3.49e-01
+     dense-topk: +0.0421 [+0.0203, +0.0687] assays 58/84 proteins 52/73 p=3.71e-04
+     rand_proj-preact: +0.0681 [+0.0313, +0.1077] assays 57/84 proteins 50/73 p=2.12e-03
+  R2 center    site_aa -0.0031  dense +0.0282  zscored +0.0306  rand_proj +0.0335  preact +0.0513  topk +0.0181
+     zscored-preact: -0.0027 [-0.0160, +0.0100] assays 39/84 proteins 34/73 p=6.40e-01
+     preact-topk: +0.0074 [+0.0012, +0.0161] assays 54/84 proteins 48/73 p=9.54e-03
+     dense-topk: +0.0134 [-0.0011, +0.0381] assays 49/84 proteins 43/73 p=1.60e-01
+     rand_proj-preact: -0.0001 [-0.0118, +0.0179] assays 42/84 proteins 35/73 p=8.15e-01
+  R2 nested    site_aa -0.0352  dense +0.0376  zscored +0.0403  rand_proj -0.0214  preact +0.0128  topk +0.0033
+     zscored-preact: +0.0508 [+0.0133, +0.0737] assays 60/84 proteins 54/73 p=5.06e-05
+     preact-topk: +0.0035 [-0.0180, +0.0164] assays 44/84 proteins 38/73 p=8.15e-01
+     dense-topk: +0.0320 [+0.0082, +0.0603] assays 58/84 proteins 50/73 p=2.12e-03
+     rand_proj-preact: -0.0028 [-0.0375, +0.0386] assays 41/84 proteins 37/73 p=1.00e+00
+  Spearman z         site_aa +0.0775  dense +0.2706  zscored +0.2573  rand_proj +0.2132  preact -0.0476  topk +0.1457
+     zscored-preact: +0.2730 [+0.1993, +0.3363] assays 75/84 proteins 66/73 p=3.85e-13
+     preact-topk: -0.1491 [-0.1900, -0.0869] assays 13/84 proteins 11/73 p=9.09e-10
+     dense-topk: +0.1056 [+0.0772, +0.1309] assays 72/84 proteins 64/73 p=2.38e-11
+     rand_proj-preact: +0.2176 [+0.1466, +0.2937] assays 76/84 proteins 67/73 p=3.95e-14
+  Spearman floor0.25 site_aa +0.0828  dense +0.2789  zscored +0.2681  rand_proj +0.2965  preact +0.1507  topk +0.1735
+     zscored-preact: +0.0994 [+0.0778, +0.1370] assays 73/84 proteins 66/73 p=3.85e-13
+     preact-topk: -0.0247 [-0.0486, -0.0084] assays 31/84 proteins 30/73 p=1.60e-01
+     dense-topk: +0.0877 [+0.0651, +0.1047] assays 67/84 proteins 58/73 p=4.09e-07
+     rand_proj-preact: +0.0871 [+0.0676, +0.1364] assays 70/84 proteins 61/73 p=4.80e-09
+  Spearman center    site_aa +0.0748  dense +0.2665  zscored +0.2770  rand_proj +0.2713  preact +0.2726  topk +0.2371
+     zscored-preact: +0.0022 [-0.0145, +0.0213] assays 45/84 proteins 37/73 p=1.00e+00
+     preact-topk: +0.0171 [+0.0070, +0.0274] assays 59/84 proteins 54/73 p=5.06e-05
+     dense-topk: +0.0272 [+0.0092, +0.0568] assays 53/84 proteins 47/73 p=1.86e-02
+     rand_proj-preact: -0.0036 [-0.0293, +0.0191] assays 40/84 proteins 32/73 p=3.49e-01
+  Spearman nested    site_aa +0.0799  dense +0.2644  zscored +0.2736  rand_proj +0.2728  preact +0.2467  topk +0.1965
+     zscored-preact: +0.0269 [+0.0097, +0.0483] assays 54/84 proteins 45/73 p=6.04e-02
+     preact-topk: +0.0128 [-0.0005, +0.0412] assays 51/84 proteins 45/73 p=6.04e-02
+     dense-topk: +0.0427 [+0.0234, +0.0680] assays 58/84 proteins 49/73 p=4.63e-03
+     rand_proj-preact: +0.0061 [-0.0284, +0.0262] assays 44/84 proteins 39/73 p=6.40e-01
+
+== Penalty at a grid edge (share of folds), random folds
+rep               conv        
+dense             binary          0.012
+                  center          0.007
+                  floor0.10       0.007
+                  floor0.25       0.007
+                  floor0.50       0.007
+                  floor0.75       0.007
+                  maxabs          0.007
+                  nested          0.007
+                  sup1            0.007
+                  sup5            0.007
+                  z               0.007
+                  zclip           0.007
+global_thresh     center          0.005
+                  floor0.25       0.010
+                  z               0.005
+pca_64            center          0.083
+                  floor0.25       0.124
+                  z               0.126
+preact            binary          0.024
+                  center          0.007
+                  floor0.10       0.010
+                  floor0.25       0.014
+                  floor0.50       0.012
+                  floor0.75       0.014
+                  maxabs          0.019
+                  nested          0.010
+                  sup1            0.012
+                  sup5            0.010
+                  z               0.029
+                  zclip           0.026
+                  zclip_common    0.029
+                  zclip_rare      0.019
+preact_perturbed  floor0.25       0.014
+                  z               0.019
+preact_thr        floor0.25       0.012
+                  z               0.014
+rand_proj         binary          0.174
+                  center          0.007
+                  floor0.10       0.010
+                  floor0.25       0.010
+                  floor0.50       0.010
+                  floor0.75       0.010
+                  maxabs          0.007
+                  nested          0.007
+                  sup1            0.010
+                  sup5            0.012
+                  z               0.010
+                  zclip           0.012
+rand_proj_nobias  center          0.012
+                  floor0.10       0.010
+                  floor0.25       0.010
+                  floor0.50       0.010
+                  floor0.75       0.010
+                  nested          0.012
+                  z               0.007
+rand_proj_s1      center          0.010
+                  floor0.10       0.017
+                  floor0.25       0.007
+                  floor0.50       0.007
+                  floor0.75       0.014
+                  nested          0.010
+                  z               0.010
+rand_proj_s2      center          0.012
+                  floor0.10       0.012
+                  floor0.25       0.012
+                  floor0.50       0.012
+                  floor0.75       0.012
+                  nested          0.010
+                  z               0.012
+rand_proj_s3      center          0.007
+                  floor0.10       0.010
+                  floor0.25       0.012
+                  floor0.50       0.007
+                  floor0.75       0.007
+                  nested          0.010
+                  z               0.007
+rand_proj_s4      center          0.010
+                  floor0.10       0.017
+                  floor0.25       0.010
+                  floor0.50       0.010
+                  floor0.75       0.010
+                  nested          0.017
+                  z               0.012
+rand_proj_topk    center          0.010
+                  floor0.25       0.010
+                  z               0.010
+random_k          center          0.395
+                  floor0.25       0.393
+                  z               0.467
+site_aa           center          0.126
+                  floor0.10       0.107
+                  floor0.25       0.112
+                  floor0.50       0.095
+                  floor0.75       0.114
+                  maxabs          0.126
+                  nested          0.093
+                  sup1            0.210
+                  sup5            0.198
+                  z               0.098
+                  zclip           0.098
+topk              binary          0.007
+                  center          0.005
+                  floor0.10       0.007
+                  floor0.25       0.007
+                  floor0.50       0.010
+                  floor0.75       0.007
+                  maxabs          0.005
+                  nested          0.002
+                  sup1            0.007
+                  sup5            0.024
+                  z               0.007
+                  zclip           0.007
+topk1             floor0.25       0.355
+                  z               0.357
+topk1024          floor0.25       0.014
+                  z               0.029
+topk128           floor0.25       0.010
+                  z               0.010
+topk16            floor0.25       0.017
+                  z               0.017
+topk2             floor0.25       0.269
+                  z               0.279
+topk2048          floor0.25       0.014
+                  z               0.029
+topk256           floor0.25       0.005
+                  z               0.007
+topk32            floor0.25       0.012
+                  z               0.012
+topk4             floor0.25       0.155
+                  z               0.169
+topk4096          floor0.25       0.014
+                  z               0.029
+topk512           floor0.25       0.019
+                  z               0.010
+topk8             floor0.25       0.060
+                  z               0.062
+zscored           binary          0.014
+                  center          0.007
+                  floor0.10       0.007
+                  floor0.25       0.007
+                  floor0.50       0.007
+                  floor0.75       0.007
+                  maxabs          0.007
+                  nested          0.007
+                  sup1            0.007
+                  sup5            0.007
+                  z               0.007
+                  zclip           0.007
+  z         topk-global_thresh: median +0.0019 90% [-0.0031, +0.0060]
+
+== Equivalence (90% intervals), random folds, nested and floor
+  nested    dense-preact: median +0.0073 90% [+0.0042, +0.0123] smallest margin 0.0123
+  nested    dense-topk: median +0.0385 90% [+0.0272, +0.0435] smallest margin 0.0435
+  floor0.25 dense-preact: median +0.0251 90% [+0.0221, +0.0317] smallest margin 0.0317
+  floor0.25 dense-topk: median +0.0485 90% [+0.0392, +0.0578] smallest margin 0.0578
+  center    dense-preact: median +0.0034 90% [+0.0002, +0.0077] smallest margin 0.0077
+  center    dense-topk: median +0.0327 90% [+0.0219, +0.0442] smallest margin 0.0442
+
+== Excluding 2 assays with <=1.5 variants per site
+  z dense-topk: +0.0611 [+0.0488, +0.0825] assays 76/82 proteins 66/71 p=1.19e-14
+  nested dense-topk: +0.0390 [+0.0269, +0.0465] assays 67/82 proteins 60/71 p=2.63e-09
+
+== Convention chosen on validation (share of folds), random folds, seed 11
+  dense      center 0.43, z 0.23, floor0.75 0.18, floor0.10 0.07, floor0.25 0.06, floor0.50 0.04
+  zscored    center 0.44, z 0.23, floor0.75 0.17, floor0.10 0.06, floor0.25 0.06, floor0.50 0.04
+  rand_proj  center 0.32, floor0.75 0.27, floor0.10 0.16, z 0.10, floor0.50 0.09, floor0.25 0.06
+  preact     center 0.52, floor0.75 0.20, floor0.50 0.12, floor0.25 0.09, floor0.10 0.05, z 0.02
+  topk       center 0.57, floor0.75 0.18, floor0.50 0.09, z 0.08, floor0.25 0.05, floor0.10 0.04
+
+== Benjamini-Hochberg over all reported contrasts (protein sign tests)
+  160 contrasts; 136 with BH q < 0.05
+
+== Confirmatory family (Holm over all rows)
+                                                             claim    median        lo        hi assays proteins     p_protein          holm  survives
+0                        Encoding cost is positive under z-scoring  0.295046  0.223724  0.402230  83/84    72/73  1.567011e-20  2.037114e-19      True
+1                           Top-k cost is negative under z-scoring -0.216403 -0.277447 -0.151142   1/84     1/73  1.567011e-20  2.037114e-19      True
+2          Clipping test values raises the z-scored pre-Top-k code  0.241786  0.168761  0.359065  83/84    72/73  1.567011e-20  2.037114e-19      True
+3    Clipping only rare columns raises the z-scored pre-Top-k code  0.244362  0.166605  0.357067  83/84    72/73  1.567011e-20  2.037114e-19      True
+4                                Dense leads Top-k code, z-scoring  0.059441  0.048380  0.080692  78/84    68/73  3.424906e-15  2.739925e-14      True
+5                   Dense leads Top-k code, selected on validation  0.038498  0.025789  0.045806  67/84    60/73  2.307074e-08  9.228295e-08      True
+6        Dense leads Top-k code, selected on validation (Spearman)  0.021318  0.016780  0.031208  73/84    65/73  3.230982e-12  1.938589e-11      True
+7   Random projection leads pre-Top-k code, selected on validation  0.014995  0.010317  0.020435  65/84    58/73  4.093199e-07  1.227960e-06      True
+8                 Top-k differs from a global threshold, z-scoring  0.001886 -0.003778  0.006799  43/84    38/73  8.151212e-01  8.151212e-01     False
+9                     Top-k beats random 64 coordinates, z-scoring  0.471252  0.417870  0.570240  83/84    72/73  1.567011e-20  2.037114e-19      True
+10                              Top-k beats rank-64 PCA, z-scoring  0.102249  0.065818  0.122161  78/84    67/73  3.947261e-14  2.763082e-13      True
+11                   Top-k cost is nonzero, selected on validation  0.025352  0.014075  0.035734  70/84    62/73  9.089007e-10  4.544504e-09      True
+12                Encoding cost is nonzero, selected on validation  0.008657  0.003373  0.013229  54/84    48/73  9.542211e-03  1.908442e-02      True
+
+== InterPLM, controls, synthetic
+
+== InterPLM ESM-2 650M (r2), assays 84
+-- layer 18: live latents 3,208, rare 898, smallest SD 3.10e-07, median SD 3.45e-03
+  z         dense +0.4873  sae +0.0018  sae_topk +0.4104  rand_proj +0.2358
+     dense - sae:        +0.4544 [+0.3552, +0.6112] assays 83/84 proteins 72/73 p=1.57e-20
+     sae - sae_topk:     -0.3653 [-0.5098, -0.2643] assays 2/84 proteins 1/73 p=1.57e-20
+     dense - sae_topk:   +0.0641 [+0.0519, +0.0786] assays 80/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.2312 [+0.1091, +0.3571] assays 63/84 proteins 53/73 p=1.42e-04
+  maxabs    dense +0.4872  sae +0.3102  sae_topk +0.4502  rand_proj +0.4551
+     dense - sae:        +0.1164 [+0.0863, +0.1625] assays 79/84 proteins 69/73 p=2.44e-16
+     sae - sae_topk:     -0.0677 [-0.1031, -0.0472] assays 6/84 proteins 5/73 p=3.42e-15
+     dense - sae_topk:   +0.0360 [+0.0223, +0.0481] assays 72/84 proteins 63/73 p=1.55e-10
+     rand - sae:         +0.1090 [+0.0820, +0.1575] assays 78/84 proteins 67/73 p=3.95e-14
+  zclip     dense +0.4874  sae +0.4524  sae_topk +0.4200  rand_proj +0.4786
+     dense - sae:        +0.0379 [+0.0266, +0.0466] assays 72/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0203 [+0.0127, +0.0280] assays 69/84 proteins 62/73 p=9.09e-10
+     dense - sae_topk:   +0.0581 [+0.0438, +0.0750] assays 79/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0330 [+0.0270, +0.0450] assays 71/84 proteins 63/73 p=1.55e-10
+  floor0.10 dense +0.4858  sae +0.4319  sae_topk +0.4173  rand_proj +0.4926
+     dense - sae:        +0.0602 [+0.0479, +0.0779] assays 77/84 proteins 68/73 p=3.42e-15
+     sae - sae_topk:     +0.0011 [-0.0072, +0.0069] assays 43/84 proteins 38/73 p=8.15e-01
+     dense - sae_topk:   +0.0614 [+0.0464, +0.0711] assays 80/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0650 [+0.0514, +0.0869] assays 82/84 proteins 71/73 p=5.72e-19
+  floor0.25 dense +0.4871  sae +0.4565  sae_topk +0.4356  rand_proj +0.4988
+     dense - sae:        +0.0383 [+0.0265, +0.0479] assays 72/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0128 [+0.0074, +0.0203] assays 60/84 proteins 53/73 p=1.42e-04
+     dense - sae_topk:   +0.0503 [+0.0390, +0.0653] assays 77/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0480 [+0.0310, +0.0552] assays 80/84 proteins 69/73 p=2.44e-16
+  floor0.50 dense +0.4855  sae +0.4733  sae_topk +0.4463  rand_proj +0.4883
+     dense - sae:        +0.0227 [+0.0140, +0.0282] assays 63/84 proteins 57/73 p=1.53e-06
+     sae - sae_topk:     +0.0118 [+0.0076, +0.0191] assays 63/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0406 [+0.0245, +0.0503] assays 72/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0277 [+0.0207, +0.0356] assays 73/84 proteins 64/73 p=2.38e-11
+  floor0.75 dense +0.4860  sae +0.4734  sae_topk +0.4597  rand_proj +0.4893
+     dense - sae:        +0.0179 [+0.0072, +0.0251] assays 59/84 proteins 53/73 p=1.42e-04
+     sae - sae_topk:     +0.0178 [+0.0110, +0.0245] assays 65/84 proteins 57/73 p=1.53e-06
+     dense - sae_topk:   +0.0360 [+0.0238, +0.0459] assays 70/84 proteins 62/73 p=9.09e-10
+     rand - sae:         +0.0279 [+0.0156, +0.0352] assays 67/84 proteins 61/73 p=4.80e-09
+  center    dense +0.4869  sae +0.4689  sae_topk +0.4434  rand_proj +0.4914
+     dense - sae:        +0.0234 [+0.0171, +0.0313] assays 68/84 proteins 58/73 p=4.09e-07
+     sae - sae_topk:     +0.0101 [+0.0062, +0.0164] assays 71/84 proteins 61/73 p=4.80e-09
+     dense - sae_topk:   +0.0386 [+0.0249, +0.0474] assays 73/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0295 [+0.0185, +0.0392] assays 73/84 proteins 62/73 p=9.09e-10
+  nested    dense +0.4878  sae +0.4651  sae_topk +0.4421  rand_proj +0.4830
+     dense - sae:        +0.0208 [+0.0138, +0.0254] assays 71/84 proteins 60/73 p=2.31e-08
+     sae - sae_topk:     +0.0170 [+0.0113, +0.0234] assays 66/84 proteins 58/73 p=4.09e-07
+     dense - sae_topk:   +0.0361 [+0.0271, +0.0495] assays 74/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0259 [+0.0171, +0.0334] assays 68/84 proteins 59/73 p=1.01e-07
+  sup1      dense +0.4869  sae +0.4611  sae_topk +0.4284  rand_proj +0.4862
+     dense - sae:        +0.0312 [+0.0271, +0.0362] assays 71/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0185 [+0.0084, +0.0263] assays 60/84 proteins 54/73 p=5.06e-05
+     dense - sae_topk:   +0.0491 [+0.0332, +0.0622] assays 73/84 proteins 66/73 p=3.85e-13
+     rand - sae:         +0.0285 [+0.0258, +0.0360] assays 72/84 proteins 63/73 p=1.55e-10
+  sup5      dense +0.4864  sae +0.4463  sae_topk +0.3803  rand_proj +0.4947
+     dense - sae:        +0.0420 [+0.0286, +0.0540] assays 73/84 proteins 64/73 p=2.38e-11
+     sae - sae_topk:     +0.0535 [+0.0443, +0.0664] assays 78/84 proteins 67/73 p=3.95e-14
+     dense - sae_topk:   +0.0970 [+0.0831, +0.1194] assays 82/84 proteins 71/73 p=5.72e-19
+     rand - sae:         +0.0474 [+0.0387, +0.0593] assays 78/84 proteins 67/73 p=3.95e-14
+  binary    dense +0.4273  sae +0.4440  sae_topk +0.4130  rand_proj +0.4741
+     dense - sae:        -0.0245 [-0.0270, -0.0145] assays 22/84 proteins 18/73 p=1.69e-05
+     sae - sae_topk:     +0.0181 [+0.0087, +0.0280] assays 61/84 proteins 51/73 p=9.14e-04
+     dense - sae_topk:   -0.0023 [-0.0093, +0.0067] assays 39/84 proteins 33/73 p=4.83e-01
+     rand - sae:         +0.0312 [+0.0239, +0.0384] assays 71/84 proteins 64/73 p=2.38e-11
+  sae zclip minus z: +0.3659 [+0.2775, +0.5521] assays 83/84 proteins 72/73 p=1.57e-20
+  sae zclip_rare minus z: +0.3643 [+0.2760, +0.5510] assays 83/84 proteins 72/73 p=1.57e-20
+  sae zclip_common minus z: -0.0003 [-0.0005, -0.0001] assays 30/84 proteins 26/73 p=1.86e-02
+-- layer 24: live latents 2,916, rare 1,004, smallest SD 3.75e-07, median SD 2.45e-03
+  z         dense +0.4835  sae +0.0568  sae_topk +0.3956  rand_proj +0.2743
+     dense - sae:        +0.3885 [+0.3177, +0.5642] assays 83/84 proteins 72/73 p=1.57e-20
+     sae - sae_topk:     -0.3043 [-0.4942, -0.2249] assays 4/84 proteins 4/73 p=2.44e-16
+     dense - sae_topk:   +0.0860 [+0.0701, +0.1100] assays 80/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.1923 [+0.1290, +0.3345] assays 62/84 proteins 53/73 p=1.42e-04
+  maxabs    dense +0.4793  sae +0.2904  sae_topk +0.4534  rand_proj +0.4710
+     dense - sae:        +0.1482 [+0.1168, +0.1984] assays 83/84 proteins 72/73 p=1.57e-20
+     sae - sae_topk:     -0.0936 [-0.1535, -0.0570] assays 11/84 proteins 10/73 p=1.55e-10
+     dense - sae_topk:   +0.0370 [+0.0248, +0.0563] assays 68/84 proteins 60/73 p=2.31e-08
+     rand - sae:         +0.1482 [+0.1008, +0.1871] assays 81/84 proteins 70/73 p=1.37e-17
+  zclip     dense +0.4833  sae +0.4438  sae_topk +0.4351  rand_proj +0.4829
+     dense - sae:        +0.0475 [+0.0366, +0.0625] assays 73/84 proteins 66/73 p=3.85e-13
+     sae - sae_topk:     +0.0101 [+0.0062, +0.0147] assays 64/84 proteins 57/73 p=1.53e-06
+     dense - sae_topk:   +0.0579 [+0.0486, +0.0745] assays 76/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0489 [+0.0364, +0.0565] assays 79/84 proteins 69/73 p=2.44e-16
+  floor0.10 dense +0.4835  sae +0.4203  sae_topk +0.4181  rand_proj +0.5013
+     dense - sae:        +0.0720 [+0.0601, +0.0859] assays 81/84 proteins 70/73 p=1.37e-17
+     sae - sae_topk:     -0.0059 [-0.0108, -0.0009] assays 31/84 proteins 29/73 p=1.01e-01
+     dense - sae_topk:   +0.0628 [+0.0510, +0.0789] assays 79/84 proteins 71/73 p=5.72e-19
+     rand - sae:         +0.0937 [+0.0720, +0.0984] assays 82/84 proteins 72/73 p=1.57e-20
+  floor0.25 dense +0.4836  sae +0.4386  sae_topk +0.4289  rand_proj +0.4929
+     dense - sae:        +0.0518 [+0.0418, +0.0676] assays 75/84 proteins 68/73 p=3.42e-15
+     sae - sae_topk:     +0.0023 [-0.0006, +0.0067] assays 50/84 proteins 45/73 p=6.04e-02
+     dense - sae_topk:   +0.0541 [+0.0400, +0.0682] assays 75/84 proteins 66/73 p=3.85e-13
+     rand - sae:         +0.0626 [+0.0500, +0.0802] assays 81/84 proteins 71/73 p=5.72e-19
+  floor0.50 dense +0.4837  sae +0.4615  sae_topk +0.4358  rand_proj +0.4910
+     dense - sae:        +0.0404 [+0.0334, +0.0479] assays 69/84 proteins 61/73 p=4.80e-09
+     sae - sae_topk:     +0.0060 [+0.0024, +0.0094] assays 54/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0464 [+0.0377, +0.0574] assays 71/84 proteins 66/73 p=3.85e-13
+     rand - sae:         +0.0464 [+0.0339, +0.0543] assays 75/84 proteins 65/73 p=3.23e-12
+  floor0.75 dense +0.4873  sae +0.4543  sae_topk +0.4527  rand_proj +0.4913
+     dense - sae:        +0.0345 [+0.0277, +0.0423] assays 71/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0056 [+0.0019, +0.0078] assays 54/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0398 [+0.0260, +0.0509] assays 71/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0408 [+0.0282, +0.0475] assays 74/84 proteins 66/73 p=3.85e-13
+  center    dense +0.4807  sae +0.4625  sae_topk +0.4429  rand_proj +0.4877
+     dense - sae:        +0.0383 [+0.0260, +0.0442] assays 72/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0031 [+0.0020, +0.0049] assays 67/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0389 [+0.0282, +0.0501] assays 74/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0427 [+0.0287, +0.0553] assays 73/84 proteins 65/73 p=3.23e-12
+  nested    dense +0.4839  sae +0.4597  sae_topk +0.4512  rand_proj +0.4979
+     dense - sae:        +0.0359 [+0.0234, +0.0455] assays 72/84 proteins 64/73 p=2.38e-11
+     sae - sae_topk:     +0.0057 [+0.0019, +0.0089] assays 55/84 proteins 46/73 p=3.44e-02
+     dense - sae_topk:   +0.0400 [+0.0293, +0.0504] assays 76/84 proteins 67/73 p=3.95e-14
+     rand - sae:         +0.0387 [+0.0263, +0.0503] assays 73/84 proteins 65/73 p=3.23e-12
+  sup1      dense +0.4835  sae +0.4371  sae_topk +0.4362  rand_proj +0.4935
+     dense - sae:        +0.0408 [+0.0311, +0.0520] assays 74/84 proteins 65/73 p=3.23e-12
+     sae - sae_topk:     +0.0030 [-0.0013, +0.0092] assays 46/84 proteins 38/73 p=8.15e-01
+     dense - sae_topk:   +0.0505 [+0.0414, +0.0579] assays 72/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0372 [+0.0270, +0.0466] assays 78/84 proteins 69/73 p=2.44e-16
+  sup5      dense +0.4831  sae +0.4196  sae_topk +0.3873  rand_proj +0.4982
+     dense - sae:        +0.0670 [+0.0565, +0.0832] assays 80/84 proteins 70/73 p=1.37e-17
+     sae - sae_topk:     +0.0252 [+0.0163, +0.0301] assays 70/84 proteins 61/73 p=4.80e-09
+     dense - sae_topk:   +0.1036 [+0.0763, +0.1142] assays 81/84 proteins 71/73 p=5.72e-19
+     rand - sae:         +0.0801 [+0.0613, +0.0985] assays 80/84 proteins 71/73 p=5.72e-19
+  binary    dense +0.4304  sae +0.4312  sae_topk +0.4208  rand_proj +0.4697
+     dense - sae:        -0.0138 [-0.0178, -0.0060] assays 29/84 proteins 25/73 p=9.54e-03
+     sae - sae_topk:     +0.0119 [+0.0069, +0.0161] assays 59/84 proteins 52/73 p=3.71e-04
+     dense - sae_topk:   +0.0021 [-0.0040, +0.0091] assays 44/84 proteins 35/73 p=8.15e-01
+     rand - sae:         +0.0370 [+0.0324, +0.0473] assays 78/84 proteins 70/73 p=1.37e-17
+  sae zclip minus z: +0.3190 [+0.2671, +0.5103] assays 83/84 proteins 72/73 p=1.57e-20
+  sae zclip_rare minus z: +0.3143 [+0.2682, +0.5077] assays 82/84 proteins 71/73 p=5.72e-19
+  sae zclip_common minus z: -0.0006 [-0.0009, -0.0003] assays 24/84 proteins 21/73 p=3.71e-04
+-- layer 30: live latents 5,628, rare 2,074, smallest SD 2.62e-07, median SD 3.93e-03
+  z         dense +0.5173  sae -0.0220  sae_topk +0.4389  rand_proj +0.3918
+     dense - sae:        +0.5348 [+0.3873, +0.7858] assays 84/84 proteins 73/73 p=2.12e-22
+     sae - sae_topk:     -0.4337 [-0.7340, -0.3087] assays 0/84 proteins 0/73 p=2.12e-22
+     dense - sae_topk:   +0.0702 [+0.0579, +0.0820] assays 79/84 proteins 68/73 p=3.42e-15
+     rand - sae:         +0.3668 [+0.2612, +0.5041] assays 75/84 proteins 65/73 p=3.23e-12
+  maxabs    dense +0.5160  sae +0.2775  sae_topk +0.4971  rand_proj +0.5116
+     dense - sae:        +0.1807 [+0.1402, +0.2525] assays 84/84 proteins 73/73 p=2.12e-22
+     sae - sae_topk:     -0.1382 [-0.2121, -0.1099] assays 3/84 proteins 2/73 p=5.72e-19
+     dense - sae_topk:   +0.0358 [+0.0294, +0.0455] assays 70/84 proteins 62/73 p=9.09e-10
+     rand - sae:         +0.1930 [+0.1561, +0.2633] assays 83/84 proteins 72/73 p=1.57e-20
+  zclip     dense +0.5174  sae +0.4691  sae_topk +0.4514  rand_proj +0.5199
+     dense - sae:        +0.0439 [+0.0361, +0.0528] assays 76/84 proteins 65/73 p=3.23e-12
+     sae - sae_topk:     +0.0141 [+0.0076, +0.0193] assays 61/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0589 [+0.0483, +0.0690] assays 80/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0484 [+0.0433, +0.0589] assays 79/84 proteins 68/73 p=3.42e-15
+  floor0.10 dense +0.5172  sae +0.4414  sae_topk +0.4592  rand_proj +0.5257
+     dense - sae:        +0.0764 [+0.0628, +0.0884] assays 80/84 proteins 69/73 p=2.44e-16
+     sae - sae_topk:     -0.0101 [-0.0189, -0.0010] assays 32/84 proteins 27/73 p=3.44e-02
+     dense - sae_topk:   +0.0622 [+0.0514, +0.0758] assays 80/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0872 [+0.0709, +0.0952] assays 80/84 proteins 70/73 p=1.37e-17
+  floor0.25 dense +0.5171  sae +0.4670  sae_topk +0.4571  rand_proj +0.5278
+     dense - sae:        +0.0485 [+0.0377, +0.0562] assays 76/84 proteins 65/73 p=3.23e-12
+     sae - sae_topk:     +0.0048 [-0.0003, +0.0088] assays 50/84 proteins 44/73 p=1.01e-01
+     dense - sae_topk:   +0.0538 [+0.0466, +0.0644] assays 81/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0554 [+0.0460, +0.0684] assays 79/84 proteins 69/73 p=2.44e-16
+  floor0.50 dense +0.5173  sae +0.4942  sae_topk +0.4576  rand_proj +0.5264
+     dense - sae:        +0.0314 [+0.0238, +0.0407] assays 72/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0053 [+0.0029, +0.0104] assays 58/84 proteins 54/73 p=5.06e-05
+     dense - sae_topk:   +0.0420 [+0.0362, +0.0557] assays 81/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0391 [+0.0346, +0.0519] assays 76/84 proteins 65/73 p=3.23e-12
+  floor0.75 dense +0.5175  sae +0.4913  sae_topk +0.4723  rand_proj +0.5245
+     dense - sae:        +0.0269 [+0.0202, +0.0337] assays 69/84 proteins 60/73 p=2.31e-08
+     sae - sae_topk:     +0.0040 [-0.0004, +0.0104] assays 51/84 proteins 45/73 p=6.04e-02
+     dense - sae_topk:   +0.0318 [+0.0204, +0.0411] assays 73/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0360 [+0.0279, +0.0480] assays 72/84 proteins 62/73 p=9.09e-10
+  center    dense +0.5146  sae +0.5072  sae_topk +0.4868  rand_proj +0.5226
+     dense - sae:        +0.0128 [+0.0076, +0.0175] assays 59/84 proteins 52/73 p=3.71e-04
+     sae - sae_topk:     +0.0056 [+0.0036, +0.0082] assays 65/84 proteins 60/73 p=2.31e-08
+     dense - sae_topk:   +0.0220 [+0.0146, +0.0283] assays 64/84 proteins 54/73 p=5.06e-05
+     rand - sae:         +0.0196 [+0.0134, +0.0251] assays 71/84 proteins 61/73 p=4.80e-09
+  nested    dense +0.5151  sae +0.5022  sae_topk +0.4849  rand_proj +0.5236
+     dense - sae:        +0.0201 [+0.0126, +0.0287] assays 66/84 proteins 56/73 p=5.27e-06
+     sae - sae_topk:     +0.0053 [+0.0020, +0.0089] assays 54/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0282 [+0.0188, +0.0318] assays 68/84 proteins 59/73 p=1.01e-07
+     rand - sae:         +0.0293 [+0.0213, +0.0361] assays 68/84 proteins 59/73 p=1.01e-07
+  sup1      dense +0.5172  sae +0.4935  sae_topk +0.4612  rand_proj +0.5245
+     dense - sae:        +0.0335 [+0.0240, +0.0412] assays 71/84 proteins 61/73 p=4.80e-09
+     sae - sae_topk:     +0.0100 [+0.0009, +0.0162] assays 52/84 proteins 46/73 p=3.44e-02
+     dense - sae_topk:   +0.0438 [+0.0326, +0.0559] assays 78/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0387 [+0.0308, +0.0437] assays 75/84 proteins 66/73 p=3.85e-13
+  sup5      dense +0.5172  sae +0.4608  sae_topk +0.3925  rand_proj +0.5309
+     dense - sae:        +0.0542 [+0.0460, +0.0636] assays 81/84 proteins 70/73 p=1.37e-17
+     sae - sae_topk:     +0.0510 [+0.0391, +0.0646] assays 76/84 proteins 67/73 p=3.95e-14
+     dense - sae_topk:   +0.1099 [+0.0944, +0.1263] assays 81/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0622 [+0.0485, +0.0678] assays 81/84 proteins 70/73 p=1.37e-17
+  binary    dense +0.4616  sae +0.4664  sae_topk +0.4508  rand_proj +0.5040
+     dense - sae:        -0.0047 [-0.0118, +0.0044] assays 36/84 proteins 29/73 p=1.01e-01
+     sae - sae_topk:     +0.0163 [+0.0093, +0.0199] assays 62/84 proteins 57/73 p=1.53e-06
+     dense - sae_topk:   +0.0089 [-0.0001, +0.0136] assays 52/84 proteins 43/73 p=1.60e-01
+     rand - sae:         +0.0406 [+0.0346, +0.0472] assays 74/84 proteins 65/73 p=3.23e-12
+  sae zclip minus z: +0.4872 [+0.3259, +0.7536] assays 84/84 proteins 73/73 p=2.12e-22
+  sae zclip_rare minus z: +0.4713 [+0.3256, +0.7489] assays 84/84 proteins 73/73 p=2.12e-22
+  sae zclip_common minus z: -0.0009 [-0.0014, -0.0004] assays 23/84 proteins 19/73 p=5.06e-05
+
+== InterPLM ESM-2 650M (spearman), assays 84
+-- layer 18: live latents 3,208, rare 898, smallest SD 3.10e-07, median SD 3.45e-03
+  z         dense +0.6841  sae +0.5652  sae_topk +0.6522  rand_proj +0.6494
+     dense - sae:        +0.0931 [+0.0819, +0.1066] assays 84/84 proteins 73/73 p=2.12e-22
+     sae - sae_topk:     -0.0476 [-0.0611, -0.0417] assays 6/84 proteins 3/73 p=1.37e-17
+     dense - sae_topk:   +0.0424 [+0.0336, +0.0501] assays 79/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0588 [+0.0438, +0.0677] assays 77/84 proteins 69/73 p=2.44e-16
+  maxabs    dense +0.6829  sae +0.6455  sae_topk +0.6689  rand_proj +0.6873
+     dense - sae:        +0.0264 [+0.0233, +0.0382] assays 77/84 proteins 67/73 p=3.95e-14
+     sae - sae_topk:     -0.0053 [-0.0154, -0.0007] assays 30/84 proteins 26/73 p=1.86e-02
+     dense - sae_topk:   +0.0244 [+0.0168, +0.0327] assays 73/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0328 [+0.0251, +0.0394] assays 78/84 proteins 69/73 p=2.44e-16
+  zclip     dense +0.6846  sae +0.6753  sae_topk +0.6520  rand_proj +0.6904
+     dense - sae:        +0.0226 [+0.0173, +0.0312] assays 69/84 proteins 64/73 p=2.38e-11
+     sae - sae_topk:     +0.0121 [+0.0078, +0.0182] assays 68/84 proteins 61/73 p=4.80e-09
+     dense - sae_topk:   +0.0411 [+0.0325, +0.0472] assays 77/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0215 [+0.0173, +0.0242] assays 73/84 proteins 66/73 p=3.85e-13
+  floor0.10 dense +0.6850  sae +0.6706  sae_topk +0.6564  rand_proj +0.6962
+     dense - sae:        +0.0339 [+0.0281, +0.0389] assays 76/84 proteins 69/73 p=2.44e-16
+     sae - sae_topk:     +0.0036 [+0.0003, +0.0096] assays 51/84 proteins 44/73 p=1.01e-01
+     dense - sae_topk:   +0.0393 [+0.0314, +0.0458] assays 78/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0363 [+0.0320, +0.0432] assays 82/84 proteins 72/73 p=1.57e-20
+  floor0.25 dense +0.6851  sae +0.6834  sae_topk +0.6535  rand_proj +0.6930
+     dense - sae:        +0.0209 [+0.0171, +0.0263] assays 67/84 proteins 60/73 p=2.31e-08
+     sae - sae_topk:     +0.0114 [+0.0074, +0.0145] assays 64/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0322 [+0.0275, +0.0400] assays 75/84 proteins 67/73 p=3.95e-14
+     rand - sae:         +0.0268 [+0.0217, +0.0362] assays 76/84 proteins 66/73 p=3.85e-13
+  floor0.50 dense +0.6909  sae +0.6834  sae_topk +0.6630  rand_proj +0.6969
+     dense - sae:        +0.0127 [+0.0106, +0.0168] assays 62/84 proteins 53/73 p=1.42e-04
+     sae - sae_topk:     +0.0101 [+0.0050, +0.0146] assays 64/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0253 [+0.0172, +0.0297] assays 71/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0193 [+0.0150, +0.0237] assays 68/84 proteins 60/73 p=2.31e-08
+  floor0.75 dense +0.6899  sae +0.6845  sae_topk +0.6614  rand_proj +0.6915
+     dense - sae:        +0.0119 [+0.0066, +0.0150] assays 64/84 proteins 57/73 p=1.53e-06
+     sae - sae_topk:     +0.0112 [+0.0066, +0.0169] assays 67/84 proteins 58/73 p=4.09e-07
+     dense - sae_topk:   +0.0234 [+0.0152, +0.0298] assays 68/84 proteins 60/73 p=2.31e-08
+     rand - sae:         +0.0161 [+0.0090, +0.0220] assays 66/84 proteins 60/73 p=2.31e-08
+  center    dense +0.6828  sae +0.6805  sae_topk +0.6568  rand_proj +0.6967
+     dense - sae:        +0.0159 [+0.0129, +0.0198] assays 70/84 proteins 61/73 p=4.80e-09
+     sae - sae_topk:     +0.0066 [+0.0041, +0.0105] assays 68/84 proteins 62/73 p=9.09e-10
+     dense - sae_topk:   +0.0241 [+0.0222, +0.0288] assays 76/84 proteins 66/73 p=3.85e-13
+     rand - sae:         +0.0166 [+0.0142, +0.0239] assays 75/84 proteins 64/73 p=2.38e-11
+  nested    dense +0.6872  sae +0.6860  sae_topk +0.6588  rand_proj +0.6947
+     dense - sae:        +0.0137 [+0.0085, +0.0164] assays 63/84 proteins 56/73 p=5.27e-06
+     sae - sae_topk:     +0.0097 [+0.0077, +0.0141] assays 70/84 proteins 61/73 p=4.80e-09
+     dense - sae_topk:   +0.0242 [+0.0181, +0.0295] assays 70/84 proteins 63/73 p=1.55e-10
+     rand - sae:         +0.0179 [+0.0131, +0.0209] assays 72/84 proteins 65/73 p=3.23e-12
+  sup1      dense +0.6848  sae +0.6791  sae_topk +0.6513  rand_proj +0.6938
+     dense - sae:        +0.0207 [+0.0153, +0.0245] assays 69/84 proteins 59/73 p=1.01e-07
+     sae - sae_topk:     +0.0109 [+0.0087, +0.0152] assays 67/84 proteins 58/73 p=4.09e-07
+     dense - sae_topk:   +0.0303 [+0.0235, +0.0396] assays 70/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0206 [+0.0122, +0.0247] assays 75/84 proteins 66/73 p=3.85e-13
+  sup5      dense +0.6843  sae +0.6522  sae_topk +0.5941  rand_proj +0.6941
+     dense - sae:        +0.0284 [+0.0225, +0.0355] assays 78/84 proteins 68/73 p=3.42e-15
+     sae - sae_topk:     +0.0394 [+0.0339, +0.0475] assays 78/84 proteins 67/73 p=3.95e-14
+     dense - sae_topk:   +0.0728 [+0.0608, +0.0776] assays 82/84 proteins 71/73 p=5.72e-19
+     rand - sae:         +0.0320 [+0.0280, +0.0373] assays 80/84 proteins 69/73 p=2.44e-16
+  binary    dense +0.6347  sae +0.6655  sae_topk +0.6509  rand_proj +0.6832
+     dense - sae:        -0.0199 [-0.0257, -0.0138] assays 18/84 proteins 15/73 p=4.09e-07
+     sae - sae_topk:     +0.0095 [+0.0029, +0.0178] assays 60/84 proteins 51/73 p=9.14e-04
+     dense - sae_topk:   -0.0055 [-0.0099, +0.0019] assays 36/84 proteins 32/73 p=3.49e-01
+     rand - sae:         +0.0218 [+0.0166, +0.0256] assays 71/84 proteins 63/73 p=1.55e-10
+-- layer 24: live latents 2,916, rare 1,004, smallest SD 3.75e-07, median SD 2.45e-03
+  z         dense +0.6906  sae +0.5952  sae_topk +0.6412  rand_proj +0.6640
+     dense - sae:        +0.1018 [+0.0907, +0.1119] assays 82/84 proteins 72/73 p=1.57e-20
+     sae - sae_topk:     -0.0466 [-0.0559, -0.0410] assays 2/84 proteins 0/73 p=2.12e-22
+     dense - sae_topk:   +0.0493 [+0.0395, +0.0562] assays 78/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0658 [+0.0605, +0.0788] assays 83/84 proteins 72/73 p=1.57e-20
+  maxabs    dense +0.6887  sae +0.6468  sae_topk +0.6555  rand_proj +0.6967
+     dense - sae:        +0.0405 [+0.0350, +0.0493] assays 77/84 proteins 66/73 p=3.85e-13
+     sae - sae_topk:     -0.0143 [-0.0173, -0.0106] assays 14/84 proteins 11/73 p=9.09e-10
+     dense - sae_topk:   +0.0249 [+0.0163, +0.0303] assays 67/84 proteins 60/73 p=2.31e-08
+     rand - sae:         +0.0479 [+0.0326, +0.0538] assays 82/84 proteins 72/73 p=1.57e-20
+  zclip     dense +0.6899  sae +0.6546  sae_topk +0.6563  rand_proj +0.6888
+     dense - sae:        +0.0333 [+0.0287, +0.0409] assays 73/84 proteins 65/73 p=3.23e-12
+     sae - sae_topk:     +0.0067 [+0.0039, +0.0097] assays 60/84 proteins 52/73 p=3.71e-04
+     dense - sae_topk:   +0.0393 [+0.0316, +0.0509] assays 75/84 proteins 67/73 p=3.95e-14
+     rand - sae:         +0.0309 [+0.0227, +0.0368] assays 74/84 proteins 66/73 p=3.85e-13
+  floor0.10 dense +0.6903  sae +0.6485  sae_topk +0.6497  rand_proj +0.7010
+     dense - sae:        +0.0423 [+0.0360, +0.0485] assays 76/84 proteins 68/73 p=3.42e-15
+     sae - sae_topk:     +0.0026 [-0.0043, +0.0043] assays 46/84 proteins 40/73 p=4.83e-01
+     dense - sae_topk:   +0.0405 [+0.0343, +0.0491] assays 77/84 proteins 68/73 p=3.42e-15
+     rand - sae:         +0.0496 [+0.0380, +0.0593] assays 79/84 proteins 70/73 p=1.37e-17
+  floor0.25 dense +0.6903  sae +0.6612  sae_topk +0.6510  rand_proj +0.6991
+     dense - sae:        +0.0339 [+0.0248, +0.0412] assays 73/84 proteins 66/73 p=3.85e-13
+     sae - sae_topk:     +0.0043 [+0.0015, +0.0073] assays 55/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0378 [+0.0275, +0.0446] assays 77/84 proteins 68/73 p=3.42e-15
+     rand - sae:         +0.0410 [+0.0296, +0.0475] assays 77/84 proteins 69/73 p=2.44e-16
+  floor0.50 dense +0.6889  sae +0.6594  sae_topk +0.6592  rand_proj +0.6995
+     dense - sae:        +0.0211 [+0.0152, +0.0308] assays 72/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0058 [+0.0032, +0.0074] assays 57/84 proteins 51/73 p=9.14e-04
+     dense - sae_topk:   +0.0289 [+0.0222, +0.0341] assays 72/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0263 [+0.0198, +0.0340] assays 76/84 proteins 67/73 p=3.95e-14
+  floor0.75 dense +0.6881  sae +0.6638  sae_topk +0.6587  rand_proj +0.6964
+     dense - sae:        +0.0193 [+0.0150, +0.0250] assays 69/84 proteins 61/73 p=4.80e-09
+     sae - sae_topk:     +0.0045 [+0.0029, +0.0053] assays 61/84 proteins 54/73 p=5.06e-05
+     dense - sae_topk:   +0.0238 [+0.0184, +0.0297] assays 71/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0245 [+0.0189, +0.0291] assays 72/84 proteins 65/73 p=3.23e-12
+  center    dense +0.6948  sae +0.6620  sae_topk +0.6595  rand_proj +0.6968
+     dense - sae:        +0.0224 [+0.0193, +0.0272] assays 72/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0031 [+0.0015, +0.0044] assays 66/84 proteins 56/73 p=5.27e-06
+     dense - sae_topk:   +0.0249 [+0.0197, +0.0319] assays 74/84 proteins 64/73 p=2.38e-11
+     rand - sae:         +0.0268 [+0.0178, +0.0327] assays 69/84 proteins 60/73 p=2.31e-08
+  nested    dense +0.6924  sae +0.6698  sae_topk +0.6629  rand_proj +0.6997
+     dense - sae:        +0.0220 [+0.0147, +0.0253] assays 71/84 proteins 61/73 p=4.80e-09
+     sae - sae_topk:     +0.0034 [+0.0019, +0.0062] assays 56/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0249 [+0.0184, +0.0304] assays 73/84 proteins 63/73 p=1.55e-10
+     rand - sae:         +0.0226 [+0.0173, +0.0296] assays 72/84 proteins 64/73 p=2.38e-11
+  sup1      dense +0.6898  sae +0.6557  sae_topk +0.6369  rand_proj +0.6942
+     dense - sae:        +0.0269 [+0.0201, +0.0352] assays 74/84 proteins 63/73 p=1.55e-10
+     sae - sae_topk:     +0.0036 [+0.0016, +0.0062] assays 59/84 proteins 50/73 p=2.12e-03
+     dense - sae_topk:   +0.0335 [+0.0257, +0.0412] assays 74/84 proteins 68/73 p=3.42e-15
+     rand - sae:         +0.0245 [+0.0195, +0.0375] assays 73/84 proteins 65/73 p=3.23e-12
+  sup5      dense +0.6873  sae +0.6394  sae_topk +0.6085  rand_proj +0.7046
+     dense - sae:        +0.0512 [+0.0411, +0.0581] assays 81/84 proteins 71/73 p=5.72e-19
+     sae - sae_topk:     +0.0192 [+0.0143, +0.0237] assays 75/84 proteins 65/73 p=3.23e-12
+     dense - sae_topk:   +0.0744 [+0.0632, +0.0815] assays 81/84 proteins 71/73 p=5.72e-19
+     rand - sae:         +0.0568 [+0.0472, +0.0664] assays 81/84 proteins 73/73 p=2.12e-22
+  binary    dense +0.6295  sae +0.6566  sae_topk +0.6427  rand_proj +0.6783
+     dense - sae:        -0.0129 [-0.0192, -0.0072] assays 19/84 proteins 19/73 p=5.06e-05
+     sae - sae_topk:     +0.0075 [+0.0026, +0.0097] assays 56/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   -0.0058 [-0.0119, +0.0004] assays 36/84 proteins 29/73 p=1.01e-01
+     rand - sae:         +0.0236 [+0.0198, +0.0294] assays 78/84 proteins 70/73 p=1.37e-17
+-- layer 30: live latents 5,628, rare 2,074, smallest SD 2.62e-07, median SD 3.93e-03
+  z         dense +0.7084  sae +0.5961  sae_topk +0.6535  rand_proj +0.6854
+     dense - sae:        +0.1082 [+0.0972, +0.1277] assays 82/84 proteins 71/73 p=5.72e-19
+     sae - sae_topk:     -0.0586 [-0.0758, -0.0503] assays 3/84 proteins 2/73 p=5.72e-19
+     dense - sae_topk:   +0.0389 [+0.0345, +0.0431] assays 80/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0892 [+0.0751, +0.1056] assays 80/84 proteins 70/73 p=1.37e-17
+  maxabs    dense +0.7072  sae +0.6468  sae_topk +0.6775  rand_proj +0.7123
+     dense - sae:        +0.0439 [+0.0343, +0.0510] assays 80/84 proteins 70/73 p=1.37e-17
+     sae - sae_topk:     -0.0210 [-0.0275, -0.0167] assays 10/84 proteins 6/73 p=3.95e-14
+     dense - sae_topk:   +0.0223 [+0.0164, +0.0267] assays 72/84 proteins 61/73 p=4.80e-09
+     rand - sae:         +0.0461 [+0.0407, +0.0582] assays 79/84 proteins 69/73 p=2.44e-16
+  zclip     dense +0.7087  sae +0.6762  sae_topk +0.6603  rand_proj +0.7104
+     dense - sae:        +0.0243 [+0.0187, +0.0316] assays 71/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0072 [+0.0039, +0.0103] assays 59/84 proteins 53/73 p=1.42e-04
+     dense - sae_topk:   +0.0357 [+0.0278, +0.0422] assays 80/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0307 [+0.0232, +0.0353] assays 77/84 proteins 67/73 p=3.95e-14
+  floor0.10 dense +0.7088  sae +0.6595  sae_topk +0.6603  rand_proj +0.7117
+     dense - sae:        +0.0390 [+0.0313, +0.0444] assays 82/84 proteins 71/73 p=5.72e-19
+     sae - sae_topk:     -0.0052 [-0.0085, -0.0018] assays 29/84 proteins 26/73 p=1.86e-02
+     dense - sae_topk:   +0.0349 [+0.0308, +0.0427] assays 81/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0444 [+0.0375, +0.0525] assays 81/84 proteins 70/73 p=1.37e-17
+  floor0.25 dense +0.7089  sae +0.6739  sae_topk +0.6622  rand_proj +0.7112
+     dense - sae:        +0.0248 [+0.0201, +0.0358] assays 72/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0030 [-0.0008, +0.0075] assays 49/84 proteins 45/73 p=6.04e-02
+     dense - sae_topk:   +0.0314 [+0.0236, +0.0400] assays 79/84 proteins 69/73 p=2.44e-16
+     rand - sae:         +0.0342 [+0.0271, +0.0399] assays 79/84 proteins 69/73 p=2.44e-16
+  floor0.50 dense +0.7094  sae +0.6835  sae_topk +0.6767  rand_proj +0.7149
+     dense - sae:        +0.0180 [+0.0133, +0.0262] assays 66/84 proteins 57/73 p=1.53e-06
+     sae - sae_topk:     +0.0040 [+0.0017, +0.0087] assays 55/84 proteins 48/73 p=9.54e-03
+     dense - sae_topk:   +0.0257 [+0.0193, +0.0325] assays 81/84 proteins 70/73 p=1.37e-17
+     rand - sae:         +0.0245 [+0.0178, +0.0312] assays 73/84 proteins 63/73 p=1.55e-10
+  floor0.75 dense +0.7060  sae +0.6928  sae_topk +0.6794  rand_proj +0.7156
+     dense - sae:        +0.0163 [+0.0085, +0.0210] assays 68/84 proteins 59/73 p=1.01e-07
+     sae - sae_topk:     +0.0036 [+0.0002, +0.0073] assays 52/84 proteins 49/73 p=4.63e-03
+     dense - sae_topk:   +0.0175 [+0.0134, +0.0265] assays 74/84 proteins 65/73 p=3.23e-12
+     rand - sae:         +0.0196 [+0.0147, +0.0265] assays 76/84 proteins 66/73 p=3.85e-13
+  center    dense +0.7051  sae +0.6917  sae_topk +0.6822  rand_proj +0.7134
+     dense - sae:        +0.0084 [+0.0055, +0.0119] assays 61/84 proteins 52/73 p=3.71e-04
+     sae - sae_topk:     +0.0043 [+0.0030, +0.0064] assays 68/84 proteins 59/73 p=1.01e-07
+     dense - sae_topk:   +0.0164 [+0.0087, +0.0205] assays 66/84 proteins 57/73 p=1.53e-06
+     rand - sae:         +0.0146 [+0.0093, +0.0186] assays 71/84 proteins 61/73 p=4.80e-09
+  nested    dense +0.7091  sae +0.6913  sae_topk +0.6811  rand_proj +0.7145
+     dense - sae:        +0.0117 [+0.0075, +0.0155] assays 61/84 proteins 51/73 p=9.14e-04
+     sae - sae_topk:     +0.0046 [+0.0023, +0.0073] assays 59/84 proteins 54/73 p=5.06e-05
+     dense - sae_topk:   +0.0185 [+0.0097, +0.0227] assays 70/84 proteins 60/73 p=2.31e-08
+     rand - sae:         +0.0173 [+0.0134, +0.0217] assays 70/84 proteins 60/73 p=2.31e-08
+  sup1      dense +0.7087  sae +0.6862  sae_topk +0.6670  rand_proj +0.7104
+     dense - sae:        +0.0177 [+0.0117, +0.0245] assays 72/84 proteins 62/73 p=9.09e-10
+     sae - sae_topk:     +0.0097 [+0.0024, +0.0125] assays 54/84 proteins 47/73 p=1.86e-02
+     dense - sae_topk:   +0.0294 [+0.0211, +0.0351] assays 77/84 proteins 67/73 p=3.95e-14
+     rand - sae:         +0.0236 [+0.0193, +0.0287] assays 78/84 proteins 68/73 p=3.42e-15
+  sup5      dense +0.7099  sae +0.6640  sae_topk +0.6153  rand_proj +0.7114
+     dense - sae:        +0.0381 [+0.0330, +0.0447] assays 81/84 proteins 70/73 p=1.37e-17
+     sae - sae_topk:     +0.0443 [+0.0320, +0.0565] assays 77/84 proteins 66/73 p=3.85e-13
+     dense - sae_topk:   +0.0829 [+0.0738, +0.0915] assays 83/84 proteins 72/73 p=1.57e-20
+     rand - sae:         +0.0424 [+0.0332, +0.0470] assays 82/84 proteins 71/73 p=5.72e-19
+  binary    dense +0.6591  sae +0.6663  sae_topk +0.6542  rand_proj +0.6936
+     dense - sae:        -0.0040 [-0.0138, +0.0025] assays 36/84 proteins 30/73 p=1.60e-01
+     sae - sae_topk:     +0.0085 [+0.0056, +0.0104] assays 62/84 proteins 57/73 p=1.53e-06
+     dense - sae_topk:   +0.0012 [-0.0026, +0.0064] assays 45/84 proteins 38/73 p=8.15e-01
+     rand - sae:         +0.0249 [+0.0198, +0.0291] assays 77/84 proteins 68/73 p=3.42e-15
+
+== Controls (study16), assays 84
+  test-only clipping (all) minus z: +0.1301 [+0.0999, +0.2127] assays 83/84 proteins 72/73 p=1.57e-20
+  test-only clipping (rare) minus z: +0.1322 [+0.0998, +0.2131] assays 83/84 proteins 72/73 p=1.57e-20
+  fold seed 11 z         encoding +0.2950  Top-k -0.2164  random-pre +0.2234
+  fold seed 11 floor0.25 encoding +0.0273  Top-k +0.0214  random-pre +0.0321
+  fold seed 11 center    encoding +0.0023  Top-k +0.0199  random-pre +0.0103
+  fold seed 11 nested    encoding +0.0087  Top-k +0.0254  random-pre +0.0150
+  fold seed 12 z         encoding +0.3667  Top-k -0.2920  random-pre +0.2931
+  fold seed 12 floor0.25 encoding +0.0245  Top-k +0.0188  random-pre +0.0311
+  fold seed 12 center    encoding +0.0068  Top-k +0.0193  random-pre +0.0131
+  fold seed 12 nested    encoding +0.0054  Top-k +0.0224  random-pre +0.0121
+  fold seed 13 z         encoding +0.3692  Top-k -0.2616  random-pre +0.2833
+  fold seed 13 floor0.25 encoding +0.0247  Top-k +0.0194  random-pre +0.0308
+  fold seed 13 center    encoding +0.0064  Top-k +0.0203  random-pre +0.0141
+  fold seed 13 nested    encoding +0.0084  Top-k +0.0223  random-pre +0.0145
+  Top-k - global_thresh_fold (z): +0.0024 [-0.0015, +0.0068] assays 44/84 proteins 38/73 p=8.15e-01   [all-row version: +0.0019]
+  Top-k - global_thresh_fold (floor0.25): -0.0000 [-0.0033, +0.0015] assays 42/84 proteins 38/73 p=8.15e-01   [all-row version: -0.0001]
+  Top-k - global_thresh_fold (center): -0.0010 [-0.0021, +0.0004] assays 37/84 proteins 32/73 p=3.49e-01   [all-row version: -0.0011]
+  Top-k - pca_64_fold (z): +0.0578 [+0.0342, +0.0808] assays 65/84 proteins 55/73 p=1.69e-05   [all-row version: +0.1022]
+  Top-k - pca_64_fold (floor0.25): +0.0746 [+0.0396, +0.1082] assays 69/84 proteins 60/73 p=2.31e-08   [all-row version: +0.1225]
+  Top-k - pca_64_fold (center): +0.0818 [+0.0585, +0.1315] assays 79/84 proteins 68/73 p=3.42e-15   [all-row version: +0.1251]
+  Top-k - random_k_wide (z): +0.4713 [+0.4179, +0.5702] assays 83/84 proteins 72/73 p=1.57e-20  edge share 0.467
+  Top-k - random_k_wide (floor0.25): +0.4742 [+0.4147, +0.5608] assays 83/84 proteins 72/73 p=1.57e-20  edge share 0.393
+  Top-k - random_k_wide (center): +0.4768 [+0.4352, +0.5874] assays 83/84 proteins 72/73 p=1.57e-20  edge share 0.395
+  Top-k - fixed64_wide (z): +0.3555 [+0.3217, +0.4060] assays 83/84 proteins 72/73 p=1.57e-20  edge share 0.188
+  Top-k - fixed64_wide (floor0.25): +0.3514 [+0.3000, +0.4013] assays 83/84 proteins 72/73 p=1.57e-20  edge share 0.143
+  Top-k - fixed64_wide (center): +0.3833 [+0.3303, +0.4159] assays 84/84 proteins 73/73 p=2.12e-22  edge share 0.221
+  global_thresh_fold edge share 0.006
+  pca_64_fold edge share 0.161
+
+== Mechanism (fold 0, z-scored pre-Top-k code, entries with |value| > 100)
+  assays with any such entry: 84 of 84; median count 44
+  share from rare columns: median 1.000, min 0.768
+  test / largest training value: median 7.01; share of entries above the training maximum: median 1.000
+  training support of the column (fitting rows): median 1.0
+  clipping gain vs n_rare: rho -0.275 p=0.0113
+  clipping gain vs n_big: rho -0.154 p=0.162
+  clipping gain vs median_ratio_big: rho +0.087 p=0.43
+
+== Synthetic demonstration (median over 20 data sets)
+  z         dense +0.775 wide -0.117 wide+Top-k +0.285  Top-k cost -0.402
+  floor0.25 dense +0.774 wide +0.584 wide+Top-k +0.295  Top-k cost +0.289
+  center    dense +0.774 wide +0.695 wide+Top-k +0.337  Top-k cost +0.359
+  zclip     dense +0.773 wide +0.617 wide+Top-k +0.288  Top-k cost +0.329
+  rare units (median) 793
+
+== Appendix C: sampling and truncation
+low-coverage assays 44, high-coverage 40, truncated 9
+encode, z                    unweighted +0.2950 weighted +0.3215 [+0.2237, +0.5666] shift +0.0265 | truncated +0.2849 vs others +0.2997 p=0.426
+encode, nested               unweighted +0.0087 weighted +0.0080 [+0.0052, +0.0117] shift -0.0006 | truncated +0.0281 vs others +0.0067 p=0.020
+Top-k step, z                unweighted -0.2164 weighted -0.2270 [-0.4248, -0.1511] shift -0.0106 | truncated -0.1572 vs others -0.2355 p=0.418
+Top-k step, nested           unweighted +0.0254 weighted +0.0265 [+0.0129, +0.0382] shift +0.0012 | truncated +0.0255 vs others +0.0252 p=0.729
+dense - Top-k, z             unweighted +0.0594 weighted +0.0618 [+0.0480, +0.0849] shift +0.0024 | truncated +0.0488 vs others +0.0604 p=0.633
+dense - Top-k, nested        unweighted +0.0385 weighted +0.0390 [+0.0189, +0.0457] shift +0.0005 | truncated +0.0343 vs others +0.0390 p=0.840
+random - pre-Top-k, nested   unweighted +0.0150 weighted +0.0150 [+0.0115, +0.0190] shift -0.0000 | truncated +0.0386 vs others +0.0145 p=0.028
+largest shift 0.0265
+gap (z) vs coverage: rho +0.148 p=0.179
+gap (z) vs between_share: rho +0.019 p=0.866
+gap (nested) vs coverage: rho +0.030 p=0.788
+gap (nested) vs between_share: rho -0.119 p=0.281
+detectable |rho| at 80% power: 0.302
+
+== Appendix B: equivalence margin
+median |block 60 - final block| over 8 pairs: 0.0198; without RBD: 0.0161
+
+== Tables (values as written)
+stages Per-token standardization: $\mathbf{h}-\mathbf{t}$ -0.00012735743302336178 -0.0006343101916935628 -0.0012186432947812187 2.8271170586069427e-05 28
+stages Encoding: $\mathbf{t}-\mathbf{u}$ 0.29504574325944427 0.008656568841878376 0.0033728690715980336 0.01322930902647279 48
+stages Top-$k$: $\mathbf{u}-\mathbf{a}$ -0.21640296153806743 0.025351598037348322 0.014074949283251577 0.03573399999844079 62
+stages Dense input $-$ Top-$k$ code: $\mathbf{h}-\mathbf{a}$ 0.05944084971953453 0.03849818774453104 0.02578860535675509 0.0458058004493479 60
+stages Random projection $-$ pre-Top-$k$ code 0.22339571568276137 0.01499468924108277 0.01031672613177792 0.020434871571401798 58
+matrix z [np.float64(0.5075), np.float64(0.5055), np.float64(0.1666), np.float64(0.447)] 0.29504574325944427 -0.21640296153806743 0.05944084971953453 0.22339571568276137
+matrix maxabs [np.float64(0.5078), np.float64(0.5015), np.float64(0.3581), np.float64(0.4747)] 0.1138758067813182 -0.06548488553691306 0.0312793486181 0.10980824607328038
+matrix zclip [np.float64(0.5078), np.float64(0.5058), np.float64(0.4805), np.float64(0.4466)] 0.04223542593431133 0.01824790768636586 0.0609456858012003 0.04538979357478484
+matrix floor0.10 [np.float64(0.5078), np.float64(0.5057), np.float64(0.4822), np.float64(0.4497)] 0.04180994527398815 0.014396179709641146 0.0566124713956801 0.04329908455537734
+matrix floor0.25 [np.float64(0.5079), np.float64(0.5059), np.float64(0.4931), np.float64(0.4632)] 0.027340618684514595 0.021443682515760648 0.048496974061514625 0.03210749978308258
+matrix floor0.50 [np.float64(0.5081), np.float64(0.5063), np.float64(0.5006), np.float64(0.4641)] 0.011549599494415863 0.024789311241846357 0.040777018519204344 0.021465544138932424
+matrix floor0.75 [np.float64(0.5082), np.float64(0.5081), np.float64(0.4968), np.float64(0.4708)] 0.006278100320438629 0.024980808609998545 0.03348953432693902 0.013156958561844206
+matrix center [np.float64(0.5119), np.float64(0.509), np.float64(0.4897), np.float64(0.4671)] 0.002297639915203556 0.019917384548486183 0.03268522976125471 0.010292952494572738
+matrix nested [np.float64(0.5136), np.float64(0.5106), np.float64(0.4914), np.float64(0.4675)] 0.008656568841878376 0.025351598037348322 0.03849818774453104 0.01499468924108277
+matrix sup1 [np.float64(0.508), np.float64(0.5056), np.float64(0.4912), np.float64(0.4532)] 0.026553703384171096 0.01001896706504666 0.04040459693170981 0.03040946108389614
+matrix sup5 [np.float64(0.5061), np.float64(0.5036), np.float64(0.495), np.float64(0.416)] 0.009256627917363036 0.08652083472838987 0.09676297123693689 0.015543910668476102
+matrix binary [np.float64(0.4631), np.float64(0.4655), np.float64(0.4607), np.float64(0.4415)] 0.0034200878225616738 0.010298210306002364 0.017097242083041916 0.04356715466392164
+matrix_spearman z [np.float64(0.6986), np.float64(0.7007), np.float64(0.5909), np.float64(0.6519)] 0.08791583176286355 -0.047125851111417316 0.04532910845561017 0.07941628722844696
+matrix_spearman maxabs [np.float64(0.7043), np.float64(0.702), np.float64(0.6719), np.float64(0.668)] 0.030909250506998165 -0.0010733734592637267 0.022325874708103766 0.036864827337213746
+matrix_spearman zclip [np.float64(0.6979), np.float64(0.7008), np.float64(0.6797), np.float64(0.6577)] 0.026353656888197075 0.015999271218591404 0.04504996918373483 0.029192813373358162
+matrix_spearman floor0.10 [np.float64(0.6982), np.float64(0.7009), np.float64(0.6773), np.float64(0.6579)] 0.024177525349760753 0.01648816537156428 0.0401646617249945 0.029576995855353005
+matrix_spearman floor0.25 [np.float64(0.6984), np.float64(0.6995), np.float64(0.689), np.float64(0.6615)] 0.014454687405516253 0.017658226971996205 0.038171495932952715 0.021284968630540302
+matrix_spearman floor0.50 [np.float64(0.6976), np.float64(0.6989), np.float64(0.6976), np.float64(0.6623)] 0.008323869050746446 0.01883749646387406 0.02900071388147979 0.014260807831037725
+matrix_spearman floor0.75 [np.float64(0.6952), np.float64(0.6972), np.float64(0.6974), np.float64(0.6655)] 0.0056044779518262255 0.02129233126474739 0.025381326239736157 0.011127112606645895
+matrix_spearman center [np.float64(0.6947), np.float64(0.6963), np.float64(0.695), np.float64(0.6551)] 0.0016803722518270447 0.018144922114138373 0.023797601901857424 0.0072391663682993546
+matrix_spearman nested [np.float64(0.6955), np.float64(0.6992), np.float64(0.6972), np.float64(0.6665)] 0.0036838143682014213 0.01776444743988581 0.021317674732352465 0.009029955931119327
+matrix_spearman sup1 [np.float64(0.6984), np.float64(0.7006), np.float64(0.6877), np.float64(0.6458)] 0.01895190872585467 0.01409896766078117 0.03044419717474095 0.021462953580759503
+matrix_spearman sup5 [np.float64(0.7011), np.float64(0.7005), np.float64(0.692), np.float64(0.6064)] 0.008688570700525922 0.05801799460551349 0.0682247238422245 0.014350859004836236
+matrix_spearman binary [np.float64(0.6563), np.float64(0.6555), np.float64(0.6695), np.float64(0.6521)] -0.0012043506074837507 0.009771823004096236 0.010451005213150899 0.030883200268641275
+reduction global_thresh z 0.0018856294546745825 -0.0037779983422494556 0.006799302608081703 38 0.8151212352249976
+reduction global_thresh floor0.25 -5.814009633110448e-05 -0.0019721531754816335 0.00141563478584672 37 1.0
+reduction global_thresh center -0.0010512617063340862 -0.002614923780415057 0.00017474101066472948 32 0.34918183817058834
+reduction pca_64 z 0.10224904786250863 0.065817943150669 0.12216085782779533 67 3.947260651543665e-14
+reduction pca_64 floor0.25 0.12246788012761378 0.07133485277061757 0.14445176995121867 68 3.4249061479387204e-15
+reduction pca_64 center 0.1251209990307759 0.08437187662057388 0.1731677123672705 72 1.5670109524204556e-20
+reduction random_k z 0.4712520023889753 0.4178695788485877 0.5702396659179017 72 1.5670109524204556e-20
+reduction random_k floor0.25 0.4742262845906649 0.4147467901163634 0.5607859044710675 72 1.5670109524204556e-20
+reduction random_k center 0.4768319565299922 0.43518017982743146 0.5874391449771552 72 1.5670109524204556e-20
+reduction rand_proj_topk z 0.028673198151210208 0.015014541625601896 0.04315128251143974 54 5.0622659111780655e-05
+reduction rand_proj_topk floor0.25 0.03984344381102353 0.027477046367065598 0.05238455556507926 57 1.5256583158538737e-06
+reduction rand_proj_topk center 0.057249063745617446 0.0425583712491389 0.0649742357325866 65 3.230981506909271e-12
+position $R^2$ z [np.float64(-0.0101), np.float64(0.0257), np.float64(-0.1322), np.float64(-0.0179)] 0.22283542253076166 -0.11675148319444345 0.04442784743982411 0.0804984455995009
+position $R^2$ floor0.25 [np.float64(-0.0224), np.float64(0.0247), np.float64(-0.0182), np.float64(-0.0115)] 0.06598334651531744 -0.0094582479785171 0.042110335107636204 0.06807405402352175
+position $R^2$ center [np.float64(-0.0031), np.float64(0.0282), np.float64(0.0513), np.float64(0.0181)] -0.0027053078076606004 0.007416090497373799 0.013427098813153557 -8.425699433790151e-05
+position $R^2$ nested [np.float64(-0.0352), np.float64(0.0376), np.float64(0.0128), np.float64(0.0033)] 0.0508380244726659 0.0035076321205525477 0.03197324459198839 -0.0028145766136773998
+position Spearman z [np.float64(0.0775), np.float64(0.2706), np.float64(-0.0476), np.float64(0.1457)] 0.2729593502102926 -0.14911106271479302 0.10555385563171979 0.21757489020010695
+position Spearman floor0.25 [np.float64(0.0828), np.float64(0.2789), np.float64(0.1507), np.float64(0.1735)] 0.0994022189517205 -0.024709615202570687 0.08765650125147001 0.0870762685390685
+position Spearman center [np.float64(0.0748), np.float64(0.2665), np.float64(0.2726), np.float64(0.2371)] 0.0021995007482559503 0.0171412897191374 0.02722389738076679 -0.0035937342882976994
+position Spearman nested [np.float64(0.0799), np.float64(0.2644), np.float64(0.2467), np.float64(0.1965)] 0.0269044216150382 0.012817586767504385 0.042683114998741396 0.006078033925868753
+ksweep 1 0.12908575633708558 0.12863724577121066
+ksweep 2 0.1763866942427414 0.1775619497715665
+ksweep 4 0.22027049279264382 0.2233303068228923
+ksweep 8 0.3072346548742473 0.3267584505430755
+ksweep 16 0.3822723951974055 0.3771901418055455
+ksweep 32 0.43273780529749395 0.4379870359018322
+ksweep 64 0.44698942403955616 0.4632041356586918
+ksweep 128 0.4646206309203333 0.4700812527837145
+ksweep 256 0.4687137964941881 0.4798267580829753
+ksweep 512 0.4277288891145339 0.4909396387653513
+ksweep 1024 0.1431402259243319 0.4934409391664719
+ksweep 2048 0.1683451609425069 0.4931178932450968
+ksweep 4096 0.16662349243594365 0.4931178932450968
+ksweep 16384 0.16662349243594365 0.4931178932450968
+blockval dense median R2: z 0.3625, centring 0.4636
+blockval z [np.float64(0.3949), np.float64(-0.3069), np.float64(0.064), np.float64(0.3766)]
+blockval z [np.float64(0.295), np.float64(-0.2164), np.float64(0.0594), np.float64(0.2234)]
+blockval zclip [np.float64(0.0293), np.float64(0.0124), np.float64(0.0556), np.float64(0.057)]
+blockval zclip [np.float64(0.0422), np.float64(0.0182), np.float64(0.0609), np.float64(0.0454)]
+blockval floor0.25 [np.float64(0.027), np.float64(0.0084), np.float64(0.0424), np.float64(0.0726)]
+blockval floor0.25 [np.float64(0.0273), np.float64(0.0214), np.float64(0.0485), np.float64(0.0321)]
+blockval center [np.float64(0.0237), np.float64(0.0113), np.float64(0.054), np.float64(0.0294)]
+blockval center [np.float64(0.0023), np.float64(0.0199), np.float64(0.0327), np.float64(0.0103)]
+blockval sup5 [np.float64(0.0152), np.float64(0.0656), np.float64(0.1029), np.float64(0.0578)]
+blockval sup5 [np.float64(0.0093), np.float64(0.0865), np.float64(0.0968), np.float64(0.0155)]
+blockval nested [np.float64(0.0083), np.float64(0.0151), np.float64(0.0248), np.float64(0.0224)]
+blockval nested [np.float64(0.0087), np.float64(0.0254), np.float64(0.0385), np.float64(0.015)]
+sampling encode, z 0.2950457432594442 0.3214983768795859 0.2848707397540014 0.2997018927572107 0.426374068680618
+sampling encode, nested 0.0086565688418783 0.0080104064594008 0.0280965665486314 0.0067138746787711 0.019891567891622
+sampling Top-k step, z -0.2164029615380674 -0.2269702948956333 -0.1571709384711078 -0.2355096215078851 0.418012763557394
+sampling Top-k step, nested 0.0253515980373483 0.0265291416270063 0.0255385506768009 0.0251646453978956 0.7285246581037494
+sampling dense - Top-k, z 0.0594408497195345 0.0618479245793916 0.0487640434668572 0.0604105368889743 0.6331862415023954
+sampling dense - Top-k, nested 0.038498187744531 0.038976434804949 0.0342609641495046 0.0389684024824028 0.8395505386176719
+sampling random - pre-Top-k, nested 0.0149946892410827 0.0149946892410827 0.0386173954218052 0.0145456941993289 0.027932816764225
+layer 20 z zscored preact 0.33196736817557576 0.25233423968083835 0.4934810866262267 73
+layer 20 z preact topk -0.28745548267245213 -0.4721171121680259 -0.21563645304914558 0
+layer 20 z dense topk 0.03252490367268107 0.02471903169039963 0.041858963362942744 63
+layer 20 nested zscored preact -0.01210386987529588 -0.01689981757210729 -0.00892571514046503 14
+layer 20 nested preact topk 0.021010399684517178 0.012390817866429774 0.029397931806570243 57
+layer 20 nested dense topk 0.0032247113081038947 0.0004067430994555976 0.011176441817120103 47
+layer 40 z zscored preact 0.1816591735831074 0.11899662382695475 0.29780658102593044 72
+layer 40 z preact topk -0.13297075348331935 -0.23361292558349547 -0.0800409765413479 9
+layer 40 z dense topk 0.045387989004434026 0.0383382725311503 0.05483103110260262 68
+layer 40 nested zscored preact -0.012428000291453134 -0.015643043203256907 -0.008072220437714606 18
+layer 40 nested preact topk 0.03511357453210745 0.027225205656423612 0.041937422656393004 68
+layer 40 nested dense topk 0.021223922088865033 0.014892913609014652 0.02995234281733114 62
+layer 60 z zscored preact 0.29504574325944427 0.2237242577605255 0.4022296559552838 72
+layer 60 z preact topk -0.21640296153806743 -0.2774474150929035 -0.15114240493373188 1
+layer 60 z dense topk 0.05944084971953453 0.04837995077556001 0.08069225289807669 68
+layer 60 nested zscored preact 0.008656568841878376 0.0033728690715980336 0.01322930902647279 48
+layer 60 nested preact topk 0.025351598037348322 0.014074949283251577 0.03573399999844079 62
+layer 60 nested dense topk 0.03849818774453104 0.02578860535675509 0.0458058004493479 60
+layer 70 z zscored preact 0.3372037537994024 0.2815351385640902 0.46759822716885413 70
+layer 70 z preact topk -0.24793300741773006 -0.3361152136898288 -0.17809975991669058 4
+layer 70 z dense topk 0.06765331216441381 0.048764743125638166 0.09191553969275512 69
+layer 70 nested zscored preact 0.003701496054097697 -0.0018713192252630961 0.007363718586013535 45
+layer 70 nested preact topk 0.031474880740347655 0.01649805398844284 0.042461546239518394 63
+layer 70 nested dense topk 0.03205355131618942 0.020742409459349576 0.04944380707002213 64
+interplm 18 84 0.45441470005988777 0.020840795750113494 0.3642847231530928 0.09312547225467685 0.013697085976765555 [np.float64(0.0018476077418947), np.float64(0.3102216082919059), np.float64(0.4689008565722358), np.float64(0.46511392057996437)]
+interplm 24 84 0.38852479067821427 0.03593458661834226 0.3143438629137615 0.10183518548696496 0.021967711609828855 [np.float64(0.0568067172009274), np.float64(0.29040878638010037), np.float64(0.46251792661098823), np.float64(0.4596696733231423)]
+interplm 30 84 0.5347861917796343 0.020051943182025272 0.4713185388381094 0.10816857584459871 0.011669726185039253 [np.float64(-0.0220088204086097), np.float64(0.2774555494306455), np.float64(0.507182916424697), np.float64(0.5022313562792937)]
+

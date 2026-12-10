@@ -1,0 +1,57 @@
+SAE minus fine-tuned ESM-2, mean test Spearman over 9 runs
+conv                                 center  clip_rare  floor25  selected  standard
+dataset                  train_size                                                
+DLG4_HUMAN_Faure_2021    6            0.015      0.024    0.018     0.025     0.025
+                         8           -0.059      0.046    0.036     0.046     0.046
+                         24          -0.019      0.017    0.015     0.001     0.017
+                         96           0.001      0.015    0.008    -0.008     0.015
+                         384          0.006     -0.001    0.000    -0.002    -0.001
+F7YBW8_MESOW_Ding_2023   6           -0.003      0.012    0.012     0.012     0.012
+                         8            0.028      0.014    0.019     0.014     0.014
+                         24           0.020      0.001    0.006     0.002     0.001
+                         96          -0.006     -0.010   -0.005    -0.011    -0.010
+                         384         -0.006     -0.018   -0.014    -0.006    -0.019
+GFP_AEQVI_Sarkisyan_2016 6            0.002      0.057    0.060     0.052     0.052
+                         8            0.012      0.083    0.077     0.085     0.085
+                         24           0.012      0.097    0.077     0.020     0.098
+                         96          -0.005      0.080    0.067     0.018     0.079
+                         384          0.019      0.055    0.056     0.043     0.052
+GRB2_HUMAN_Faure_2021    6           -0.008     -0.018   -0.022    -0.018    -0.018
+                         8            0.049      0.031    0.041     0.030     0.030
+                         24           0.016      0.010    0.021     0.018     0.010
+                         96          -0.002      0.032    0.029     0.020     0.031
+                         384         -0.003     -0.006   -0.000    -0.004    -0.007
+SPG1_STRSG_Olson_2014    6            0.020      0.036    0.036     0.036     0.036
+                         8            0.038     -0.014    0.010    -0.014    -0.014
+                         24           0.007      0.051    0.068     0.005     0.051
+                         96           0.038      0.023    0.028     0.046     0.023
+                         384          0.005     -0.006    0.000     0.002    -0.006
+SPG1_STRSG_Wu_2016       6           -0.022      0.027    0.034     0.027     0.027
+                         8            0.018      0.021    0.013     0.021     0.021
+                         24          -0.027      0.017    0.017    -0.024     0.017
+                         96          -0.043      0.039    0.037    -0.043     0.039
+                         384         -0.009     -0.019   -0.020    -0.018    -0.019
+center     sign agrees with StandardScaler in 19 of 30 cells; median |change| 0.0173, max 0.1046
+floor25    sign agrees with StandardScaler in 27 of 30 cells; median |change| 0.0058, max 0.0238
+clip_rare  sign agrees with StandardScaler in 30 of 30 cells; median |change| 0.0002, max 0.0053
+selected   sign agrees with StandardScaler in 26 of 30 cells; median |change| 0.0012, max 0.0822
+standard   SAE ahead in 22 of 30 cells
+center     SAE ahead in 17 of 30 cells
+floor25    SAE ahead in 25 of 30 cells
+clip_rare  SAE ahead in 22 of 30 cells
+selected   SAE ahead in 20 of 30 cells
+standard   mean SAE - ft over cells +0.0230; training size <= 24 +0.0285; >= 96 +0.0147
+center     mean SAE - ft over cells +0.0031; training size <= 24 +0.0055; >= 96 -0.0005
+floor25    mean SAE - ft over cells +0.0241; training size <= 24 +0.0299; >= 96 +0.0155
+clip_rare  mean SAE - ft over cells +0.0233; training size <= 24 +0.0286; >= 96 +0.0153
+selected   mean SAE - ft over cells +0.0125; training size <= 24 +0.0189; >= 96 +0.0029
+selected convention chosen: standard 0.49, center 0.44, floor25 0.08
+
+Mean test Spearman over all cells
+model          ft     sae
+conv                     
+center     0.4238  0.4269
+clip_rare  0.4126  0.4358
+floor25    0.4153  0.4395
+selected   0.4181  0.4306
+standard   0.4126  0.4355

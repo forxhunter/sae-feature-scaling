@@ -1,0 +1,92 @@
+{
+  "datasets": [
+    "oxda",
+    "kras",
+    "pten",
+    "rbd"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "train_frac": 0.7,
+  "val_frac": 0.15,
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0,
+    10000.0,
+    100000.0
+  ],
+  "tau_quantile_grid": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "lambda_group_grid": [
+    0.0,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "lambda_plm_grid": [
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "scaling": "floor0.25",
+  "k_primary": 24,
+  "k_grid": [
+    12,
+    24,
+    48,
+    96
+  ],
+  "joint_top_quantile": 0.9,
+  "n_random_draws": 5,
+  "methods": [
+    "objective_only",
+    "sae_featureboost",
+    "random_sparse",
+    "shuffled_group",
+    "shared_negative",
+    "dense_matched",
+    "dense_l60_matched",
+    "dense_objective_only",
+    "dense_l60_objective_only",
+    "antagonistic_reward",
+    "coefficient_weighted",
+    "objective_plus_plm",
+    "sae_featureboost_plus_plm"
+  ],
+  "python": "3.13.12",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "numpy": "2.4.1",
+  "scipy": "1.17.1",
+  "pandas": "2.3.1",
+  "torch": "2.12.0.dev20260408+cu128",
+  "git_commit": "d938f1b9da044a13a5f1f22a67001a961f44a4e1"
+}

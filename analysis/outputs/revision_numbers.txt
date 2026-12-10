@@ -1,0 +1,125 @@
+== Assay selection (scaleup_select_assays.py logic, metadata only)
+substitution assays in ProteinGym: 217
+with at least 300 single-substitution variants: 202
+coverage below 0.75: 46; at or above 0.75: 156
+selected: 86 (low 46, high 40); analysed: 84; excluded: ['POLG_HCVJF_Qi_2014', 'UBE4B_MOUSE_Starita_2013']
+analysed assays below 0.75: 44; pool after the same exclusions: 200
+POLG_HCVJF_Qi_2014: single substitutions within the first 1024 residues: 0 (extraction threshold 200)
+UBE4B_MOUSE_Starita_2013: single substitutions within the first 1024 residues: 0 (extraction threshold 200)
+
+== Library and fitting sizes
+variants per assay: min 326, median 1207.0, max 1494
+median fitting size (0.8 x 0.85 x median n): 821; sqrt(n_f - 1) = 28.6; 7 sqrt(n_f) = 201
+variants at 1-based sites 1022 or above, over the analysed assays: 0
+
+== Live and rare latents (study6_conditioning_full.csv, all variants of each assay)
+pre-Top-k: live median 9796, rare median 2042, smallest live SD median 3.44e-06
+Top-k: live median 1279, rare median 305, smallest live SD median 3.44e-02
+
+== Share of folds with the selected penalty at a grid edge (random folds, seed 11)
+dense: max over conventions 1.2% (binary)
+zscored: max over conventions 1.4% (binary)
+preact: max over conventions 2.9% (z)
+topk: max over conventions 2.4% (sup5)
+largest of the four: 2.9%
+
+== 20-assay subset of the original submission (soundness_checks.csv)
+assays 20; dense median under z 0.390; under floor 0.387; median paired change -0.0023
+
+== Stored Top-k codes (released module, float16) against recomputed codes (check_stored_codes.py), median across assays [min, max]
+assays 84
+nonzero entries of the recomputed code also nonzero in the stored code: 0.9997 [0.9995, 0.9998]
+variants with identical support: 0.980 [0.965, 0.990]
+rare latents of the Top-k code: 305 [15, 2604]
+rare latents with identical support: 0.985 [0.875, 1.000]
+nonzero entries of rare latents also nonzero in the stored code: 0.9986 [0.9706, 1.0000]
+median relative difference of shared values: 3.4e-04 [2.9e-04, 3.8e-04]
+median relative difference of shared values, rare latents: 3.7e-04 [3.1e-04, 4.6e-04]
+99th percentile of the relative difference: 0.0014 [0.0012, 0.0017]
+99th percentile of the relative difference, rare latents: 0.0014 [0.0011, 0.0018]
+
+== 20-assay subset of the original floor sweep: paired comparison with the dense input
+original protocol: dense median under z 0.390; under centring 0.512
+  floor q=0.10: pre-Top-k median 0.347; dense (z) minus pre-Top-k, paired median +0.050; pre-Top-k ahead on 6 of 20 assays
+  floor q=0.25: pre-Top-k median 0.415; dense (z) minus pre-Top-k, paired median +0.006; pre-Top-k ahead on 9 of 20 assays
+  floor q=0.50: pre-Top-k median 0.526; dense (z) minus pre-Top-k, paired median -0.012; pre-Top-k ahead on 12 of 20 assays
+  floor q=0.75: pre-Top-k median 0.484; dense (z) minus pre-Top-k, paired median -0.010; pre-Top-k ahead on 13 of 20 assays
+main protocol: dense median under z 0.616; under centring 0.608
+  floor q=0.10: pre-Top-k median 0.579; dense (z) minus pre-Top-k, paired median +0.054; pre-Top-k ahead on 1 of 20 assays
+  floor q=0.25: pre-Top-k median 0.597; dense (z) minus pre-Top-k, paired median +0.025; pre-Top-k ahead on 2 of 20 assays
+  floor q=0.50: pre-Top-k median 0.618; dense (z) minus pre-Top-k, paired median +0.010; pre-Top-k ahead on 4 of 20 assays
+  floor q=0.75: pre-Top-k median 0.626; dense (z) minus pre-Top-k, paired median +0.003; pre-Top-k ahead on 8 of 20 assays
+
+== Random projection minus pre-Top-k code, original protocol
+original run (study7_stages_fair.csv): z-scored projection minus z-scored code 0.382; z-scored projection minus floored code 0.032
+re-run (study10): z on both 0.377; floor q=0.25 on both 0.073
+
+== Largest standardized test value under z-scoring (maximum over folds, per assay)
+dense input: median over assays 20; assays with a value above 100: 0 of 84; share of test variants with a value above 100: median 0.000
+pre-Top-k code: median over assays 18823; assays with a value above 100: 84 of 84; share of test variants with a value above 100: median 0.065
+Top-k code: median over assays 54; assays with a value above 100: 17 of 84; share of test variants with a value above 100: median 0.000
+
+== Block 60, paired changes for the Top-k code (protein bootstrap, 95%)
+gap dense - Top-k: z minus selected: +0.030 [+0.020, +0.035] proteins 62/73 p=9.1e-10
+Top-k code: selected minus z: +0.031 [+0.022, +0.038] proteins 65/73 p=3.2e-12
+Top-k code: validation and test values clipped minus z: +0.001 [+0.001, +0.002] proteins 62/73 p=9.1e-10
+Top-k code: max-abs minus z: +0.025 [+0.018, +0.030] proteins 69/73 p=2.4e-16
+Top-k code: centring minus z: +0.036 [+0.025, +0.042] proteins 65/73 p=3.2e-12
+pre-Top-k code: selected minus z: +0.280 [+0.209, +0.386] proteins 72/73 p=1.6e-20
+share of the z-scored gap removed (ratio of medians): 0.35
+
+== Equivalence margin: |block 60 - final block| in R2, eight library-property pairs
+OXDA activity 0.007; OXDA expression 0.006; KRAS abundance 0.021; KRAS binding 0.013; PTEN abundance 0.019; PTEN activity 0.024; RBD expression 0.092; RBD binding 0.076
+range 0.006 to 0.092; median from the rounded table values 0.020
+
+== Random folds, site + amino-acid baseline
+site_aa median R2 0.433; dense - site_aa +0.081 [+0.056, +0.104]
+
+== Position-held-out folds: does the validation block share a site with the fitting set?
+assays in which some fold has a site in both fitting and validation sets: 80 of 84; share of validation variants at a shared site, per fold: median 0.030, max 0.273
+test variants never share a site with fitting or validation variants (asserted)
+
+== Released codes: median gap to the dense input (z, selected) and share removed (1 - ratio of medians)
+InterPLM L1 code, ESM-2 layer 18: +0.454 -> +0.021, share removed 0.95 (95%), assays 84
+InterPLM L1 code, ESM-2 layer 24: +0.389 -> +0.036, share removed 0.91 (91%), assays 84
+InterPLM L1 code, ESM-2 layer 30: +0.535 -> +0.020, share removed 0.96 (96%), assays 84
+Top-k code, ESMC-6B block 20: +0.033 -> +0.003, share removed 0.90 (90%), assays 84
+Top-k code, ESMC-6B block 40: +0.045 -> +0.021, share removed 0.53 (53%), assays 84
+Top-k code, ESMC-6B block 60: +0.059 -> +0.038, share removed 0.35 (35%), assays 84
+Top-k code, ESMC-6B block 70: +0.068 -> +0.032, share removed 0.53 (53%), assays 84
+pre-Top-k code, ESMC-6B block 60 (intermediate): +0.295 -> +0.007, share removed 0.98 (98%), assays 84
+InterProt Top-k code, ESM-2 layer 16: +0.057 -> +0.030, share removed 0.47 (47%), assays 84
+InterProt Top-k code, ESM-2 layer 24: +0.062 -> +0.037, share removed 0.41 (41%), assays 84
+InterProt Top-k code, ESM-2 layer 32: +0.066 -> +0.027, share removed 0.59 (59%), assays 84
+
+== Share removed with a 95% protein-bootstrap interval, and the paired reduction of the gap (z minus selected)
+InterPLM L1 code, ESM-2 layer 18: share removed 95% [94%, 97%]; paired reduction of the gap +0.411 [+0.325, +0.574] proteins 72/73 p=1.6e-20
+InterPLM L1 code, ESM-2 layer 24: share removed 91% [88%, 94%]; paired reduction of the gap +0.346 [+0.281, +0.515] proteins 72/73 p=1.6e-20
+InterPLM L1 code, ESM-2 layer 30: share removed 96% [94%, 98%]; paired reduction of the gap +0.511 [+0.347, +0.767] proteins 72/73 p=1.6e-20
+Top-k code, ESMC-6B block 20: share removed 90% [69%, 99%]; paired reduction of the gap +0.028 [+0.020, +0.033] proteins 66/73 p=3.8e-13
+Top-k code, ESMC-6B block 40: share removed 53% [39%, 65%]; paired reduction of the gap +0.025 [+0.020, +0.031] proteins 67/73 p=3.9e-14
+Top-k code, ESMC-6B block 60: share removed 35% [23%, 53%]; paired reduction of the gap +0.030 [+0.020, +0.035] proteins 62/73 p=9.1e-10
+Top-k code, ESMC-6B block 70: share removed 53% [34%, 66%]; paired reduction of the gap +0.038 [+0.032, +0.044] proteins 65/73 p=3.2e-12
+pre-Top-k code, ESMC-6B block 60 (intermediate): share removed 98% [95%, 99%]; paired reduction of the gap +0.281 [+0.204, +0.387] proteins 72/73 p=1.6e-20
+InterProt Top-k code, ESM-2 layer 16: share removed 47% [31%, 61%]; paired reduction of the gap +0.031 [+0.025, +0.039] proteins 63/73 p=1.6e-10
+InterProt Top-k code, ESM-2 layer 24: share removed 41% [24%, 60%]; paired reduction of the gap +0.025 [+0.018, +0.033] proteins 63/73 p=1.6e-10
+InterProt Top-k code, ESM-2 layer 32: share removed 59% [44%, 67%]; paired reduction of the gap +0.039 [+0.032, +0.047] proteins 69/73 p=2.4e-16
+
+== Lead over the site plus amino-acid baseline, random folds, selected convention (ESMC-6B; baseline from study13)
+baseline median R2 0.433; dense input (block 60) minus baseline +0.069 [+0.045, +0.107] proteins 63/73
+block 20 dense minus baseline: +0.027 [+0.014, +0.044] proteins 58/73 p=4.1e-07
+block 20 preact minus baseline: +0.043 [+0.025, +0.068] proteins 63/73 p=1.6e-10
+block 20 topk minus baseline: +0.029 [+0.011, +0.042] proteins 58/73 p=4.1e-07
+block 20 topk minus baseline, both z-scored: +0.006 [-0.003, +0.018] proteins 43/73 p=1.6e-01
+block 40 dense minus baseline: +0.039 [+0.016, +0.059] proteins 55/73 p=1.7e-05
+block 40 preact minus baseline: +0.046 [+0.027, +0.075] proteins 62/73 p=9.1e-10
+block 40 topk minus baseline: +0.012 [+0.005, +0.028] proteins 50/73 p=2.1e-03
+block 40 topk minus baseline, both z-scored: -0.013 [-0.022, -0.001] proteins 28/73 p=6.0e-02
+block 60 dense minus baseline: +0.069 [+0.045, +0.107] proteins 63/73 p=1.6e-10
+block 60 preact minus baseline: +0.064 [+0.037, +0.097] proteins 59/73 p=1.0e-07
+block 60 topk minus baseline: +0.046 [+0.021, +0.061] proteins 60/73 p=2.3e-08
+block 60 topk minus baseline, both z-scored: +0.012 [+0.002, +0.021] proteins 47/73 p=1.9e-02
+block 70 dense minus baseline: +0.069 [+0.042, +0.107] proteins 67/73 p=3.9e-14
+block 70 preact minus baseline: +0.073 [+0.044, +0.107] proteins 65/73 p=3.2e-12
+block 70 topk minus baseline: +0.046 [+0.031, +0.063] proteins 57/73 p=1.5e-06
+block 70 topk minus baseline, both z-scored: +0.016 [+0.004, +0.024] proteins 47/73 p=1.9e-02

@@ -1,0 +1,261 @@
+== E8: released InterPLM L1 code and its Top-64 cut, random folds, 84 assays
+-- layer 18
+  z       median R2: dense +0.4873  full code +0.0018  cut code +0.4104
+     dense - full code: +0.4544 [+0.3552, +0.6112] assays 83/84 proteins 72/73 p=1.57e-20
+     dense - cut code:  +0.0641 [+0.0519, +0.0786] assays 80/84 proteins 70/73 p=1.37e-17
+     full - cut code:   -0.3653 [-0.5098, -0.2643] assays 2/84 proteins 1/73 p=1.57e-20
+  zclip   median R2: dense +0.4874  full code +0.4524  cut code +0.4200
+     dense - full code: +0.0379 [+0.0266, +0.0466] assays 72/84 proteins 63/73 p=1.55e-10
+     dense - cut code:  +0.0581 [+0.0438, +0.0750] assays 79/84 proteins 69/73 p=2.44e-16
+     full - cut code:   +0.0203 [+0.0127, +0.0280] assays 69/84 proteins 62/73 p=9.09e-10
+  center  median R2: dense +0.4869  full code +0.4689  cut code +0.4434
+     dense - full code: +0.0234 [+0.0171, +0.0313] assays 68/84 proteins 58/73 p=4.09e-07
+     dense - cut code:  +0.0386 [+0.0249, +0.0474] assays 73/84 proteins 64/73 p=2.38e-11
+     full - cut code:   +0.0101 [+0.0062, +0.0164] assays 71/84 proteins 61/73 p=4.80e-09
+  nested  median R2: dense +0.4878  full code +0.4651  cut code +0.4421
+     dense - full code: +0.0208 [+0.0138, +0.0254] assays 71/84 proteins 60/73 p=2.31e-08
+     dense - cut code:  +0.0361 [+0.0271, +0.0495] assays 74/84 proteins 64/73 p=2.38e-11
+     full - cut code:   +0.0170 [+0.0113, +0.0234] assays 66/84 proteins 58/73 p=4.09e-07
+  full code, clipped - z: +0.3659 [+0.2775, +0.5521] assays 83/84 proteins 72/73 p=1.57e-20
+  cut code, clipped - z:  +0.0043 [+0.0028, +0.0054] assays 74/84 proteins 65/73 p=3.23e-12
+  cut code - full code under z: +0.3653 [+0.2643, +0.5098] assays 82/84 proteins 72/73 p=1.57e-20
+  cut code, reduction of its gap to the dense input from z to selected: +0.0318 [+0.0227, +0.0367] assays 71/84 proteins 65/73 p=3.23e-12
+  cut code, selected - z: +0.0338 [+0.0232, +0.0402] assays 72/84 proteins 66/73 p=3.85e-13
+  clipping change of the cut code as a share of that of the full code (ratio of medians): 0.012
+-- layer 24
+  z       median R2: dense +0.4835  full code +0.0568  cut code +0.3956
+     dense - full code: +0.3885 [+0.3177, +0.5642] assays 83/84 proteins 72/73 p=1.57e-20
+     dense - cut code:  +0.0860 [+0.0701, +0.1100] assays 80/84 proteins 70/73 p=1.37e-17
+     full - cut code:   -0.3043 [-0.4942, -0.2249] assays 4/84 proteins 4/73 p=2.44e-16
+  zclip   median R2: dense +0.4833  full code +0.4438  cut code +0.4351
+     dense - full code: +0.0475 [+0.0366, +0.0625] assays 73/84 proteins 66/73 p=3.85e-13
+     dense - cut code:  +0.0579 [+0.0486, +0.0745] assays 76/84 proteins 69/73 p=2.44e-16
+     full - cut code:   +0.0101 [+0.0062, +0.0147] assays 64/84 proteins 57/73 p=1.53e-06
+  center  median R2: dense +0.4807  full code +0.4625  cut code +0.4429
+     dense - full code: +0.0383 [+0.0260, +0.0442] assays 72/84 proteins 63/73 p=1.55e-10
+     dense - cut code:  +0.0389 [+0.0282, +0.0501] assays 74/84 proteins 65/73 p=3.23e-12
+     full - cut code:   +0.0031 [+0.0020, +0.0049] assays 67/84 proteins 56/73 p=5.27e-06
+  nested  median R2: dense +0.4839  full code +0.4597  cut code +0.4512
+     dense - full code: +0.0359 [+0.0234, +0.0455] assays 72/84 proteins 64/73 p=2.38e-11
+     dense - cut code:  +0.0400 [+0.0293, +0.0504] assays 76/84 proteins 67/73 p=3.95e-14
+     full - cut code:   +0.0057 [+0.0019, +0.0089] assays 55/84 proteins 46/73 p=3.44e-02
+  full code, clipped - z: +0.3190 [+0.2671, +0.5103] assays 83/84 proteins 72/73 p=1.57e-20
+  cut code, clipped - z:  +0.0112 [+0.0089, +0.0207] assays 72/84 proteins 63/73 p=1.55e-10
+  cut code - full code under z: +0.3043 [+0.2249, +0.4942] assays 80/84 proteins 69/73 p=2.44e-16
+  cut code, reduction of its gap to the dense input from z to selected: +0.0480 [+0.0356, +0.0603] assays 75/84 proteins 66/73 p=3.85e-13
+  cut code, selected - z: +0.0484 [+0.0378, +0.0611] assays 78/84 proteins 68/73 p=3.42e-15
+  clipping change of the cut code as a share of that of the full code (ratio of medians): 0.035
+-- layer 30
+  z       median R2: dense +0.5173  full code -0.0220  cut code +0.4389
+     dense - full code: +0.5348 [+0.3873, +0.7858] assays 84/84 proteins 73/73 p=2.12e-22
+     dense - cut code:  +0.0702 [+0.0579, +0.0820] assays 79/84 proteins 68/73 p=3.42e-15
+     full - cut code:   -0.4337 [-0.7340, -0.3087] assays 0/84 proteins 0/73 p=2.12e-22
+  zclip   median R2: dense +0.5174  full code +0.4691  cut code +0.4514
+     dense - full code: +0.0439 [+0.0361, +0.0528] assays 76/84 proteins 65/73 p=3.23e-12
+     dense - cut code:  +0.0589 [+0.0483, +0.0690] assays 80/84 proteins 69/73 p=2.44e-16
+     full - cut code:   +0.0141 [+0.0076, +0.0193] assays 61/84 proteins 56/73 p=5.27e-06
+  center  median R2: dense +0.5146  full code +0.5072  cut code +0.4868
+     dense - full code: +0.0128 [+0.0076, +0.0175] assays 59/84 proteins 52/73 p=3.71e-04
+     dense - cut code:  +0.0220 [+0.0146, +0.0283] assays 64/84 proteins 54/73 p=5.06e-05
+     full - cut code:   +0.0056 [+0.0036, +0.0082] assays 65/84 proteins 60/73 p=2.31e-08
+  nested  median R2: dense +0.5151  full code +0.5022  cut code +0.4849
+     dense - full code: +0.0201 [+0.0126, +0.0287] assays 66/84 proteins 56/73 p=5.27e-06
+     dense - cut code:  +0.0282 [+0.0188, +0.0318] assays 68/84 proteins 59/73 p=1.01e-07
+     full - cut code:   +0.0053 [+0.0020, +0.0089] assays 54/84 proteins 48/73 p=9.54e-03
+  full code, clipped - z: +0.4872 [+0.3259, +0.7536] assays 84/84 proteins 73/73 p=2.12e-22
+  cut code, clipped - z:  +0.0068 [+0.0049, +0.0088] assays 73/84 proteins 64/73 p=2.38e-11
+  cut code - full code under z: +0.4337 [+0.3087, +0.7340] assays 84/84 proteins 73/73 p=2.12e-22
+  cut code, reduction of its gap to the dense input from z to selected: +0.0396 [+0.0331, +0.0485] assays 75/84 proteins 65/73 p=3.23e-12
+  cut code, selected - z: +0.0404 [+0.0329, +0.0493] assays 78/84 proteins 68/73 p=3.42e-15
+  clipping change of the cut code as a share of that of the full code (ratio of medians): 0.014
+
+== E9: clipping with positions held out, assays 84 (complete rows 84)
+-- ESMC-6B block 20
+  topk: median R2 z -0.0450  clipped -0.0313  rare clipped -0.0365
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0054 [+0.0019, +0.0187] assays 58/84 proteins 49/73 p=4.63e-03
+     rare clipped - z: +0.0058 [+0.0014, +0.0166] assays 57/84 proteins 49/73 p=4.63e-03
+     share of the change given by rare latents alone (ratio of medians): 1.08
+     dense - Top-k code, z:               +0.0095 [+0.0000, +0.0186] assays 51/84 proteins 46/73 p=3.44e-02
+     dense - Top-k code, clipped:         +0.0045 [-0.0004, +0.0183] assays 49/84 proteins 47/73 p=1.86e-02
+     dense - Top-k code, centring:        +0.0110 [-0.0006, +0.0259] assays 50/84 proteins 46/73 p=3.44e-02
+     reduction of the gap by clipping:    +0.0054 [+0.0019, +0.0187] assays 58/84 proteins 49/73 p=4.63e-03
+     reduction of the gap by centring:    +0.0067 [-0.0034, +0.0263] assays 50/84 proteins 43/73 p=1.60e-01
+     random folds, clipped - z (stored):  +0.0035 [+0.0021, +0.0058] assays 69/84 proteins 59/73 p=1.01e-07
+     random folds, reduction of the gap by centring:  +0.0218 [+0.0184, +0.0270] assays 69/84 proteins 60/73 p=2.31e-08
+     random folds, reduction of the gap by selection: +0.0282 [+0.0201, +0.0332] assays 76/84 proteins 66/73 p=3.85e-13
+     largest |z| in test, median over assays: 156
+  preact: median R2 z -0.0617  clipped -0.0163  rare clipped -0.0176
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0359 [+0.0113, +0.0730] assays 61/84 proteins 51/73 p=9.14e-04
+     rare clipped - z: +0.0393 [+0.0125, +0.0670] assays 61/84 proteins 52/73 p=3.71e-04
+     share of the change given by rare latents alone (ratio of medians): 1.09
+     dense - pre-Top-k code, z:           +0.0427 [+0.0142, +0.0658] assays 61/84 proteins 54/73 p=5.06e-05
+     dense - pre-Top-k code, clipped:     +0.0002 [-0.0126, +0.0055] assays 43/84 proteins 38/73 p=8.15e-01
+     largest |z| in test, median over assays: 60,998
+-- ESMC-6B block 40
+  topk: median R2 z -0.0378  clipped -0.0260  rare clipped -0.0254
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0019 [-0.0000, +0.0060] assays 49/84 proteins 42/73 p=2.42e-01
+     rare clipped - z: +0.0005 [-0.0005, +0.0059] assays 46/84 proteins 39/73 p=6.40e-01
+     share of the change given by rare latents alone (ratio of medians): 0.26
+     dense - Top-k code, z:               +0.0204 [+0.0028, +0.0368] assays 55/84 proteins 48/73 p=9.54e-03
+     dense - Top-k code, clipped:         +0.0124 [+0.0013, +0.0270] assays 53/84 proteins 46/73 p=3.44e-02
+     dense - Top-k code, centring:        +0.0002 [-0.0070, +0.0123] assays 44/84 proteins 39/73 p=6.40e-01
+     reduction of the gap by clipping:    +0.0019 [-0.0000, +0.0060] assays 49/84 proteins 42/73 p=2.42e-01
+     reduction of the gap by centring:    +0.0161 [-0.0036, +0.0394] assays 48/84 proteins 42/73 p=2.42e-01
+     random folds, clipped - z (stored):  +0.0034 [+0.0028, +0.0052] assays 73/84 proteins 62/73 p=9.09e-10
+     random folds, reduction of the gap by centring:  +0.0236 [+0.0157, +0.0337] assays 67/84 proteins 59/73 p=1.01e-07
+     random folds, reduction of the gap by selection: +0.0245 [+0.0203, +0.0307] assays 76/84 proteins 67/73 p=3.95e-14
+     largest |z| in test, median over assays: 170
+  preact: median R2 z -0.0518  clipped -0.0168  rare clipped -0.0190
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0418 [+0.0082, +0.0642] assays 57/84 proteins 51/73 p=9.14e-04
+     rare clipped - z: +0.0284 [+0.0024, +0.0666] assays 56/84 proteins 49/73 p=4.63e-03
+     share of the change given by rare latents alone (ratio of medians): 0.68
+     dense - pre-Top-k code, z:           +0.0328 [+0.0056, +0.0554] assays 58/84 proteins 49/73 p=4.63e-03
+     dense - pre-Top-k code, clipped:     +0.0000 [-0.0059, +0.0153] assays 42/84 proteins 36/73 p=1.00e+00
+     largest |z| in test, median over assays: 64,338
+-- ESMC-6B block 60
+  topk: median R2 z -0.0140  clipped -0.0015  rare clipped -0.0086
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0184 [+0.0024, +0.0320] assays 56/84 proteins 49/73 p=4.63e-03
+     rare clipped - z: +0.0083 [+0.0003, +0.0169] assays 51/84 proteins 46/73 p=3.44e-02
+     share of the change given by rare latents alone (ratio of medians): 0.45
+     dense - Top-k code, z:               +0.0605 [+0.0238, +0.1041] assays 62/84 proteins 57/73 p=1.53e-06
+     dense - Top-k code, clipped:         +0.0270 [+0.0075, +0.0587] assays 53/84 proteins 48/73 p=9.54e-03
+     dense - Top-k code, centring:        +0.0134 [-0.0012, +0.0349] assays 51/84 proteins 45/73 p=6.04e-02
+     reduction of the gap by clipping:    +0.0184 [+0.0024, +0.0320] assays 56/84 proteins 49/73 p=4.63e-03
+     reduction of the gap by centring:    +0.0245 [-0.0056, +0.0576] assays 49/84 proteins 44/73 p=1.01e-01
+     random folds, clipped - z (stored):  +0.0012 [+0.0008, +0.0017] assays 70/84 proteins 62/73 p=9.09e-10
+     random folds, reduction of the gap by centring:  +0.0337 [+0.0240, +0.0430] assays 71/84 proteins 61/73 p=4.80e-09
+     random folds, reduction of the gap by selection: +0.0296 [+0.0200, +0.0350] assays 71/84 proteins 62/73 p=9.09e-10
+     largest |z| in test, median over assays: 136
+  preact: median R2 z -0.0725  clipped -0.0076  rare clipped -0.0275
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0769 [+0.0348, +0.1939] assays 63/84 proteins 55/73 p=1.69e-05
+     rare clipped - z: +0.0684 [+0.0185, +0.1874] assays 61/84 proteins 53/73 p=1.42e-04
+     share of the change given by rare latents alone (ratio of medians): 0.89
+     dense - pre-Top-k code, z:           +0.2067 [+0.1387, +0.2587] assays 70/84 proteins 60/73 p=2.31e-08
+     dense - pre-Top-k code, clipped:     +0.0525 [+0.0273, +0.0940] assays 63/84 proteins 53/73 p=1.42e-04
+     largest |z| in test, median over assays: 176,235
+-- ESMC-6B block 70
+  topk: median R2 z -0.0143  clipped +0.0006  rare clipped -0.0118
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0089 [+0.0004, +0.0254] assays 53/84 proteins 46/73 p=3.44e-02
+     rare clipped - z: +0.0087 [+0.0014, +0.0202] assays 56/84 proteins 49/73 p=4.63e-03
+     share of the change given by rare latents alone (ratio of medians): 0.98
+     dense - Top-k code, z:               +0.0774 [+0.0491, +0.1096] assays 65/84 proteins 54/73 p=5.06e-05
+     dense - Top-k code, clipped:         +0.0668 [+0.0311, +0.0817] assays 63/84 proteins 55/73 p=1.69e-05
+     dense - Top-k code, centring:        +0.0063 [-0.0089, +0.0231] assays 48/84 proteins 41/73 p=3.49e-01
+     reduction of the gap by clipping:    +0.0089 [+0.0004, +0.0254] assays 53/84 proteins 46/73 p=3.44e-02
+     reduction of the gap by centring:    +0.0708 [+0.0397, +0.1170] assays 62/84 proteins 55/73 p=1.69e-05
+     random folds, clipped - z (stored):  +0.0007 [+0.0004, +0.0010] assays 63/84 proteins 53/73 p=1.42e-04
+     random folds, reduction of the gap by centring:  +0.0423 [+0.0325, +0.0467] assays 78/84 proteins 68/73 p=3.42e-15
+     random folds, reduction of the gap by selection: +0.0375 [+0.0322, +0.0441] assays 74/84 proteins 65/73 p=3.23e-12
+     largest |z| in test, median over assays: 133
+  preact: median R2 z -0.0659  clipped +0.0015  rare clipped -0.0115
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.1069 [+0.0682, +0.1646] assays 75/84 proteins 67/73 p=3.95e-14
+     rare clipped - z: +0.0843 [+0.0407, +0.1491] assays 69/84 proteins 62/73 p=9.09e-10
+     share of the change given by rare latents alone (ratio of medians): 0.79
+     dense - pre-Top-k code, z:           +0.1875 [+0.1075, +0.2665] assays 72/84 proteins 61/73 p=4.80e-09
+     dense - pre-Top-k code, clipped:     +0.0425 [+0.0046, +0.0685] assays 55/84 proteins 45/73 p=6.04e-02
+     largest |z| in test, median over assays: 164,619
+-- InterProt layer 16
+  topk: median R2 z -0.0239  clipped -0.0079  rare clipped -0.0133
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0172 [+0.0045, +0.0298] assays 59/84 proteins 53/73 p=1.42e-04
+     rare clipped - z: +0.0134 [+0.0038, +0.0227] assays 57/84 proteins 52/73 p=3.71e-04
+     share of the change given by rare latents alone (ratio of medians): 0.78
+     dense - Top-k code, z:               +0.0108 [-0.0047, +0.0318] assays 49/84 proteins 43/73 p=1.60e-01
+     dense - Top-k code, clipped:         -0.0076 [-0.0294, +0.0095] assays 38/84 proteins 32/73 p=3.49e-01
+     dense - Top-k code, centring:        -0.0018 [-0.0142, +0.0074] assays 40/84 proteins 31/73 p=2.42e-01
+     reduction of the gap by clipping:    +0.0172 [+0.0045, +0.0298] assays 59/84 proteins 53/73 p=1.42e-04
+     reduction of the gap by centring:    +0.0211 [+0.0023, +0.0527] assays 53/84 proteins 49/73 p=4.63e-03
+     random folds, clipped - z (stored):  +0.0029 [+0.0020, +0.0037] assays 72/84 proteins 63/73 p=1.55e-10
+     random folds, reduction of the gap by centring:  +0.0352 [+0.0298, +0.0474] assays 71/84 proteins 62/73 p=9.09e-10
+     random folds, reduction of the gap by selection: +0.0313 [+0.0249, +0.0389] assays 72/84 proteins 63/73 p=1.55e-10
+     largest |z| in test, median over assays: 250
+  preact: median R2 z -0.0777  clipped -0.0107  rare clipped -0.0150
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0777 [+0.0275, +0.1668] assays 61/84 proteins 54/73 p=5.06e-05
+     rare clipped - z: +0.0582 [+0.0136, +0.1519] assays 60/84 proteins 52/73 p=3.71e-04
+     share of the change given by rare latents alone (ratio of medians): 0.75
+     dense - pre-Top-k code, z:           +0.0880 [+0.0408, +0.1621] assays 59/84 proteins 51/73 p=9.14e-04
+     dense - pre-Top-k code, clipped:     +0.0033 [-0.0169, +0.0251] assays 45/84 proteins 37/73 p=1.00e+00
+     largest |z| in test, median over assays: 23,016
+-- InterProt layer 24
+  topk: median R2 z -0.0027  clipped -0.0005  rare clipped -0.0006
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0029 [+0.0000, +0.0075] assays 52/84 proteins 44/73 p=1.01e-01
+     rare clipped - z: +0.0061 [+0.0014, +0.0131] assays 55/84 proteins 48/73 p=9.54e-03
+     share of the change given by rare latents alone (ratio of medians): 2.08
+     dense - Top-k code, z:               +0.0000 [-0.0187, +0.0165] assays 43/84 proteins 37/73 p=1.00e+00
+     dense - Top-k code, clipped:         -0.0004 [-0.0186, +0.0192] assays 42/84 proteins 36/73 p=1.00e+00
+     dense - Top-k code, centring:        -0.0061 [-0.0223, +0.0042] assays 39/84 proteins 33/73 p=4.83e-01
+     reduction of the gap by clipping:    +0.0029 [+0.0000, +0.0075] assays 52/84 proteins 44/73 p=1.01e-01
+     reduction of the gap by centring:    +0.0270 [+0.0004, +0.0610] assays 51/84 proteins 43/73 p=1.60e-01
+     random folds, clipped - z (stored):  +0.0012 [+0.0008, +0.0016] assays 70/84 proteins 59/73 p=1.01e-07
+     random folds, reduction of the gap by centring:  +0.0265 [+0.0172, +0.0442] assays 69/84 proteins 62/73 p=9.09e-10
+     random folds, reduction of the gap by selection: +0.0252 [+0.0179, +0.0333] assays 69/84 proteins 63/73 p=1.55e-10
+     largest |z| in test, median over assays: 174
+  preact: median R2 z -0.0907  clipped -0.0124  rare clipped -0.0033
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0757 [+0.0302, +0.1504] assays 64/84 proteins 54/73 p=5.06e-05
+     rare clipped - z: +0.1097 [+0.0461, +0.1600] assays 69/84 proteins 59/73 p=1.01e-07
+     share of the change given by rare latents alone (ratio of medians): 1.45
+     dense - pre-Top-k code, z:           +0.0970 [+0.0359, +0.2089] assays 64/84 proteins 56/73 p=5.27e-06
+     dense - pre-Top-k code, clipped:     +0.0132 [-0.0200, +0.0351] assays 49/84 proteins 41/73 p=3.49e-01
+     largest |z| in test, median over assays: 33,008
+-- InterProt layer 32
+  topk: median R2 z +0.0613  clipped +0.0516  rare clipped +0.0602
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.0044 [+0.0022, +0.0140] assays 56/84 proteins 48/73 p=9.54e-03
+     rare clipped - z: +0.0050 [+0.0030, +0.0104] assays 60/84 proteins 54/73 p=5.06e-05
+     share of the change given by rare latents alone (ratio of medians): 1.15
+     dense - Top-k code, z:               +0.0989 [+0.0436, +0.1341] assays 66/84 proteins 57/73 p=1.53e-06
+     dense - Top-k code, clipped:         +0.0687 [+0.0425, +0.1115] assays 68/84 proteins 58/73 p=4.09e-07
+     dense - Top-k code, centring:        +0.0050 [-0.0137, +0.0227] assays 45/84 proteins 40/73 p=4.83e-01
+     reduction of the gap by clipping:    +0.0044 [+0.0022, +0.0140] assays 56/84 proteins 48/73 p=9.54e-03
+     reduction of the gap by centring:    +0.0664 [+0.0508, +0.0968] assays 72/84 proteins 62/73 p=9.09e-10
+     random folds, clipped - z (stored):  +0.0028 [+0.0017, +0.0046] assays 70/84 proteins 59/73 p=1.01e-07
+     random folds, reduction of the gap by centring:  +0.0433 [+0.0354, +0.0526] assays 77/84 proteins 66/73 p=3.85e-13
+     random folds, reduction of the gap by selection: +0.0391 [+0.0324, +0.0469] assays 80/84 proteins 69/73 p=2.44e-16
+     largest |z| in test, median over assays: 192
+  preact: median R2 z -0.1764  clipped +0.1034  rare clipped +0.1069
+     z arm against the stored run: largest |difference| 0.00e+00
+     clipped - z:      +0.2606 [+0.1835, +0.3886] assays 78/84 proteins 67/73 p=3.95e-14
+     rare clipped - z: +0.2550 [+0.1798, +0.3769] assays 77/84 proteins 66/73 p=3.85e-13
+     share of the change given by rare latents alone (ratio of medians): 0.98
+     dense - pre-Top-k code, z:           +0.3151 [+0.2345, +0.4616] assays 80/84 proteins 69/73 p=2.44e-16
+     dense - pre-Top-k code, clipped:     +0.0245 [+0.0149, +0.0509] assays 58/84 proteins 50/73 p=2.12e-03
+     largest |z| in test, median over assays: 25,205
+
+-- Decision rule of the plan (released Top-k codes, change under clipping against 0.0198)
+   above the margin: none
+   largest change: +0.0184 at ESMC-6B block 60
+   prediction (at least 0.01 at blocks 60, 70 and layer 32; below 0.01 elsewhere): ESMC-6B block 20 +0.0054; ESMC-6B block 40 +0.0019; ESMC-6B block 60 +0.0184; ESMC-6B block 70 +0.0089; InterProt layer 16 +0.0172; InterProt layer 24 +0.0029; InterProt layer 32 +0.0044
+
+== Third Holm family: 20 tests, rejected at 0.05: 17
+  E8 L1 layer 18: clipping raises the cut code under z: p=3.23e-12 Holm 4.85e-11
+  E8 L1 layer 18: the cut code is ahead of the full code under z: p=1.57e-20 Holm 2.98e-19
+  E8 L1 layer 24: clipping raises the cut code under z: p=1.55e-10 Holm 2.02e-09
+  E8 L1 layer 24: the cut code is ahead of the full code under z: p=2.44e-16 Holm 4.40e-15
+  E8 L1 layer 30: clipping raises the cut code under z: p=2.38e-11 Holm 3.33e-10
+  E8 L1 layer 30: the cut code is ahead of the full code under z: p=2.12e-22 Holm 4.24e-21
+  E9 ESMC-6B block 20: clipping raises the topk code under z, positions held out: p=4.63e-03 Holm 2.78e-02
+  E9 ESMC-6B block 20: clipping raises the preact code under z, positions held out: p=9.14e-04 Holm 7.31e-03
+  E9 ESMC-6B block 40: clipping raises the topk code under z, positions held out: p=2.42e-01 Holm 2.42e-01
+  E9 ESMC-6B block 40: clipping raises the preact code under z, positions held out: p=9.14e-04 Holm 7.31e-03
+  E9 ESMC-6B block 60: clipping raises the topk code under z, positions held out: p=4.63e-03 Holm 2.78e-02
+  E9 ESMC-6B block 60: clipping raises the preact code under z, positions held out: p=1.69e-05 Holm 2.03e-04
+  E9 ESMC-6B block 70: clipping raises the topk code under z, positions held out: p=3.44e-02 Holm 1.03e-01
+  E9 ESMC-6B block 70: clipping raises the preact code under z, positions held out: p=3.95e-14 Holm 6.71e-13
+  E9 InterProt layer 16: clipping raises the topk code under z, positions held out: p=1.42e-04 Holm 1.27e-03
+  E9 InterProt layer 16: clipping raises the preact code under z, positions held out: p=5.06e-05 Holm 5.57e-04
+  E9 InterProt layer 24: clipping raises the topk code under z, positions held out: p=1.01e-01 Holm 2.01e-01
+  E9 InterProt layer 24: clipping raises the preact code under z, positions held out: p=5.06e-05 Holm 5.57e-04
+  E9 InterProt layer 32: clipping raises the topk code under z, positions held out: p=9.54e-03 Holm 3.82e-02
+  E9 InterProt layer 32: clipping raises the preact code under z, positions held out: p=3.95e-14 Holm 6.71e-13
+== One Holm family of all tests: 55 (13, 22 and 20); rejected with three families 51, with one family 49; decisions that differ 2

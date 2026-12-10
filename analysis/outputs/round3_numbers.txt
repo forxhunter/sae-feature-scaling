@@ -1,0 +1,394 @@
+equivalence margin 0.0198
+
+== E1. InterPLM L1 codes, positions held out (site-disjoint validation); assays 84
+site plus amino-acid baseline, selected convention: median R2 -0.025
+layer 18: median R2  dense z -0.015 centring -0.024 selected -0.019 | L1 code z -0.079 centring -0.013 selected -0.043 clipped -0.019 | random projection selected -0.056
+layer 18: median Spearman  dense z +0.143 selected +0.160 | L1 code z -0.072 selected +0.102
+  layer 18 dense - L1 code, z-scoring: +0.098 [+0.055, +0.127] assays 61/84 proteins 54/73 p=5.1e-05
+  layer 18 dense - L1 code, centring: -0.010 [-0.024, +0.004] assays 35/84 proteins 29/73 p=1.0e-01
+  layer 18 dense - L1 code, selected: +0.009 [-0.002, +0.032] assays 47/84 proteins 41/73 p=3.5e-01
+  layer 18 dense - L1 code, z-scoring, Spearman: +0.171 [+0.119, +0.270] assays 76/84 proteins 66/73 p=3.8e-13
+  layer 18 dense - L1 code, selected, Spearman: +0.030 [-0.009, +0.051] assays 47/84 proteins 40/73 p=4.8e-01
+  layer 18 L1 code: clipped - z: +0.063 [+0.039, +0.123] assays 66/84 proteins 56/73 p=5.3e-06
+  layer 18 L1 code: rare columns clipped - z: +0.060 [+0.015, +0.102] assays 57/84 proteins 51/73 p=9.1e-04
+  layer 18 L1 code: selected - z: +0.038 [-0.001, +0.077] assays 49/84 proteins 44/73 p=1.0e-01
+  layer 18 dense selected - site and amino-acid baseline: -0.017 [-0.051, +0.028] assays 38/84 proteins 33/73 p=4.8e-01
+  layer 18 random projection - L1 code, selected: -0.006 [-0.027, +0.015] assays 39/84 proteins 35/73 p=8.2e-01
+layer 24: median R2  dense z -0.007 centring -0.000 selected -0.006 | L1 code z -0.138 centring -0.003 selected -0.031 clipped -0.018 | random projection selected -0.033
+layer 24: median Spearman  dense z +0.209 selected +0.190 | L1 code z -0.050 selected +0.159
+  layer 24 dense - L1 code, z-scoring: +0.112 [+0.062, +0.247] assays 69/84 proteins 60/73 p=2.3e-08
+  layer 24 dense - L1 code, centring: +0.019 [-0.007, +0.031] assays 49/84 proteins 44/73 p=1.0e-01
+  layer 24 dense - L1 code, selected: +0.041 [+0.012, +0.087] assays 57/84 proteins 48/73 p=9.5e-03
+  layer 24 dense - L1 code, z-scoring, Spearman: +0.218 [+0.144, +0.286] assays 77/84 proteins 68/73 p=3.4e-15
+  layer 24 dense - L1 code, selected, Spearman: +0.032 [+0.003, +0.057] assays 52/84 proteins 46/73 p=3.4e-02
+  layer 24 L1 code: clipped - z: +0.100 [+0.043, +0.186] assays 67/84 proteins 58/73 p=4.1e-07
+  layer 24 L1 code: rare columns clipped - z: +0.112 [+0.040, +0.174] assays 63/84 proteins 55/73 p=1.7e-05
+  layer 24 L1 code: selected - z: +0.056 [+0.011, +0.118] assays 56/84 proteins 49/73 p=4.6e-03
+  layer 24 dense selected - site and amino-acid baseline: +0.003 [-0.031, +0.038] assays 42/84 proteins 34/73 p=6.4e-01
+  layer 24 random projection - L1 code, selected: +0.018 [-0.008, +0.059] assays 49/84 proteins 44/73 p=1.0e-01
+layer 30: median R2  dense z +0.105 centring +0.130 selected +0.125 | L1 code z -0.125 centring +0.088 selected +0.047 clipped +0.040 | random projection selected +0.069
+layer 30: median Spearman  dense z +0.382 selected +0.392 | L1 code z -0.018 selected +0.310
+  layer 30 dense - L1 code, z-scoring: +0.276 [+0.203, +0.403] assays 75/84 proteins 67/73 p=3.9e-14
+  layer 30 dense - L1 code, centring: +0.020 [+0.006, +0.044] assays 55/84 proteins 50/73 p=2.1e-03
+  layer 30 dense - L1 code, selected: +0.072 [+0.044, +0.116] assays 64/84 proteins 56/73 p=5.3e-06
+  layer 30 dense - L1 code, z-scoring, Spearman: +0.353 [+0.291, +0.420] assays 83/84 proteins 72/73 p=1.6e-20
+  layer 30 dense - L1 code, selected, Spearman: +0.048 [+0.037, +0.083] assays 65/84 proteins 55/73 p=1.7e-05
+  layer 30 L1 code: clipped - z: +0.175 [+0.109, +0.332] assays 74/84 proteins 65/73 p=3.2e-12
+  layer 30 L1 code: rare columns clipped - z: +0.180 [+0.086, +0.332] assays 69/84 proteins 61/73 p=4.8e-09
+  layer 30 L1 code: selected - z: +0.189 [+0.132, +0.313] assays 69/84 proteins 59/73 p=1.0e-07
+  layer 30 dense selected - site and amino-acid baseline: +0.173 [+0.106, +0.203] assays 67/84 proteins 59/73 p=1.0e-07
+  layer 30 random projection - L1 code, selected: +0.024 [-0.006, +0.071] assays 49/84 proteins 43/73 p=1.6e-01
+
+== E1. InterPLM L1 codes, random folds, three permutations: median gap dense - L1 code
+layer 18: z-scoring seed 11 +0.454, seed 12 +0.397, seed 13 +0.373 (range 0.081); selected seed 11 +0.021, seed 12 +0.020, seed 13 +0.021 (range 0.001)
+layer 24: z-scoring seed 11 +0.389, seed 12 +0.379, seed 13 +0.389 (range 0.010); selected seed 11 +0.036, seed 12 +0.039, seed 13 +0.031 (range 0.008)
+layer 30: z-scoring seed 11 +0.535, seed 12 +0.531, seed 13 +0.509 (range 0.026); selected seed 11 +0.020, seed 12 +0.022, seed 13 +0.017 (range 0.005)
+
+== E2. Blocks 20, 40, 70, random folds, all conventions; assays 84
+block 20: median R2 Top-k code by convention: z +0.446 zclip +0.461 floor0.10 +0.458 floor0.25 +0.465 floor0.50 +0.470 floor0.75 +0.479 center +0.465 sup1 +0.466 sup5 +0.403 maxabs +0.474 binary +0.446 nested +0.480
+block 20: median gap dense - Top-k by convention: z +0.033 zclip +0.028 floor0.10 +0.030 floor0.25 +0.022 floor0.50 +0.011 floor0.75 +0.001 center +0.015 maxabs +0.004 nested +0.003
+  block 20 Top-k code: clipped - z: +0.003 [+0.002, +0.006] assays 69/84 proteins 59/73 p=1.0e-07
+  block 20 Top-k code: rare columns clipped - z: +0.003 [+0.002, +0.006] assays 72/84 proteins 61/73 p=4.8e-09
+  block 20 Top-k code: selected - z: +0.029 [+0.022, +0.034] assays 77/84 proteins 67/73 p=3.9e-14
+  block 20 Top-k code: max-abs - z: +0.030 [+0.025, +0.037] assays 81/84 proteins 71/73 p=5.7e-19
+  block 20 pre-Top-k code: clipped - z: +0.350 [+0.280, +0.512] assays 84/84 proteins 73/73 p=2.1e-22
+  block 20 pre-Top-k code: rare columns clipped - z: +0.346 [+0.281, +0.514] assays 84/84 proteins 73/73 p=2.1e-22
+  block 20 pre-Top-k code: common columns clipped - z: -0.001 [-0.001, -0.000] assays 20/84 proteins 16/73 p=1.5e-06
+  block 20 pre-Top-k code: selected - z: +0.331 [+0.264, +0.498] assays 84/84 proteins 73/73 p=2.1e-22
+  block 20 dense - pre-Top-k, selected: median -0.012, 90% interval [-0.019, -0.010], inside the margin 0.020
+      four decimals [-0.0188, -0.0098]; smallest margin for equivalence 0.0188; at the margin 0.0161: two-sided not inside, upper end below the margin
+  block 20 dense - pre-Top-k, centring: median -0.011, 90% interval [-0.014, -0.005], inside the margin 0.020
+      four decimals [-0.0141, -0.0052]; smallest margin for equivalence 0.0141; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 20 standardized input - pre-Top-k, selected: median -0.012, 90% interval [-0.016, -0.009], inside the margin 0.020
+      four decimals [-0.0165, -0.0092]; smallest margin for equivalence 0.0165; at the margin 0.0161: two-sided not inside, upper end below the margin
+  block 20 dense - Top-k, selected: +0.003 [+0.000, +0.011] assays 52/84 proteins 47/73 p=1.9e-02
+  block 20 random projection - pre-Top-k, selected, five draws: +0.003, +0.005, +0.001, +0.004, +0.001
+  block 20 random projection (first draw) - pre-Top-k, selected: +0.003 [-0.003, +0.005] assays 46/84 proteins 39/73 p=6.4e-01
+block 40: median R2 Top-k code by convention: z +0.441 zclip +0.448 floor0.10 +0.445 floor0.25 +0.453 floor0.50 +0.462 floor0.75 +0.465 center +0.462 sup1 +0.454 sup5 +0.402 maxabs +0.464 binary +0.440 nested +0.464
+block 40: median gap dense - Top-k by convention: z +0.045 zclip +0.042 floor0.10 +0.043 floor0.25 +0.035 floor0.50 +0.027 floor0.75 +0.019 center +0.026 maxabs +0.017 nested +0.021
+  block 40 Top-k code: clipped - z: +0.003 [+0.003, +0.005] assays 73/84 proteins 62/73 p=9.1e-10
+  block 40 Top-k code: rare columns clipped - z: +0.004 [+0.003, +0.005] assays 75/84 proteins 64/73 p=2.4e-11
+  block 40 Top-k code: selected - z: +0.027 [+0.022, +0.035] assays 78/84 proteins 67/73 p=3.9e-14
+  block 40 Top-k code: max-abs - z: +0.027 [+0.020, +0.032] assays 78/84 proteins 70/73 p=1.4e-17
+  block 40 pre-Top-k code: clipped - z: +0.195 [+0.135, +0.317] assays 83/84 proteins 73/73 p=2.1e-22
+  block 40 pre-Top-k code: rare columns clipped - z: +0.190 [+0.129, +0.312] assays 83/84 proteins 73/73 p=2.1e-22
+  block 40 pre-Top-k code: common columns clipped - z: -0.000 [-0.001, +0.000] assays 36/84 proteins 31/73 p=2.4e-01
+  block 40 pre-Top-k code: selected - z: +0.188 [+0.137, +0.315] assays 82/84 proteins 72/73 p=1.6e-20
+  block 40 dense - pre-Top-k, selected: median -0.009, 90% interval [-0.017, -0.006], inside the margin 0.020
+      four decimals [-0.0168, -0.0064]; smallest margin for equivalence 0.0168; at the margin 0.0161: two-sided not inside, upper end below the margin
+  block 40 dense - pre-Top-k, centring: median -0.004, 90% interval [-0.008, +0.001], inside the margin 0.020
+      four decimals [-0.0079, +0.0010]; smallest margin for equivalence 0.0079; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 40 standardized input - pre-Top-k, selected: median -0.012, 90% interval [-0.015, -0.009], inside the margin 0.020
+      four decimals [-0.0151, -0.0095]; smallest margin for equivalence 0.0151; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 40 dense - Top-k, selected: +0.021 [+0.015, +0.030] assays 67/84 proteins 62/73 p=9.1e-10
+  block 40 random projection - pre-Top-k, selected, five draws: +0.002, -0.000, +0.001, -0.002, +0.002
+  block 40 random projection (first draw) - pre-Top-k, selected: +0.002 [-0.001, +0.005] assays 45/84 proteins 37/73 p=1.0e+00
+block 70: median R2 Top-k code by convention: z +0.443 zclip +0.443 floor0.10 +0.452 floor0.25 +0.456 floor0.50 +0.460 floor0.75 +0.472 center +0.476 sup1 +0.460 sup5 +0.418 maxabs +0.474 binary +0.436 nested +0.472
+block 70: median gap dense - Top-k by convention: z +0.068 zclip +0.065 floor0.10 +0.065 floor0.25 +0.054 floor0.50 +0.040 floor0.75 +0.037 center +0.029 maxabs +0.033 nested +0.032
+  block 70 Top-k code: clipped - z: +0.001 [+0.000, +0.001] assays 63/84 proteins 53/73 p=1.4e-04
+  block 70 Top-k code: rare columns clipped - z: +0.001 [+0.000, +0.001] assays 68/84 proteins 57/73 p=1.5e-06
+  block 70 Top-k code: selected - z: +0.040 [+0.030, +0.048] assays 75/84 proteins 66/72 p=7.3e-14
+  block 70 Top-k code: max-abs - z: +0.034 [+0.027, +0.038] assays 77/84 proteins 66/73 p=3.8e-13
+  block 70 pre-Top-k code: clipped - z: +0.288 [+0.229, +0.370] assays 82/84 proteins 71/73 p=5.7e-19
+  block 70 pre-Top-k code: rare columns clipped - z: +0.279 [+0.218, +0.369] assays 82/84 proteins 71/73 p=5.7e-19
+  block 70 pre-Top-k code: common columns clipped - z: -0.000 [-0.001, -0.000] assays 25/84 proteins 21/73 p=3.7e-04
+  block 70 pre-Top-k code: selected - z: +0.338 [+0.272, +0.454] assays 83/84 proteins 72/73 p=1.6e-20
+  block 70 dense - pre-Top-k, selected: median +0.005, 90% interval [+0.001, +0.008], inside the margin 0.020
+      four decimals [+0.0008, +0.0076]; smallest margin for equivalence 0.0076; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 70 dense - pre-Top-k, centring: median +0.002, 90% interval [-0.002, +0.005], inside the margin 0.020
+      four decimals [-0.0016, +0.0047]; smallest margin for equivalence 0.0047; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 70 standardized input - pre-Top-k, selected: median +0.004, 90% interval [-0.001, +0.007], inside the margin 0.020
+      four decimals [-0.0007, +0.0066]; smallest margin for equivalence 0.0066; at the margin 0.0161: two-sided inside, upper end below the margin
+  block 70 dense - Top-k, selected: +0.032 [+0.021, +0.049] assays 73/84 proteins 64/73 p=2.4e-11
+  block 70 random projection - pre-Top-k, selected, five draws: +0.011, +0.013, +0.011, +0.014, +0.012
+  block 70 random projection (first draw) - pre-Top-k, selected: +0.011 [+0.007, +0.014] assays 63/84 proteins 55/73 p=1.7e-05
+
+== E2. Positions held out (site-disjoint validation), blocks 20, 40, 60, 70
+site plus amino-acid baseline, selected: median R2 -0.025
+block 20 z: median R2 dense -0.019 zscored -0.021 rand_proj -0.059 preact -0.062 topk -0.045 | Spearman dense +0.063 preact -0.064 topk +0.001
+  block 20 z encoding step (standardized input - pre-Top-k): +0.039 [+0.016, +0.066] assays 62/84 proteins 55/73 p=1.7e-05
+  block 20 z Top-k step (pre-Top-k - Top-k): -0.013 [-0.036, +0.000] assays 36/84 proteins 32/73 p=3.5e-01
+  block 20 z dense - Top-k: +0.010 [+0.000, +0.019] assays 51/84 proteins 46/73 p=3.4e-02
+  block 20 z encoding step, Spearman: +0.123 [+0.051, +0.156] assays 69/84 proteins 61/73 p=4.8e-09
+  block 20 z Top-k step, Spearman: -0.070 [-0.095, -0.025] assays 26/84 proteins 24/73 p=4.6e-03
+block 20 center: median R2 dense -0.027 zscored -0.030 rand_proj -0.033 preact -0.026 topk -0.036 | Spearman dense +0.045 preact +0.055 topk +0.034
+  block 20 center encoding step (standardized input - pre-Top-k): +0.000 [-0.005, +0.005] assays 43/84 proteins 40/73 p=4.8e-01
+  block 20 center Top-k step (pre-Top-k - Top-k): +0.003 [-0.001, +0.007] assays 47/84 proteins 43/73 p=1.6e-01
+  block 20 center dense - Top-k: +0.011 [-0.001, +0.026] assays 50/84 proteins 46/73 p=3.4e-02
+  block 20 center encoding step, Spearman: +0.015 [-0.008, +0.032] assays 50/84 proteins 44/73 p=1.0e-01
+  block 20 center Top-k step, Spearman: +0.014 [-0.006, +0.021] assays 48/84 proteins 39/73 p=6.4e-01
+block 20 nested: median R2 dense -0.027 zscored -0.027 rand_proj -0.047 preact -0.046 topk -0.049 | Spearman dense +0.049 preact +0.082 topk +0.065
+  block 20 nested encoding step (standardized input - pre-Top-k): +0.011 [+0.004, +0.026] assays 55/84 proteins 47/73 p=1.9e-02
+  block 20 nested Top-k step (pre-Top-k - Top-k): -0.003 [-0.020, +0.015] assays 39/84 proteins 32/73 p=3.5e-01
+  block 20 nested dense - Top-k: +0.015 [+0.005, +0.023] assays 55/84 proteins 49/73 p=4.6e-03
+  block 20 nested encoding step, Spearman: -0.008 [-0.026, +0.012] assays 39/84 proteins 31/73 p=2.4e-01
+  block 20 nested Top-k step, Spearman: +0.016 [-0.013, +0.046] assays 46/84 proteins 41/73 p=3.5e-01
+block 40 z: median R2 dense -0.011 zscored -0.016 rand_proj -0.048 preact -0.052 topk -0.038 | Spearman dense +0.062 preact -0.044 topk -0.021
+  block 40 z encoding step (standardized input - pre-Top-k): +0.047 [+0.018, +0.084] assays 61/84 proteins 52/73 p=3.7e-04
+  block 40 z Top-k step (pre-Top-k - Top-k): -0.009 [-0.037, +0.000] assays 34/84 proteins 29/73 p=1.0e-01
+  block 40 z dense - Top-k: +0.020 [+0.003, +0.037] assays 55/84 proteins 48/73 p=9.5e-03
+  block 40 z encoding step, Spearman: +0.098 [+0.033, +0.143] assays 63/84 proteins 55/73 p=1.7e-05
+  block 40 z Top-k step, Spearman: +0.008 [-0.032, +0.030] assays 43/84 proteins 37/73 p=1.0e+00
+block 40 center: median R2 dense -0.021 zscored -0.017 rand_proj -0.014 preact -0.031 topk -0.028 | Spearman dense +0.040 preact +0.016 topk -0.003
+  block 40 center encoding step (standardized input - pre-Top-k): +0.009 [-0.000, +0.024] assays 51/84 proteins 45/73 p=6.0e-02
+  block 40 center Top-k step (pre-Top-k - Top-k): -0.000 [-0.004, +0.006] assays 38/84 proteins 33/73 p=4.8e-01
+  block 40 center dense - Top-k: +0.000 [-0.007, +0.012] assays 44/84 proteins 39/73 p=6.4e-01
+  block 40 center encoding step, Spearman: +0.013 [-0.001, +0.037] assays 50/84 proteins 44/73 p=1.0e-01
+  block 40 center Top-k step, Spearman: +0.017 [+0.001, +0.028] assays 52/84 proteins 46/73 p=3.4e-02
+block 40 nested: median R2 dense -0.021 zscored -0.014 rand_proj -0.034 preact -0.050 topk -0.030 | Spearman dense +0.071 preact +0.082 topk +0.074
+  block 40 nested encoding step (standardized input - pre-Top-k): +0.029 [+0.010, +0.050] assays 61/84 proteins 55/73 p=1.7e-05
+  block 40 nested Top-k step (pre-Top-k - Top-k): +0.010 [-0.014, +0.031] assays 45/84 proteins 38/73 p=8.2e-01
+  block 40 nested dense - Top-k: +0.004 [-0.004, +0.029] assays 45/84 proteins 42/73 p=2.4e-01
+  block 40 nested encoding step, Spearman: +0.001 [-0.031, +0.017] assays 43/84 proteins 39/73 p=6.4e-01
+  block 40 nested Top-k step, Spearman: +0.015 [-0.009, +0.058] assays 47/84 proteins 40/73 p=4.8e-01
+block 60 z: median R2 dense +0.025 zscored +0.026 rand_proj -0.025 preact -0.073 topk -0.014 | Spearman dense +0.287 preact -0.055 topk +0.126
+  block 60 z encoding step (standardized input - pre-Top-k): +0.201 [+0.126, +0.261] assays 68/84 proteins 58/73 p=4.1e-07
+  block 60 z Top-k step (pre-Top-k - Top-k): -0.094 [-0.142, -0.041] assays 21/84 proteins 16/73 p=1.5e-06
+  block 60 z dense - Top-k: +0.061 [+0.024, +0.104] assays 62/84 proteins 57/73 p=1.5e-06
+  block 60 z encoding step, Spearman: +0.281 [+0.187, +0.348] assays 79/84 proteins 70/73 p=1.4e-17
+  block 60 z Top-k step, Spearman: -0.143 [-0.189, -0.095] assays 16/84 proteins 14/73 p=1.0e-07
+block 60 center: median R2 dense +0.045 zscored +0.050 rand_proj +0.033 preact +0.042 topk +0.019 | Spearman dense +0.302 preact +0.284 topk +0.232
+  block 60 center encoding step (standardized input - pre-Top-k): -0.000 [-0.015, +0.025] assays 42/84 proteins 38/73 p=8.2e-01
+  block 60 center Top-k step (pre-Top-k - Top-k): +0.013 [+0.003, +0.021] assays 57/84 proteins 51/73 p=9.1e-04
+  block 60 center dense - Top-k: +0.013 [-0.001, +0.035] assays 51/84 proteins 45/73 p=6.0e-02
+  block 60 center encoding step, Spearman: +0.009 [-0.013, +0.033] assays 47/84 proteins 41/73 p=3.5e-01
+  block 60 center Top-k step, Spearman: +0.017 [+0.009, +0.021] assays 61/84 proteins 54/73 p=5.1e-05
+block 60 nested: median R2 dense +0.036 zscored +0.048 rand_proj +0.002 preact +0.008 topk +0.015 | Spearman dense +0.276 preact +0.255 topk +0.224
+  block 60 nested encoding step (standardized input - pre-Top-k): +0.058 [+0.013, +0.078] assays 57/84 proteins 53/73 p=1.4e-04
+  block 60 nested Top-k step (pre-Top-k - Top-k): -0.002 [-0.022, +0.013] assays 40/84 proteins 32/73 p=3.5e-01
+  block 60 nested dense - Top-k: +0.030 [+0.007, +0.053] assays 55/84 proteins 48/73 p=9.5e-03
+  block 60 nested encoding step, Spearman: +0.037 [+0.007, +0.058] assays 54/84 proteins 46/73 p=3.4e-02
+  block 60 nested Top-k step, Spearman: +0.012 [-0.007, +0.035] assays 45/84 proteins 39/73 p=6.4e-01
+block 70 z: median R2 dense +0.063 zscored +0.053 rand_proj +0.005 preact -0.066 topk -0.014 | Spearman dense +0.331 preact -0.055 topk +0.167
+  block 70 z encoding step (standardized input - pre-Top-k): +0.182 [+0.127, +0.294] assays 71/84 proteins 60/73 p=2.3e-08
+  block 70 z Top-k step (pre-Top-k - Top-k): -0.120 [-0.142, -0.045] assays 21/84 proteins 18/73 p=1.7e-05
+  block 70 z dense - Top-k: +0.077 [+0.049, +0.110] assays 65/84 proteins 54/73 p=5.1e-05
+  block 70 z encoding step, Spearman: +0.318 [+0.264, +0.360] assays 81/84 proteins 70/73 p=1.4e-17
+  block 70 z Top-k step, Spearman: -0.198 [-0.226, -0.155] assays 9/84 proteins 7/73 p=3.8e-13
+block 70 center: median R2 dense +0.057 zscored +0.063 rand_proj +0.069 preact +0.067 topk +0.061 | Spearman dense +0.330 preact +0.327 topk +0.284
+  block 70 center encoding step (standardized input - pre-Top-k): +0.002 [-0.012, +0.015] assays 45/84 proteins 37/73 p=1.0e+00
+  block 70 center Top-k step (pre-Top-k - Top-k): +0.005 [-0.001, +0.023] assays 49/84 proteins 41/73 p=3.5e-01
+  block 70 center dense - Top-k: +0.006 [-0.009, +0.023] assays 48/84 proteins 41/73 p=3.5e-01
+  block 70 center encoding step, Spearman: -0.006 [-0.019, +0.012] assays 38/84 proteins 31/73 p=2.4e-01
+  block 70 center Top-k step, Spearman: +0.024 [+0.016, +0.042] assays 57/84 proteins 49/73 p=4.6e-03
+block 70 nested: median R2 dense +0.075 zscored +0.058 rand_proj +0.040 preact +0.029 topk +0.044 | Spearman dense +0.340 preact +0.280 topk +0.278
+  block 70 nested encoding step (standardized input - pre-Top-k): +0.028 [+0.001, +0.048] assays 52/84 proteins 45/73 p=6.0e-02
+  block 70 nested Top-k step (pre-Top-k - Top-k): -0.007 [-0.027, +0.024] assays 40/84 proteins 37/73 p=1.0e+00
+  block 70 nested dense - Top-k: +0.004 [-0.010, +0.034] assays 48/84 proteins 42/73 p=2.4e-01
+  block 70 nested encoding step, Spearman: +0.018 [-0.011, +0.051] assays 49/84 proteins 41/73 p=3.5e-01
+  block 70 nested Top-k step, Spearman: +0.011 [-0.013, +0.049] assays 45/84 proteins 39/73 p=6.4e-01
+
+== E2. Block 60: validation block in store order (study13) against site-disjoint
+  dense z: median +0.026 (store order) +0.025 (site-disjoint); median paired change +0.0002, median |change| 0.015, largest |change| 4.575
+  dense center: median +0.028 (store order) +0.045 (site-disjoint); median paired change -0.0001, median |change| 0.017, largest |change| 0.437
+  dense nested: median +0.038 (store order) +0.036 (site-disjoint); median paired change -0.0000, median |change| 0.019, largest |change| 4.793
+  zscored z: median +0.024 (store order) +0.026 (site-disjoint); median paired change +0.0000, median |change| 0.011, largest |change| 8.914
+  zscored center: median +0.031 (store order) +0.050 (site-disjoint); median paired change +0.0001, median |change| 0.023, largest |change| 0.768
+  zscored nested: median +0.040 (store order) +0.048 (site-disjoint); median paired change +0.0000, median |change| 0.016, largest |change| 2.278
+  preact z: median -0.132 (store order) -0.073 (site-disjoint); median paired change +0.0000, median |change| 0.021, largest |change| 91.773
+  preact center: median +0.051 (store order) +0.042 (site-disjoint); median paired change -0.0003, median |change| 0.014, largest |change| 0.456
+  preact nested: median +0.013 (store order) +0.008 (site-disjoint); median paired change +0.0000, median |change| 0.031, largest |change| 2.167
+  topk z: median -0.018 (store order) -0.014 (site-disjoint); median paired change +0.0001, median |change| 0.013, largest |change| 1.051
+  topk center: median +0.018 (store order) +0.019 (site-disjoint); median paired change -0.0000, median |change| 0.016, largest |change| 0.606
+  topk nested: median +0.003 (store order) +0.015 (site-disjoint); median paired change -0.0000, median |change| 0.023, largest |change| 5.716
+  assays in which all twelve arms are identical in the two designs: 4 of 84; median |change| per arm between 0.011 and 0.031; largest shift of a median of levels 0.060
+  encoding step, z: +0.223 (store order) +0.201 (site-disjoint)
+  encoding step, center: -0.003 (store order) -0.000 (site-disjoint)
+  encoding step, nested: +0.051 (store order) +0.058 (site-disjoint)
+  Top-k step, z: -0.117 (store order) -0.094 (site-disjoint)
+  Top-k step, center: +0.007 (store order) +0.013 (site-disjoint)
+  Top-k step, nested: +0.004 (store order) -0.002 (site-disjoint)
+  dense - Top-k, z: +0.044 (store order) +0.061 (site-disjoint)
+  dense - Top-k, center: +0.013 (store order) +0.013 (site-disjoint)
+  dense - Top-k, nested: +0.032 (store order) +0.030 (site-disjoint)
+
+== E4. Block 60, median R2 by k and convention; assays 84
+z: k=1 +0.129 k=2 +0.176 k=4 +0.220 k=8 +0.307 k=16 +0.382 k=32 +0.433 k=64 +0.447 k=128 +0.465 k=256 +0.469 k=512 +0.428 k=1024 +0.143 k=2048 +0.168 k=4096 +0.167 k=16384 +0.167 | largest at k=256
+floor0.10: k=1 +0.129 k=2 +0.177 k=4 +0.223 k=8 +0.309 k=16 +0.387 k=32 +0.435 k=64 +0.450 k=128 +0.467 k=256 +0.476 k=512 +0.489 k=1024 +0.482 k=2048 +0.482 k=4096 +0.482 k=16384 +0.482 | largest at k=512
+floor0.25: k=1 +0.129 k=2 +0.178 k=4 +0.223 k=8 +0.327 k=16 +0.391 k=32 +0.438 k=64 +0.463 k=128 +0.470 k=256 +0.480 k=512 +0.491 k=1024 +0.493 k=2048 +0.493 k=4096 +0.493 k=16384 +0.493 | largest at k=1024
+floor0.50: k=1 +0.126 k=2 +0.177 k=4 +0.217 k=8 +0.328 k=16 +0.387 k=32 +0.436 k=64 +0.464 k=128 +0.486 k=256 +0.484 k=512 +0.500 k=1024 +0.501 k=2048 +0.501 k=4096 +0.501 k=16384 +0.501 | largest at k=1024
+floor0.75: k=1 +0.127 k=2 +0.176 k=4 +0.227 k=8 +0.326 k=16 +0.385 k=32 +0.440 k=64 +0.471 k=128 +0.489 k=256 +0.492 k=512 +0.489 k=1024 +0.495 k=2048 +0.496 k=4096 +0.497 k=16384 +0.497 | largest at k=4096
+center: k=1 +0.122 k=2 +0.173 k=4 +0.233 k=8 +0.335 k=16 +0.415 k=32 +0.446 k=64 +0.467 k=128 +0.482 k=256 +0.485 k=512 +0.487 k=1024 +0.490 k=2048 +0.490 k=4096 +0.490 k=16384 +0.490 | largest at k=1024
+nested: k=1 +0.128 k=2 +0.173 k=4 +0.233 k=8 +0.320 k=16 +0.417 k=32 +0.458 k=64 +0.467 k=128 +0.485 k=256 +0.489 k=512 +0.491 k=1024 +0.492 k=2048 +0.491 k=4096 +0.491 k=16384 +0.491 | largest at k=1024
+
+== E4. k selected on validation inside each fold
+z: median R2 +0.458; selected k (share of folds): 1: 0.00 2: 0.00 4: 0.02 8: 0.02 16: 0.05 32: 0.15 64: 0.15 128: 0.12 256: 0.22 512: 0.23 1024: 0.02 2048: 0.01 4096: 0.01 | k >= 1,024 in 0.04 of folds
+z: selected k at least 1,024 in 4% of folds, between 128 and 512 in 57%, below 1,024 in 96%
+floor0.10: median R2 +0.480; selected k (share of folds): 1: 0.00 2: 0.00 4: 0.02 8: 0.03 16: 0.05 32: 0.09 64: 0.10 128: 0.09 256: 0.16 512: 0.20 1024: 0.15 2048: 0.10 4096: 0.01 | k >= 1,024 in 0.26 of folds
+floor0.10: selected k at least 1,024 in 26% of folds, between 128 and 512 in 45%, below 1,024 in 74%
+floor0.25: median R2 +0.487; selected k (share of folds): 1: 0.00 2: 0.00 4: 0.01 8: 0.02 16: 0.05 32: 0.07 64: 0.10 128: 0.09 256: 0.16 512: 0.16 1024: 0.19 2048: 0.12 4096: 0.02 | k >= 1,024 in 0.33 of folds
+floor0.25: selected k at least 1,024 in 33% of folds, between 128 and 512 in 41%, below 1,024 in 67%
+floor0.50: median R2 +0.485; selected k (share of folds): 2: 0.01 4: 0.01 8: 0.01 16: 0.05 32: 0.08 64: 0.10 128: 0.09 256: 0.14 512: 0.17 1024: 0.20 2048: 0.15 4096: 0.01 | k >= 1,024 in 0.35 of folds
+floor0.50: selected k at least 1,024 in 35% of folds, between 128 and 512 in 40%, below 1,024 in 65%
+floor0.75: median R2 +0.495; selected k (share of folds): 2: 0.00 4: 0.01 8: 0.01 16: 0.04 32: 0.08 64: 0.12 128: 0.10 256: 0.12 512: 0.14 1024: 0.20 2048: 0.16 4096: 0.02 | k >= 1,024 in 0.38 of folds
+floor0.75: selected k at least 1,024 in 38% of folds, between 128 and 512 in 35%, below 1,024 in 62%
+center: median R2 +0.488; selected k (share of folds): 1: 0.00 2: 0.00 4: 0.01 8: 0.01 16: 0.04 32: 0.04 64: 0.09 128: 0.10 256: 0.17 512: 0.18 1024: 0.18 2048: 0.16 4096: 0.01 | k >= 1,024 in 0.35 of folds
+center: selected k at least 1,024 in 35% of folds, between 128 and 512 in 45%, below 1,024 in 65%
+nested: median R2 +0.494; selected k (share of folds): 1: 0.00 2: 0.00 4: 0.00 8: 0.01 16: 0.03 32: 0.06 64: 0.07 128: 0.11 256: 0.13 512: 0.18 1024: 0.23 2048: 0.16 4096: 0.01 | k >= 1,024 in 0.40 of folds
+nested: selected k at least 1,024 in 40% of folds, between 128 and 512 in 42%, below 1,024 in 60%
+floor0.10: median R2 at k=1,024 0.482, full code 0.482, largest |difference| among k >= 1,024 0.000; smallest median at k >= 64 minus the median at k=64 +0.000
+floor0.25: median R2 at k=1,024 0.493, full code 0.493, largest |difference| among k >= 1,024 0.000; smallest median at k >= 64 minus the median at k=64 +0.000
+floor0.50: median R2 at k=1,024 0.501, full code 0.501, largest |difference| among k >= 1,024 0.001; smallest median at k >= 64 minus the median at k=64 +0.000
+floor0.75: median R2 at k=1,024 0.495, full code 0.497, largest |difference| among k >= 1,024 0.002; smallest median at k >= 64 minus the median at k=64 +0.000
+center: median R2 at k=1,024 0.490, full code 0.490, largest |difference| among k >= 1,024 0.000; smallest median at k >= 64 minus the median at k=64 +0.000
+  nested k and convention - dense input (selected): -0.015 [-0.021, -0.011] assays 23/84 proteins 19/73 p=5.1e-05
+  nested k and convention - dense input (selected), equivalence: median -0.015, 90% interval [-0.021, -0.012], not inside the margin 0.020
+      four decimals [-0.0206, -0.0119]; smallest margin for equivalence 0.0206; at the margin 0.0161: two-sided not inside, upper end below the margin
+  nested k and convention - full pre-Top-k code (selected): -0.006 [-0.008, -0.003] assays 17/84 proteins 15/73 p=4.1e-07
+  nested k and convention - full pre-Top-k code (selected), equivalence: median -0.006, 90% interval [-0.008, -0.004], inside the margin 0.020
+      four decimals [-0.0078, -0.0036]; smallest margin for equivalence 0.0078; at the margin 0.0161: two-sided inside, upper end below the margin
+  nested k and convention - released k = 64 code (selected): +0.016 [+0.002, +0.027] assays 53/84 proteins 49/73 p=4.6e-03
+  nested k and convention - released k = 64 code (selected), equivalence: median +0.016, 90% interval [+0.005, +0.027], not inside the margin 0.020
+      four decimals [+0.0046, +0.0267]; smallest margin for equivalence 0.0267; at the margin 0.0161: two-sided not inside, upper end not below the margin
+  nested k - full pre-Top-k code, floor0.25: -0.003 [-0.006, +0.000] assays 35/84 proteins 32/73 p=3.5e-01
+  nested k - dense input, floor0.25: -0.031 [-0.040, -0.025] assays 13/84 proteins 11/73 p=9.1e-10
+  nested k - full pre-Top-k code, center: -0.006 [-0.007, -0.004] assays 8/84 proteins 4/73 p=2.4e-16
+  nested k - dense input, center: -0.012 [-0.019, -0.008] assays 24/84 proteins 19/73 p=5.1e-05
+  nested k - full pre-Top-k code, z-scoring: +0.212 [+0.141, +0.318] assays 81/84 proteins 70/73 p=1.4e-17
+  nested k - dense input, z-scoring: -0.071 [-0.080, -0.049] assays 7/84 proteins 5/73 p=3.4e-15
+
+== E7. InterProt Top-k SAEs (k = 128, 4,096 latents) on ESM-2 650M
+layer 16: assays 84; pre-Top-k code live 2815, rare 620; Top-k code live 1580, rare 492; largest standardized test value, median: dense 21 preact 7960 topk 75
+layer 16 dense: median R2 z +0.483 zclip +0.483 floor0.25 +0.482 center +0.481 maxabs +0.479 nested +0.482
+layer 16 preact: median R2 z +0.046 zclip +0.466 floor0.25 +0.484 center +0.465 maxabs +0.345 nested +0.481
+layer 16 topk: median R2 z +0.421 zclip +0.421 floor0.25 +0.434 center +0.453 maxabs +0.450 nested +0.452
+  layer 16 dense - Top-k, z: +0.057 [+0.050, +0.076] assays 77/84 proteins 67/73 p=3.9e-14
+  layer 16 dense - pre-Top-k, z: +0.413 [+0.264, +0.548] assays 83/84 proteins 72/73 p=1.6e-20
+  layer 16 pre-Top-k - Top-k, z: -0.338 [-0.497, -0.208] assays 4/84 proteins 3/73 p=1.4e-17
+  layer 16 dense - Top-k, nested: +0.030 [+0.021, +0.041] assays 73/84 proteins 65/73 p=3.2e-12
+  layer 16 dense - pre-Top-k, nested: +0.017 [+0.009, +0.023] assays 66/84 proteins 57/73 p=1.5e-06
+  layer 16 pre-Top-k - Top-k, nested: +0.020 [+0.012, +0.026] assays 66/84 proteins 59/73 p=1.0e-07
+  layer 16 dense - Top-k, center: +0.031 [+0.024, +0.039] assays 71/84 proteins 62/73 p=9.1e-10
+  layer 16 dense - pre-Top-k, center: +0.017 [+0.009, +0.022] assays 64/84 proteins 55/73 p=1.7e-05
+  layer 16 pre-Top-k - Top-k, center: +0.013 [+0.008, +0.020] assays 69/84 proteins 59/73 p=1.0e-07
+  layer 16 Top-k gap z +0.057 -> selected +0.030; change +0.027; share removed 0.47
+  layer 16 Top-k code: clipped - z: +0.003 [+0.002, +0.004] assays 72/84 proteins 63/73 p=1.6e-10
+  layer 16 Top-k code: rare columns clipped - z: +0.003 [+0.002, +0.004] assays 73/84 proteins 64/73 p=2.4e-11
+  layer 16 Top-k code: selected - z: +0.034 [+0.026, +0.041] assays 72/84 proteins 63/73 p=1.6e-10
+  layer 16 pre-Top-k code: rare columns clipped - z: +0.357 [+0.232, +0.506] assays 83/84 proteins 72/73 p=1.6e-20
+  layer 16 pre-Top-k code: common columns clipped - z: -0.001 [-0.001, -0.000] assays 32/84 proteins 28/73 p=6.0e-02
+  layer 16 pre-Top-k code: selected - z: +0.390 [+0.245, +0.527] assays 83/84 proteins 72/73 p=1.6e-20
+  layer 16 dense - pre-Top-k, selected: median +0.017, 90% interval [+0.011, +0.021], not inside the margin 0.020
+      four decimals [+0.0110, +0.0214]; smallest margin for equivalence 0.0214; at the margin 0.0161: two-sided not inside, upper end not below the margin
+layer 16 positions held out, z: median R2 dense -0.017 preact -0.078 topk -0.024
+  layer 16 positions held out, z: dense - Top-k: +0.011 [-0.005, +0.032] assays 49/84 proteins 43/73 p=1.6e-01
+  layer 16 positions held out, z: dense - pre-Top-k: +0.088 [+0.041, +0.162] assays 59/84 proteins 51/73 p=9.1e-04
+layer 16 positions held out, center: median R2 dense -0.011 preact -0.004 topk -0.010
+  layer 16 positions held out, center: dense - Top-k: -0.002 [-0.014, +0.007] assays 40/84 proteins 31/73 p=2.4e-01
+  layer 16 positions held out, center: dense - pre-Top-k: -0.001 [-0.017, +0.009] assays 40/84 proteins 30/73 p=1.6e-01
+layer 16 positions held out, nested: median R2 dense -0.017 preact -0.031 topk -0.020
+  layer 16 positions held out, nested: dense - Top-k: -0.002 [-0.020, +0.021] assays 42/84 proteins 33/73 p=4.8e-01
+  layer 16 positions held out, nested: dense - pre-Top-k: +0.013 [-0.017, +0.039] assays 47/84 proteins 38/73 p=8.2e-01
+layer 24: assays 84; pre-Top-k code live 3560, rare 431; Top-k code live 2141, rare 598; largest standardized test value, median: dense 15 preact 5227 topk 52
+layer 24 dense: median R2 z +0.483 zclip +0.483 floor0.25 +0.484 center +0.481 maxabs +0.479 nested +0.484
+layer 24 preact: median R2 z +0.177 zclip +0.452 floor0.25 +0.479 center +0.486 maxabs +0.412 nested +0.491
+layer 24 topk: median R2 z +0.447 zclip +0.439 floor0.25 +0.448 center +0.454 maxabs +0.461 nested +0.454
+  layer 24 dense - Top-k, z: +0.062 [+0.048, +0.080] assays 76/84 proteins 68/73 p=3.4e-15
+  layer 24 dense - pre-Top-k, z: +0.249 [+0.157, +0.353] assays 82/84 proteins 71/73 p=5.7e-19
+  layer 24 pre-Top-k - Top-k, z: -0.183 [-0.272, -0.115] assays 6/84 proteins 3/73 p=1.4e-17
+  layer 24 dense - Top-k, nested: +0.037 [+0.021, +0.050] assays 70/84 proteins 62/73 p=9.1e-10
+  layer 24 dense - pre-Top-k, nested: +0.009 [+0.004, +0.014] assays 60/84 proteins 52/73 p=3.7e-04
+  layer 24 pre-Top-k - Top-k, nested: +0.023 [+0.015, +0.033] assays 69/84 proteins 62/73 p=9.1e-10
+  layer 24 dense - Top-k, center: +0.032 [+0.021, +0.049] assays 70/84 proteins 62/73 p=9.1e-10
+  layer 24 dense - pre-Top-k, center: +0.008 [+0.005, +0.013] assays 61/84 proteins 54/73 p=5.1e-05
+  layer 24 pre-Top-k - Top-k, center: +0.026 [+0.011, +0.038] assays 72/84 proteins 65/73 p=3.2e-12
+  layer 24 Top-k gap z +0.062 -> selected +0.037; change +0.026; share removed 0.41
+  layer 24 Top-k code: clipped - z: +0.001 [+0.001, +0.002] assays 70/84 proteins 59/73 p=1.0e-07
+  layer 24 Top-k code: rare columns clipped - z: +0.001 [+0.001, +0.002] assays 75/84 proteins 64/73 p=2.4e-11
+  layer 24 Top-k code: selected - z: +0.025 [+0.021, +0.036] assays 72/84 proteins 63/73 p=1.6e-10
+  layer 24 pre-Top-k code: rare columns clipped - z: +0.200 [+0.134, +0.298] assays 82/84 proteins 72/73 p=1.6e-20
+  layer 24 pre-Top-k code: common columns clipped - z: -0.000 [-0.001, +0.000] assays 35/84 proteins 30/73 p=1.6e-01
+  layer 24 pre-Top-k code: selected - z: +0.226 [+0.152, +0.337] assays 83/84 proteins 72/73 p=1.6e-20
+  layer 24 dense - pre-Top-k, selected: median +0.009, 90% interval [+0.005, +0.013], inside the margin 0.020
+      four decimals [+0.0050, +0.0130]; smallest margin for equivalence 0.0130; at the margin 0.0161: two-sided inside, upper end below the margin
+layer 24 positions held out, z: median R2 dense -0.007 preact -0.091 topk -0.003
+  layer 24 positions held out, z: dense - Top-k: +0.000 [-0.019, +0.017] assays 43/84 proteins 37/73 p=1.0e+00
+  layer 24 positions held out, z: dense - pre-Top-k: +0.097 [+0.036, +0.209] assays 64/84 proteins 56/73 p=5.3e-06
+layer 24 positions held out, center: median R2 dense -0.000 preact +0.030 topk +0.015
+  layer 24 positions held out, center: dense - Top-k: -0.006 [-0.022, +0.004] assays 39/84 proteins 33/73 p=4.8e-01
+  layer 24 positions held out, center: dense - pre-Top-k: -0.007 [-0.024, +0.002] assays 36/84 proteins 31/73 p=2.4e-01
+layer 24 positions held out, nested: median R2 dense -0.006 preact -0.016 topk +0.011
+  layer 24 positions held out, nested: dense - Top-k: -0.014 [-0.030, +0.002] assays 37/84 proteins 31/73 p=2.4e-01
+  layer 24 positions held out, nested: dense - pre-Top-k: +0.000 [-0.016, +0.036] assays 43/84 proteins 40/73 p=4.8e-01
+layer 32: assays 84; pre-Top-k code live 3948, rare 468; Top-k code live 2686, rare 1038; largest standardized test value, median: dense 6 preact 6185 topk 73
+layer 32 dense: median R2 z +0.531 zclip +0.531 floor0.25 +0.531 center +0.529 maxabs +0.532 nested +0.531
+layer 32 preact: median R2 z +0.240 zclip +0.502 floor0.25 +0.514 center +0.510 maxabs +0.446 nested +0.510
+layer 32 topk: median R2 z +0.446 zclip +0.455 floor0.25 +0.459 center +0.498 maxabs +0.493 nested +0.493
+  layer 32 dense - Top-k, z: +0.066 [+0.052, +0.079] assays 80/84 proteins 69/73 p=2.4e-16
+  layer 32 dense - pre-Top-k, z: +0.194 [+0.154, +0.288] assays 83/84 proteins 73/73 p=2.1e-22
+  layer 32 pre-Top-k - Top-k, z: -0.124 [-0.234, -0.088] assays 12/84 proteins 10/73 p=1.6e-10
+  layer 32 dense - Top-k, nested: +0.027 [+0.022, +0.035] assays 77/84 proteins 67/73 p=3.9e-14
+  layer 32 dense - pre-Top-k, nested: +0.012 [+0.009, +0.016] assays 63/84 proteins 54/73 p=5.1e-05
+  layer 32 pre-Top-k - Top-k, nested: +0.012 [+0.009, +0.019] assays 62/84 proteins 55/73 p=1.7e-05
+  layer 32 dense - Top-k, center: +0.025 [+0.022, +0.029] assays 77/84 proteins 66/73 p=3.8e-13
+  layer 32 dense - pre-Top-k, center: +0.013 [+0.010, +0.016] assays 73/84 proteins 63/73 p=1.6e-10
+  layer 32 pre-Top-k - Top-k, center: +0.010 [+0.005, +0.014] assays 64/84 proteins 57/73 p=1.5e-06
+  layer 32 Top-k gap z +0.066 -> selected +0.027; change +0.039; share removed 0.59
+  layer 32 Top-k code: clipped - z: +0.003 [+0.002, +0.005] assays 70/84 proteins 59/73 p=1.0e-07
+  layer 32 Top-k code: rare columns clipped - z: +0.003 [+0.002, +0.004] assays 73/84 proteins 62/73 p=9.1e-10
+  layer 32 Top-k code: selected - z: +0.042 [+0.034, +0.048] assays 78/84 proteins 67/72 p=6.4e-15
+  layer 32 pre-Top-k code: rare columns clipped - z: +0.163 [+0.114, +0.268] assays 82/84 proteins 71/73 p=5.7e-19
+  layer 32 pre-Top-k code: common columns clipped - z: +0.000 [-0.000, +0.001] assays 46/84 proteins 43/73 p=1.6e-01
+  layer 32 pre-Top-k code: selected - z: +0.181 [+0.144, +0.297] assays 81/84 proteins 72/73 p=1.6e-20
+  layer 32 dense - pre-Top-k, selected: median +0.012, 90% interval [+0.009, +0.016], inside the margin 0.020
+      four decimals [+0.0086, +0.0158]; smallest margin for equivalence 0.0158; at the margin 0.0161: two-sided inside, upper end below the margin
+layer 32 positions held out, z: median R2 dense +0.147 preact -0.176 topk +0.061
+  layer 32 positions held out, z: dense - Top-k: +0.099 [+0.044, +0.134] assays 66/84 proteins 57/73 p=1.5e-06
+  layer 32 positions held out, z: dense - pre-Top-k: +0.315 [+0.234, +0.462] assays 80/84 proteins 69/73 p=2.4e-16
+layer 32 positions held out, center: median R2 dense +0.172 preact +0.163 topk +0.159
+  layer 32 positions held out, center: dense - Top-k: +0.005 [-0.014, +0.023] assays 45/84 proteins 40/73 p=4.8e-01
+  layer 32 positions held out, center: dense - pre-Top-k: +0.001 [-0.015, +0.012] assays 43/84 proteins 37/73 p=1.0e+00
+layer 32 positions held out, nested: median R2 dense +0.151 preact +0.152 topk +0.135
+  layer 32 positions held out, nested: dense - Top-k: +0.015 [+0.001, +0.044] assays 53/84 proteins 48/73 p=9.5e-03
+  layer 32 positions held out, nested: dense - pre-Top-k: +0.008 [-0.007, +0.027] assays 46/84 proteins 40/73 p=4.8e-01
+
+== E6. Two-objective ranking analysis under three scaling conventions
+z-scoring: share of selected ridge penalties at an end of the grid 0.000 (low end 0.000, high end 0.000)
+  z-scoring kras: objective-only 0.423, SAE-FeatureBoost 0.415, difference -0.008 [-0.027, +0.006], tied splits 15, exact p 0.500, Holm p 1.000
+  z-scoring oxda: objective-only 0.098, SAE-FeatureBoost 0.094, difference -0.004 [-0.021, +0.013], tied splits 10, exact p 0.809, Holm p 1.000
+  z-scoring pten: objective-only 0.046, SAE-FeatureBoost 0.044, difference -0.002 [-0.012, +0.008], tied splits 13, exact p 1.000, Holm p 1.000
+  z-scoring rbd: objective-only 0.179, SAE-FeatureBoost 0.169, difference -0.010 [-0.025, +0.002], tied splits 16, exact p 0.250, Holm p 1.000
+  z-scoring group sizes at the 0.90 quantile (mean over splits): kras shared-positive 42.1, antagonistic 1.6, live 2522.6; oxda shared-positive 28.9, antagonistic 10.2, live 2768.2; pten shared-positive 27.9, antagonistic 8.6, live 2414.3; rbd shared-positive 15.3, antagonistic 0.6, live 1006.9
+  z-scoring selected weights of SAE-FeatureBoost: lambda_SP = 0 in 0.49 of splits, lambda_A = 0 in 0.88
+  reproduction of the reported run: largest |difference in the primary mean difference| 0.0000; share of split-level primary endpoints identical 1.0000 (1040 rows)
+centring: share of selected ridge penalties at an end of the grid 0.000 (low end 0.000, high end 0.000)
+  centring kras: objective-only 0.398, SAE-FeatureBoost 0.383, difference -0.015 [-0.027, -0.004], tied splits 15, exact p 0.062, Holm p 0.188
+  centring oxda: objective-only 0.096, SAE-FeatureBoost 0.094, difference -0.002 [-0.017, +0.013], tied splits 13, exact p 1.000, Holm p 1.000
+  centring pten: objective-only 0.035, SAE-FeatureBoost 0.029, difference -0.006 [-0.023, +0.008], tied splits 13, exact p 0.672, Holm p 1.000
+  centring rbd: objective-only 0.158, SAE-FeatureBoost 0.129, difference -0.029 [-0.054, -0.008], tied splits 13, exact p 0.016, Holm p 0.062
+  centring group sizes at the 0.90 quantile (mean over splits): kras shared-positive 30.1, antagonistic 3.1, live 2522.6; oxda shared-positive 23.1, antagonistic 8.6, live 2768.2; pten shared-positive 19.1, antagonistic 4.5, live 2414.3; rbd shared-positive 15.3, antagonistic 0.8, live 1006.9
+  centring selected weights of SAE-FeatureBoost: lambda_SP = 0 in 0.57 of splits, lambda_A = 0 in 0.79
+25% floor: share of selected ridge penalties at an end of the grid 0.000 (low end 0.000, high end 0.000)
+  25% floor kras: objective-only 0.429, SAE-FeatureBoost 0.429, difference +0.000 [-0.013, +0.013], tied splits 13, exact p 1.000, Holm p 1.000
+  25% floor oxda: objective-only 0.100, SAE-FeatureBoost 0.104, difference +0.004 [-0.017, +0.025], tied splits 13, exact p 0.859, Holm p 1.000
+  25% floor pten: objective-only 0.035, SAE-FeatureBoost 0.029, difference -0.006 [-0.015, +0.002], tied splits 15, exact p 0.375, Holm p 1.000
+  25% floor rbd: objective-only 0.175, SAE-FeatureBoost 0.165, difference -0.010 [-0.025, +0.004], tied splits 13, exact p 0.281, Holm p 1.000
+  25% floor group sizes at the 0.90 quantile (mean over splits): kras shared-positive 32.8, antagonistic 1.5, live 2522.6; oxda shared-positive 17.2, antagonistic 6.1, live 2768.2; pten shared-positive 24.4, antagonistic 7.1, live 2414.3; rbd shared-positive 14.9, antagonistic 0.7, live 1006.9
+  25% floor selected weights of SAE-FeatureBoost: lambda_SP = 0 in 0.53 of splits, lambda_A = 0 in 0.91
+
+== Second family of tests (added in revision), Holm correction within the family
+  E1 L1 layer 18: dense ahead of L1 code under z, positions held out: p=5.1e-05 Holm p=2.5e-04
+  E1 L1 layer 24: dense ahead of L1 code under z, positions held out: p=2.3e-08 Holm p=3.0e-07
+  E1 L1 layer 30: dense ahead of L1 code under z, positions held out: p=3.9e-14 Holm p=7.5e-13
+  E2 block 20: clipping changes the Top-k code: p=1.0e-07 Holm p=1.1e-06
+  E2 block 20: clipping rare latents raises the pre-Top-k code: p=2.1e-22 Holm p=4.7e-21
+  E2 block 40: clipping changes the Top-k code: p=9.1e-10 Holm p=1.4e-08
+  E2 block 40: clipping rare latents raises the pre-Top-k code: p=2.1e-22 Holm p=4.7e-21
+  E2 block 70: clipping changes the Top-k code: p=1.4e-04 Holm p=4.2e-04
+  E2 block 70: clipping rare latents raises the pre-Top-k code: p=5.7e-19 Holm p=1.1e-17
+  E2 block 20: apparent encoding loss under z, positions held out: p=1.7e-05 Holm p=1.0e-04
+  E2 block 40: apparent encoding loss under z, positions held out: p=3.7e-04 Holm p=7.4e-04
+  E2 block 60: apparent encoding loss under z, positions held out: p=4.1e-07 Holm p=3.3e-06
+  E2 block 70: apparent encoding loss under z, positions held out: p=2.3e-08 Holm p=3.0e-07
+  E4: nested-k code against dense input: p=5.1e-05 Holm p=2.5e-04
+  E4: nested-k code against full pre-Top-k code: p=4.1e-07 Holm p=3.3e-06
+  E4: nested-k code against released k = 64 code: p=4.6e-03 Holm p=4.6e-03
+  E7 layer 16: dense ahead of the InterProt Top-k code, nested: p=3.2e-12 Holm p=5.5e-11
+  E7 layer 16: clipping changes the InterProt Top-k code: p=1.6e-10 Holm p=2.5e-09
+  E7 layer 24: dense ahead of the InterProt Top-k code, nested: p=9.1e-10 Holm p=1.4e-08
+  E7 layer 24: clipping changes the InterProt Top-k code: p=1.0e-07 Holm p=1.1e-06
+  E7 layer 32: dense ahead of the InterProt Top-k code, nested: p=3.9e-14 Holm p=7.5e-13
+  E7 layer 32: clipping changes the InterProt Top-k code: p=1.0e-07 Holm p=1.1e-06
+
+== One Holm family of all tests
+tests 35 (13 and 22); rejected at 0.05 with two families 34, with one family 34; decisions that differ 0

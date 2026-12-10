@@ -1,0 +1,213 @@
+assays with a float32 forward pass: 84
+
+== Activations and supports (median across assays [min, max])
+median relative difference of dense activations: 0.0012 [0.0010, 0.0038]
+live latents, float16: 9796 [1756, 15157]
+live latents, float32: 9794 [1754, 15154]
+rare latents, float16: 2042 [201, 6632]
+rare latents, float32: 2041 [199, 6623]
+float16 rare latents with identical support in float32: 0.954 [0.815, 0.985]
+float16 rare latents still rare in float32: 0.996 [0.969, 0.999]
+float32 rare latents also rare in float16: 0.996 [0.977, 0.999]
+median relative difference of rare-latent values: 0.014 [0.003, 0.043]
+median nonzero activation, all latents: 0.343 [0.188, 0.382]
+median nonzero activation, rare latents: 0.074 [0.020, 0.299]
+rare latents with maximum below 1e-3 of the median nonzero activation: 0.001 [0.000, 0.010]
+rare latents with maximum below 1e-2 of the median nonzero activation: 0.014 [0.002, 0.059]
+rare latents nonzero on exactly one variant: 0.201 [0.051, 0.535]
+smallest live SD, float16: 3.44e-06 [6.06e-08, 3.50e-05]
+smallest live SD, float32: 2.25e-06 [3.20e-08, 1.52e-05]
+variants with identical Top-k support in both precisions: 0.948 [0.748, 0.972]
+largest deviation of the float16 arm from study13, all conventions: 1.1e-06 [1.4e-09, 7.9e-01]
+largest deviation of the float16 arm from study13, bounded conventions: 3.9e-07 [6.1e-10, 4.5e-06]
+ratio of rare to overall median nonzero activation: 0.230 [0.051, 0.866]
+
+== Ridge probes, median held-out R2 across assays
+z       float16: dense 0.508  pre-Top-k 0.167  Top-k 0.447  dense-preTopk +0.295  Top-k step -0.216  dense-Topk +0.059  assays with dense > pre-Top-k 83/84  assays with Top-k > pre-Top-k 83/84
+z       float32: dense 0.508  pre-Top-k 0.067  Top-k 0.445  dense-preTopk +0.374  Top-k step -0.270  dense-Topk +0.063  assays with dense > pre-Top-k 83/84  assays with Top-k > pre-Top-k 82/84
+nested  float16: dense 0.514  pre-Top-k 0.491  Top-k 0.467  dense-preTopk +0.007  Top-k step +0.025  dense-Topk +0.038  assays with dense > pre-Top-k 57/84  assays with Top-k > pre-Top-k 14/84
+nested  float32: dense 0.513  pre-Top-k 0.491  Top-k 0.468  dense-preTopk +0.007  Top-k step +0.027  dense-Topk +0.036  assays with dense > pre-Top-k 55/84  assays with Top-k > pre-Top-k 13/84
+
+== Paired change, float32 minus float16, per assay
+z         dense : median +0.0000  median |change| 0.0001  max |change| 0.011
+z         preact: median -0.0556  median |change| 0.2479  max |change| 385067.247
+z         topk  : median +0.0002  median |change| 0.0018  max |change| 0.044
+nested    dense : median +0.0000  median |change| 0.0001  max |change| 0.009
+nested    preact: median +0.0000  median |change| 0.0001  max |change| 0.137
+nested    topk  : median -0.0000  median |change| 0.0013  max |change| 0.042
+center    dense : median +0.0000  median |change| 0.0001  max |change| 0.002
+center    preact: median -0.0000  median |change| 0.0001  max |change| 0.013
+center    topk  : median -0.0001  median |change| 0.0008  max |change| 0.024
+floor0.25 dense : median +0.0000  median |change| 0.0001  max |change| 0.007
+floor0.25 preact: median +0.0001  median |change| 0.0001  max |change| 0.012
+floor0.25 topk  : median +0.0004  median |change| 0.0013  max |change| 0.024
+selected convention: largest difference between precisions among the three medians and the three median differences 0.0026
+selected convention: largest difference between precisions among the three median paired differences 0.0026
+selected convention, dense: median R2 float16 0.514, float32 0.513; assays with |change| above 0.01: 0/84, above 0.005: 1/84
+selected convention, preact: median R2 float16 0.491, float32 0.491; assays with |change| above 0.01: 5/84, above 0.005: 7/84
+selected convention, topk: median R2 float16 0.467, float32 0.468; assays with |change| above 0.01: 6/84, above 0.005: 17/84
+dense - pre-Top-k under z: float16 +0.295, float32 +0.374, Spearman across assays 0.40
+dense - pre-Top-k under nested: float16 +0.007, float32 +0.007, Spearman across assays 0.98
+pre-Top-k code, selected minus z: float16 +0.280 (83/84 assays), float32 +0.355 (83/84 assays)
+
+######## Block 20
+assays with a float32 forward pass: 84
+
+== Activations and supports (median across assays [min, max])
+median relative difference of dense activations: 0.0013 [0.0011, 0.0027]
+live latents, float16: 8884 [6795, 11762]
+live latents, float32: 8888 [6795, 11758]
+rare latents, float16: 1820 [738, 2420]
+rare latents, float32: 1820 [734, 2420]
+float16 rare latents with identical support in float32: 0.966 [0.929, 0.993]
+float16 rare latents still rare in float32: 0.997 [0.990, 1.000]
+float32 rare latents also rare in float16: 0.996 [0.985, 1.000]
+median relative difference of rare-latent values: 0.009 [0.007, 0.019]
+median nonzero activation, all latents: 0.180 [0.153, 0.194]
+median nonzero activation, rare latents: 0.079 [0.050, 0.132]
+rare latents with maximum below 1e-3 of the median nonzero activation: 0.001 [0.000, 0.006]
+rare latents with maximum below 1e-2 of the median nonzero activation: 0.006 [0.000, 0.019]
+rare latents nonzero on exactly one variant: 0.242 [0.187, 0.529]
+smallest live SD, float16: 3.30e-06 [1.78e-08, 3.84e-05]
+smallest live SD, float32: 3.43e-06 [2.64e-08, 3.76e-05]
+variants with identical Top-k support in both precisions: 0.947 [0.867, 0.972]
+largest deviation of the float16 arm from study13, all conventions: 3.8e-07 [4.4e-09, 6.9e-03]
+largest deviation of the float16 arm from study13, bounded conventions: 8.5e-08 [5.4e-10, 6.9e-03]
+ratio of rare to overall median nonzero activation: 0.448 [0.260, 0.726]
+
+== Ridge probes, median held-out R2 across assays
+z       float16: dense 0.482  pre-Top-k 0.066  Top-k 0.446  dense-preTopk +0.333  Top-k step -0.287  dense-Topk +0.033  assays with dense > pre-Top-k 84/84  assays with Top-k > pre-Top-k 84/84
+z       float32: dense 0.482  pre-Top-k 0.105  Top-k 0.450  dense-preTopk +0.303  Top-k step -0.287  dense-Topk +0.034  assays with dense > pre-Top-k 84/84  assays with Top-k > pre-Top-k 83/84
+nested  float16: dense 0.483  pre-Top-k 0.488  Top-k 0.480  dense-preTopk -0.012  Top-k step +0.021  dense-Topk +0.003  assays with dense > pre-Top-k 22/84  assays with Top-k > pre-Top-k 22/84
+nested  float32: dense 0.483  pre-Top-k 0.489  Top-k 0.481  dense-preTopk -0.013  Top-k step +0.022  dense-Topk +0.003  assays with dense > pre-Top-k 21/84  assays with Top-k > pre-Top-k 17/84
+
+== Paired change, float32 minus float16, per assay
+z         dense : median -0.0000  median |change| 0.0001  max |change| 0.013
+z         preact: median +0.0509  median |change| 0.3252  max |change| 2712.652
+z         topk  : median -0.0000  median |change| 0.0011  max |change| 0.026
+nested    dense : median +0.0000  median |change| 0.0001  max |change| 0.002
+nested    preact: median +0.0000  median |change| 0.0001  max |change| 53.097
+nested    topk  : median -0.0002  median |change| 0.0007  max |change| 0.021
+center    dense : median -0.0000  median |change| 0.0001  max |change| 0.001
+center    preact: median -0.0000  median |change| 0.0001  max |change| 0.013
+center    topk  : median -0.0001  median |change| 0.0005  max |change| 0.013
+floor0.25 dense : median +0.0000  median |change| 0.0001  max |change| 0.005
+floor0.25 preact: median -0.0000  median |change| 0.0001  max |change| 0.018
+floor0.25 topk  : median -0.0001  median |change| 0.0008  max |change| 0.027
+selected convention: largest difference between precisions among the three medians and the three median differences 0.0012
+selected convention: largest difference between precisions among the three median paired differences 0.0012
+selected convention, dense: median R2 float16 0.483, float32 0.483; assays with |change| above 0.01: 0/84, above 0.005: 0/84
+selected convention, preact: median R2 float16 0.488, float32 0.489; assays with |change| above 0.01: 9/84, above 0.005: 11/84
+selected convention, topk: median R2 float16 0.480, float32 0.481; assays with |change| above 0.01: 4/84, above 0.005: 9/84
+dense - pre-Top-k under z: float16 +0.333, float32 +0.303, Spearman across assays 0.40
+dense - pre-Top-k under nested: float16 -0.012, float32 -0.013, Spearman across assays 0.83
+pre-Top-k code, selected minus z: float16 +0.331 (84/84 assays), float32 +0.320 (84/84 assays)
+block 20: assays in which the sign of the z-scored difference is the same in both precisions: dense - pre-Top-k 84/84, Top-k - pre-Top-k 83/84; largest median |change| among bounded conventions 0.0008
+
+######## Block 40
+assays with a float32 forward pass: 84
+
+== Activations and supports (median across assays [min, max])
+median relative difference of dense activations: 0.0017 [0.0014, 0.0036]
+live latents, float16: 14932 [12157, 15683]
+live latents, float32: 14934 [12149, 15682]
+rare latents, float16: 1063 [678, 2462]
+rare latents, float32: 1064 [676, 2460]
+float16 rare latents with identical support in float32: 0.924 [0.874, 0.967]
+float16 rare latents still rare in float32: 0.993 [0.977, 0.998]
+float32 rare latents also rare in float16: 0.993 [0.979, 0.998]
+median relative difference of rare-latent values: 0.019 [0.006, 0.037]
+median nonzero activation, all latents: 0.192 [0.148, 0.263]
+median nonzero activation, rare latents: 0.079 [0.042, 0.169]
+rare latents with maximum below 1e-3 of the median nonzero activation: 0.000 [0.000, 0.003]
+rare latents with maximum below 1e-2 of the median nonzero activation: 0.006 [0.001, 0.020]
+rare latents nonzero on exactly one variant: 0.192 [0.079, 0.474]
+smallest live SD, float16: 6.47e-06 [8.43e-08, 6.29e-05]
+smallest live SD, float32: 6.50e-06 [1.59e-07, 4.34e-05]
+variants with identical Top-k support in both precisions: 0.921 [0.844, 0.954]
+largest deviation of the float16 arm from study13, all conventions: 3.8e-07 [9.9e-10, 4.3e-02]
+largest deviation of the float16 arm from study13, bounded conventions: 1.1e-07 [9.0e-10, 2.5e-06]
+ratio of rare to overall median nonzero activation: 0.381 [0.173, 0.951]
+
+== Ridge probes, median held-out R2 across assays
+z       float16: dense 0.486  pre-Top-k 0.177  Top-k 0.441  dense-preTopk +0.179  Top-k step -0.133  dense-Topk +0.045  assays with dense > pre-Top-k 81/84  assays with Top-k > pre-Top-k 73/84
+z       float32: dense 0.486  pre-Top-k 0.187  Top-k 0.440  dense-preTopk +0.196  Top-k step -0.130  dense-Topk +0.045  assays with dense > pre-Top-k 82/84  assays with Top-k > pre-Top-k 72/84
+nested  float16: dense 0.482  pre-Top-k 0.479  Top-k 0.464  dense-preTopk -0.009  Top-k step +0.035  dense-Topk +0.021  assays with dense > pre-Top-k 22/84  assays with Top-k > pre-Top-k 8/84
+nested  float32: dense 0.483  pre-Top-k 0.495  Top-k 0.458  dense-preTopk -0.009  Top-k step +0.037  dense-Topk +0.022  assays with dense > pre-Top-k 22/84  assays with Top-k > pre-Top-k 7/84
+
+== Paired change, float32 minus float16, per assay
+z         dense : median +0.0000  median |change| 0.0001  max |change| 0.021
+z         preact: median +0.0117  median |change| 0.2514  max |change| 3515.191
+z         topk  : median -0.0002  median |change| 0.0020  max |change| 0.050
+nested    dense : median +0.0000  median |change| 0.0001  max |change| 0.025
+nested    preact: median +0.0000  median |change| 0.0003  max |change| 0.412
+nested    topk  : median +0.0001  median |change| 0.0016  max |change| 0.083
+center    dense : median +0.0000  median |change| 0.0002  max |change| 0.013
+center    preact: median +0.0000  median |change| 0.0001  max |change| 0.005
+center    topk  : median -0.0000  median |change| 0.0010  max |change| 0.027
+floor0.25 dense : median -0.0000  median |change| 0.0001  max |change| 0.010
+floor0.25 preact: median +0.0000  median |change| 0.0002  max |change| 0.010
+floor0.25 topk  : median +0.0002  median |change| 0.0013  max |change| 0.014
+selected convention: largest difference between precisions among the three medians and the three median differences 0.0163
+selected convention: largest difference between precisions among the three median paired differences 0.0021
+selected convention, dense: median R2 float16 0.482, float32 0.483; assays with |change| above 0.01: 1/84, above 0.005: 1/84
+selected convention, preact: median R2 float16 0.479, float32 0.495; assays with |change| above 0.01: 9/84, above 0.005: 12/84
+selected convention, topk: median R2 float16 0.464, float32 0.458; assays with |change| above 0.01: 5/84, above 0.005: 14/84
+dense - pre-Top-k under z: float16 +0.179, float32 +0.196, Spearman across assays 0.48
+dense - pre-Top-k under nested: float16 -0.009, float32 -0.009, Spearman across assays 0.86
+pre-Top-k code, selected minus z: float16 +0.188 (82/84 assays), float32 +0.201 (82/84 assays)
+block 40: assays in which the sign of the z-scored difference is the same in both precisions: dense - pre-Top-k 81/84, Top-k - pre-Top-k 69/84; largest median |change| among bounded conventions 0.0016
+
+######## Block 70
+assays with a float32 forward pass: 84
+
+== Activations and supports (median across assays [min, max])
+median relative difference of dense activations: 0.0018 [0.0015, 0.0045]
+live latents, float16: 13224 [3418, 16177]
+live latents, float32: 13222 [3425, 16178]
+rare latents, float16: 1932 [394, 5233]
+rare latents, float32: 1932 [399, 5243]
+float16 rare latents with identical support in float32: 0.943 [0.816, 0.974]
+float16 rare latents still rare in float32: 0.995 [0.983, 0.999]
+float32 rare latents also rare in float16: 0.994 [0.972, 0.999]
+median relative difference of rare-latent values: 0.016 [0.005, 0.052]
+median nonzero activation, all latents: 0.362 [0.168, 0.380]
+median nonzero activation, rare latents: 0.077 [0.024, 0.209]
+rare latents with maximum below 1e-3 of the median nonzero activation: 0.001 [0.000, 0.010]
+rare latents with maximum below 1e-2 of the median nonzero activation: 0.011 [0.001, 0.065]
+rare latents nonzero on exactly one variant: 0.183 [0.048, 0.524]
+smallest live SD, float16: 3.70e-06 [1.11e-07, 5.08e-05]
+smallest live SD, float32: 2.80e-06 [3.00e-08, 3.39e-05]
+variants with identical Top-k support in both precisions: 0.912 [0.681, 0.944]
+largest deviation of the float16 arm from study13, all conventions: 4.0e-07 [1.4e-09, 2.1e+03]
+largest deviation of the float16 arm from study13, bounded conventions: 2.1e-07 [9.0e-10, 5.6e-06]
+ratio of rare to overall median nonzero activation: 0.232 [0.064, 0.565]
+
+== Ridge probes, median held-out R2 across assays
+z       float16: dense 0.501  pre-Top-k 0.126  Top-k 0.443  dense-preTopk +0.337  Top-k step -0.248  dense-Topk +0.068  assays with dense > pre-Top-k 82/84  assays with Top-k > pre-Top-k 80/84
+z       float32: dense 0.501  pre-Top-k 0.145  Top-k 0.445  dense-preTopk +0.255  Top-k step -0.175  dense-Topk +0.066  assays with dense > pre-Top-k 82/84  assays with Top-k > pre-Top-k 82/84
+nested  float16: dense 0.502  pre-Top-k 0.492  Top-k 0.472  dense-preTopk +0.005  Top-k step +0.031  dense-Topk +0.032  assays with dense > pre-Top-k 50/84  assays with Top-k > pre-Top-k 14/84
+nested  float32: dense 0.502  pre-Top-k 0.492  Top-k 0.476  dense-preTopk +0.005  Top-k step +0.029  dense-Topk +0.030  assays with dense > pre-Top-k 50/84  assays with Top-k > pre-Top-k 16/84
+
+== Paired change, float32 minus float16, per assay
+z         dense : median +0.0000  median |change| 0.0001  max |change| 0.004
+z         preact: median +0.0074  median |change| 0.2418  max |change| 14106.961
+z         topk  : median +0.0002  median |change| 0.0021  max |change| 0.059
+nested    dense : median +0.0000  median |change| 0.0001  max |change| 0.006
+nested    preact: median +0.0000  median |change| 0.0001  max |change| 0.006
+nested    topk  : median +0.0005  median |change| 0.0016  max |change| 0.057
+center    dense : median +0.0000  median |change| 0.0001  max |change| 0.036
+center    preact: median +0.0000  median |change| 0.0001  max |change| 0.004
+center    topk  : median +0.0005  median |change| 0.0010  max |change| 0.041
+floor0.25 dense : median +0.0000  median |change| 0.0001  max |change| 0.002
+floor0.25 preact: median +0.0000  median |change| 0.0001  max |change| 0.004
+floor0.25 topk  : median +0.0002  median |change| 0.0017  max |change| 0.027
+selected convention: largest difference between precisions among the three medians and the three median differences 0.0041
+selected convention: largest difference between precisions among the three median paired differences 0.0027
+selected convention, dense: median R2 float16 0.502, float32 0.502; assays with |change| above 0.01: 0/84, above 0.005: 1/84
+selected convention, preact: median R2 float16 0.492, float32 0.492; assays with |change| above 0.01: 0/84, above 0.005: 1/84
+selected convention, topk: median R2 float16 0.472, float32 0.476; assays with |change| above 0.01: 7/84, above 0.005: 19/84
+dense - pre-Top-k under z: float16 +0.337, float32 +0.255, Spearman across assays 0.48
+dense - pre-Top-k under nested: float16 +0.005, float32 +0.005, Spearman across assays 1.00
+pre-Top-k code, selected minus z: float16 +0.338 (83/84 assays), float32 +0.242 (83/84 assays)
+block 70: assays in which the sign of the z-scored difference is the same in both precisions: dense - pre-Top-k 84/84, Top-k - pre-Top-k 82/84; largest median |change| among bounded conventions 0.0017

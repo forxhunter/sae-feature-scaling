@@ -1,0 +1,236 @@
+== Section 3: data
+assays 84, proteins 73
+construct length 39 to 3,423; variants 326 to 1,494; coverage 0.02 to 1.00
+worst pre-activation held-out R2 under z-scoring: -15,335
+
+== Table 1 / Section 4.1-4.2: stage costs (positive = cost)
+Per-token standardization    z-scored -0.001  floor -0.001  95% CI -0.003, +0.000  harms 35/84
+Encode and rectify           z-scored +0.395  floor +0.029  95% CI +0.003, +0.061  harms 53/84
+Top-k sparsify               z-scored -0.307  floor +0.008  95% CI -0.009, +0.036  harms 45/84
+Net penalty vs dense         z-scored +0.064  floor +0.043  95% CI +0.033, +0.057  harms 69/84
+pre-activation live latents (median) 9,796; active on <1% of variants 2,042
+median assay's smallest live SD 3.44e-06; amplification order 1e5
+
+== Section 4.3: independent fixes
+fixes beat raw pre-activation on 81 to 83 of 84 assays
+5% support beats Top-k on 69 of 84 (p=1.9e-9)
+centring beats Top-k on 66 of 84 (p=1.3e-7)
+20-assay subset, floored pre-activation median R2: q0.10 0.347, q0.25 0.415, q0.50 0.526
+dense floor effect -0.002, improves 4 of 20
+random projection vs learned, z-scored: 0.382 (80 of 84); rare latents random 40 vs learned 2,042
+random projection vs learned, floored: 0.032 (95% CI 0.015 to 0.054; 57 of 84, p=0.0014)
+
+== Table 2 / Section 4.4: matched reductions (delta = Top-k minus alternative)
+Global magnitude threshold         median R2 +0.288  delta -0.000  Top-k ahead 39/84  p=0.59
+PCA, rank 64                       median R2 +0.167  delta +0.076  Top-k ahead 70/84  p=<1e-3
+Pre-activations, penalty to 1e9    median R2 +0.035  delta +0.201  Top-k ahead 83/84  p=<1e-3
+Random k coordinates               median R2 -0.059  delta +0.501  Top-k ahead 83/84  p=<1e-3
+Pre-activations                    median R2 -0.071  delta +0.307  Top-k ahead 81/84  p=<1e-3
+extended grid improves pre-activation by 0.048
+k sweep median R2: k=1 +0.068, k=2 +0.107, k=4 +0.149, k=8 +0.199, k=16 +0.216, k=32 +0.284, k=64 +0.279, k=128 +0.278, k=256 +0.288, k=512 +0.262, k=1024 +0.011, k=2048 -0.048, k=4096 -0.071, k=16384 -0.071
+dense beats nested-k selection on 68 of 84; oracle bias +0.038
+
+== Section 4.5: residual gap
+floored pre-activation vs dense: median 0.021, 95% CI -0.001 to +0.054, dense ahead 50 of 84 (p=0.101); margin 0.0198
+
+== Statistics: protein-level sign tests, study-wide Holm (Table 4 / tab:multiplicity)
+Top-k beats random coordinates                                 assays p=8.8e-24  proteins 72.0/73 p=1.6e-20  Holm 2.2e-19
+Top-k beats an extended penalty grid                           assays p=8.8e-24  proteins 72.0/73 p=1.6e-20  Holm 2.2e-19
+Dense leads the floored Top-k codes                            assays p=1.9e-9  proteins 60.0/73 p=2.3e-8  Holm 2.8e-7
+Random projection leads the learned encoder under the floor    assays p=1.9e-9  proteins 60.0/73 p=2.3e-8  Holm 2.8e-7
+Dense leads nested selection of k                              assays p=8.5e-9  proteins 60.0/73 p=2.3e-8  Holm 2.8e-7
+Top-k beats rank-matched PCA                                   assays p=4.1e-10  proteins 60.0/73 p=2.3e-8  Holm 2.8e-7
+5% support filter beats Top-k                                  assays p=1.9e-9  proteins 59.0/73 p=1.0e-7  Holm 8.1e-7
+Centring without scaling beats Top-k                           assays p=1.3e-7  proteins 57.0/73 p=1.5e-6  Holm 1.1e-5
+Variance floor beats Top-k                                     assays p=3.0e-3  proteins 48.0/73 p=9.5e-3  Holm 0.06
+Encode stage costs accuracy under the floor                    assays p=0.02  proteins 46.0/73 p=0.03  Holm 0.17
+Dense leads the floored pre-Top-k code                         assays p=0.10  proteins 44.0/73 p=0.10  Holm 0.40
+Dense gap varies with shared context                           assays p=0.13  proteins nan/73 p=0.13  Holm 0.40
+Top-k differs from a global threshold                          assays p=0.59  proteins 32.0/73 p=0.35  Holm 0.70
+Top-k step changes accuracy under the floor                    assays p=0.59  proteins 40.0/73 p=0.48  Holm 0.70
+
+== Equivalence (90% protein-bootstrap intervals)
+dense - floored pre-Top-k code           median +0.021  90% [+0.001, +0.049]  smallest margin 0.049
+dense - floored Top-k code               median +0.043  90% [+0.034, +0.054]  smallest margin 0.054
+Top-k step under the floor               median +0.008  90% [-0.006, +0.035]  smallest margin 0.035
+Top-k - global threshold (z-scored)      median -0.000  90% [-0.002, +0.001]  smallest margin 0.002
+dense - pre-Top-k code, convention selected on validation median +0.007  90% [-0.006, +0.012]  smallest margin 0.012
+dense - Top-k code, convention selected on validation median +0.025  90% [+0.009, +0.038]  smallest margin 0.038
+penalty weight of the smallest-SD latent relative to the median live latent: 3.7e-9
+
+== Scaling matrix (tab:matrix, random folds)
+z          dense +0.362  rand_proj +0.350  preact -0.071  topk +0.279
+  dense - pre-Top-k (z)                                    +0.391 [+0.323, +0.520]  proteins 72/73  p=1.6e-20
+  dense - Top-k (z)                                        +0.064 [+0.040, +0.096]  proteins 66/73  p=3.8e-13
+  random projection - pre-Top-k (z)                        +0.377 [+0.271, +0.503]  proteins 69/73  p=2.4e-16
+  encode stage (z)                                         +0.395 [+0.333, +0.526]  proteins 72/73  p=1.6e-20
+  Top-k stage (z)                                          -0.307 [-0.418, -0.241]  proteins 2/73  p=5.7e-19
+zclip      dense +0.367  rand_proj +0.431  preact +0.325  topk +0.323
+  dense - pre-Top-k (zclip)                                +0.023 [-0.001, +0.048]  proteins 45/73  p=0.06
+  dense - Top-k (zclip)                                    +0.056 [+0.038, +0.076]  proteins 62/73  p=9.1e-10
+  random projection - pre-Top-k (zclip)                    +0.057 [+0.041, +0.089]  proteins 62/73  p=9.1e-10
+  encode stage (zclip)                                     +0.029 [+0.012, +0.054]  proteins 46/73  p=0.03
+  Top-k stage (zclip)                                      +0.012 [-0.003, +0.039]  proteins 44/73  p=0.10
+  dense under zclip - dense z                              -0.000 [-0.000, +0.000]  proteins 28/73  p=0.06
+floor0.10  dense +0.352  rand_proj +0.432  preact +0.293  topk +0.301
+  dense - pre-Top-k (floor0.10)                            +0.065 [+0.037, +0.105]  proteins 54/73  p=5.1e-5
+  dense - Top-k (floor0.10)                                +0.056 [+0.039, +0.080]  proteins 65/73  p=3.2e-12
+  random projection - pre-Top-k (floor0.10)                +0.109 [+0.082, +0.144]  proteins 70/73  p=1.4e-17
+  encode stage (floor0.10)                                 +0.067 [+0.044, +0.113]  proteins 55/73  p=1.7e-5
+  Top-k stage (floor0.10)                                  -0.013 [-0.027, +0.005]  proteins 31/73  p=0.24
+  dense under floor0.10 - dense z                          -0.001 [-0.001, -0.000]  proteins 20/73  p=1.4e-4
+floor0.25  dense +0.359  rand_proj +0.421  preact +0.316  topk +0.329
+  dense - pre-Top-k (floor0.25)                            +0.020 [-0.001, +0.050]  proteins 45/73  p=0.06
+  dense - Top-k (floor0.25)                                +0.042 [+0.030, +0.064]  proteins 60/73  p=2.3e-8
+  random projection - pre-Top-k (floor0.25)                +0.073 [+0.048, +0.105]  proteins 60/73  p=2.3e-8
+  encode stage (floor0.25)                                 +0.027 [+0.008, +0.059]  proteins 46/73  p=0.03
+  Top-k stage (floor0.25)                                  +0.008 [-0.009, +0.036]  proteins 40/73  p=0.48
+  dense under floor0.25 - dense z                          -0.001 [-0.002, -0.001]  proteins 20/73  p=1.4e-4
+floor0.50  dense +0.366  rand_proj +0.405  preact +0.320  topk +0.338
+  dense - pre-Top-k (floor0.50)                            +0.025 [-0.004, +0.040]  proteins 44/73  p=0.10
+  dense - Top-k (floor0.50)                                +0.048 [+0.033, +0.058]  proteins 57/73  p=1.5e-6
+  random projection - pre-Top-k (floor0.50)                +0.042 [+0.030, +0.060]  proteins 59/73  p=1.0e-7
+  encode stage (floor0.50)                                 +0.025 [-0.002, +0.046]  proteins 45/73  p=0.06
+  Top-k stage (floor0.50)                                  +0.012 [-0.004, +0.042]  proteins 45/73  p=0.06
+  dense under floor0.50 - dense z                          -0.003 [-0.005, -0.002]  proteins 21/73  p=3.7e-4
+floor0.75  dense +0.368  rand_proj +0.388  preact +0.333  topk +0.337
+  dense - pre-Top-k (floor0.75)                            +0.011 [-0.010, +0.026]  proteins 40/73  p=0.48
+  dense - Top-k (floor0.75)                                +0.033 [+0.021, +0.055]  proteins 55/73  p=1.7e-5
+  random projection - pre-Top-k (floor0.75)                +0.042 [+0.032, +0.062]  proteins 56/73  p=5.3e-6
+  encode stage (floor0.75)                                 +0.022 [-0.000, +0.033]  proteins 44/73  p=0.10
+  Top-k stage (floor0.75)                                  +0.013 [-0.010, +0.034]  proteins 40/73  p=0.48
+  dense under floor0.75 - dense z                          -0.006 [-0.008, -0.002]  proteins 23/73  p=2.1e-3
+center     dense +0.464  rand_proj +0.379  preact +0.348  topk +0.341
+  dense - pre-Top-k (center)                               +0.052 [+0.017, +0.079]  proteins 55/73  p=1.7e-5
+  dense - Top-k (center)                                   +0.054 [+0.032, +0.104]  proteins 57/73  p=1.5e-6
+  random projection - pre-Top-k (center)                   +0.029 [+0.017, +0.041]  proteins 54/73  p=5.1e-5
+  encode stage (center)                                    +0.024 [+0.010, +0.033]  proteins 51/73  p=9.1e-4
+  Top-k stage (center)                                     +0.011 [+0.007, +0.017]  proteins 60/73  p=2.3e-8
+  dense under center - dense z                             +0.018 [+0.012, +0.040]  proteins 52/73  p=3.7e-4
+sup1       dense +0.367  rand_proj +0.426  preact +0.299  topk +0.297
+  dense - pre-Top-k (sup1)                                 +0.049 [+0.025, +0.081]  proteins 52/73  p=3.7e-4
+  dense - Top-k (sup1)                                     +0.057 [+0.037, +0.082]  proteins 61/73  p=4.8e-9
+  random projection - pre-Top-k (sup1)                     +0.092 [+0.067, +0.109]  proteins 66/73  p=3.8e-13
+  encode stage (sup1)                                      +0.051 [+0.030, +0.086]  proteins 52/73  p=3.7e-4
+  Top-k stage (sup1)                                       +0.000 [-0.023, +0.030]  proteins 36/73  p=1.00
+  dense under sup1 - dense z                               +0.000 [-0.000, +0.000]  proteins 32/67  p=0.81
+sup5       dense +0.361  rand_proj +0.436  preact +0.319  topk +0.249
+  dense - pre-Top-k (sup5)                                 +0.010 [+0.001, +0.042]  proteins 47/73  p=0.02
+  dense - Top-k (sup5)                                     +0.103 [+0.071, +0.130]  proteins 67/73  p=3.9e-14
+  random projection - pre-Top-k (sup5)                     +0.058 [+0.032, +0.096]  proteins 58/73  p=4.1e-7
+  encode stage (sup5)                                      +0.015 [+0.003, +0.040]  proteins 49/73  p=4.6e-3
+  Top-k stage (sup5)                                       +0.066 [+0.045, +0.110]  proteins 61/73  p=4.8e-9
+  dense under sup5 - dense z                               -0.000 [-0.001, -0.000]  proteins 31/73  p=0.24
+nested     dense +0.366  rand_proj +0.389  preact +0.385  topk +0.368
+  dense - pre-Top-k (nested)                               +0.007 [-0.009, +0.013]  proteins 41/73  p=0.35
+  dense - Top-k (nested)                                   +0.025 [+0.006, +0.041]  proteins 47/73  p=0.02
+  random projection - pre-Top-k (nested)                   +0.022 [+0.009, +0.039]  proteins 51/73  p=9.1e-4
+  encode stage (nested)                                    +0.008 [+0.001, +0.014]  proteins 45/73  p=0.06
+  Top-k stage (nested)                                     +0.015 [+0.007, +0.027]  proteins 54/73  p=5.1e-5
+  dense under nested - dense z                             -0.000 [-0.001, +0.000]  proteins 29/67  p=0.33
+
+== Matched reductions under three conventions (tab:reductions_floor)
+Top-k - global_thresh (z)                                  -0.000 [-0.003, +0.002]  proteins 32/73  p=0.35
+Top-k - global_thresh (floor0.25)                          +0.000 [-0.002, +0.003]  proteins 38/73  p=0.82
+Top-k - global_thresh (center)                             -0.000 [-0.001, +0.000]  proteins 32/73  p=0.35
+Top-k - pca_64 (z)                                         +0.076 [+0.059, +0.101]  proteins 60/73  p=2.3e-8
+Top-k - pca_64 (floor0.25)                                 +0.095 [+0.064, +0.130]  proteins 63/73  p=1.6e-10
+Top-k - pca_64 (center)                                    +0.063 [+0.033, +0.101]  proteins 62/73  p=9.1e-10
+Top-k - random_k (z)                                       +0.501 [+0.423, +0.636]  proteins 72/73  p=1.6e-20
+Top-k - random_k (floor0.25)                               +0.360 [+0.310, +0.385]  proteins 72/73  p=1.6e-20
+Top-k - random_k (center)                                  +0.356 [+0.294, +0.415]  proteins 72/73  p=1.6e-20
+Top-k - rand_proj_topk (z)                                 -0.011 [-0.023, +0.001]  proteins 30/73  p=0.16
+Top-k - rand_proj_topk (floor0.25)                         +0.011 [-0.008, +0.037]  proteins 42/73  p=0.24
+Top-k - rand_proj_topk (center)                            +0.039 [+0.023, +0.068]  proteins 53/73  p=1.4e-4
+
+== Position-held-out folds (tab:position)
+z          dense +0.043  rand_proj -0.229  preact -5.366  topk -0.014
+  encode stage (z)                                         +5.517 [+3.427, +15.401]  proteins 72/73  p=1.6e-20
+  Top-k stage (z)                                          -5.488 [-15.221, -3.297]  proteins 1/73  p=1.6e-20
+  dense - Top-k (z)                                        +0.053 [+0.029, +0.110]  proteins 57/73  p=1.5e-6
+  dense - pre-Top-k (z)                                    +5.489 [+3.412, +15.392]  proteins 72/73  p=1.6e-20
+  random projection - pre-Top-k (z)                        +4.781 [+1.619, +14.538]  proteins 58/73  p=4.1e-7
+floor0.25  dense +0.042  rand_proj +0.046  preact -0.005  topk -0.009
+  encode stage (floor0.25)                                 +0.063 [+0.028, +0.103]  proteins 59/73  p=1.0e-7
+  Top-k stage (floor0.25)                                  -0.008 [-0.028, +0.009]  proteins 31/73  p=0.24
+  dense - Top-k (floor0.25)                                +0.056 [+0.030, +0.073]  proteins 54/73  p=5.1e-5
+  dense - pre-Top-k (floor0.25)                            +0.058 [+0.038, +0.098]  proteins 61/73  p=4.8e-9
+  random projection - pre-Top-k (floor0.25)                +0.069 [+0.034, +0.110]  proteins 53/73  p=1.4e-4
+center     dense -0.149  rand_proj +0.045  preact +0.051  topk +0.028
+  encode stage (center)                                    -0.001 [-0.014, +0.011]  proteins 36/73  p=1.00
+  Top-k stage (center)                                     +0.008 [+0.002, +0.016]  proteins 49/73  p=4.6e-3
+  dense - Top-k (center)                                   -0.181 [-0.273, -0.131]  proteins 15/73  p=4.1e-7
+  dense - pre-Top-k (center)                               -0.196 [-0.276, -0.163]  proteins 7/73  p=3.8e-13
+  random projection - pre-Top-k (center)                   +0.003 [-0.011, +0.023]  proteins 35/73  p=0.82
+nested     dense +0.046  rand_proj -0.020  preact +0.027  topk +0.004
+  encode stage (nested)                                    +0.043 [+0.009, +0.064]  proteins 53/73  p=1.4e-4
+  Top-k stage (nested)                                     +0.004 [-0.015, +0.024]  proteins 38/73  p=0.82
+  dense - Top-k (nested)                                   +0.041 [+0.013, +0.066]  proteins 51/73  p=9.1e-4
+  dense - pre-Top-k (nested)                               +0.021 [+0.010, +0.060]  proteins 52/73  p=3.7e-4
+  random projection - pre-Top-k (nested)                   -0.013 [-0.056, +0.021]  proteins 35/73  p=0.82
+
+== Other blocks (tab:layers)
+block 20: assays 84, rare latents 1,820, dense R2 +0.279
+  Top-k stage (z)                                          -0.106 [-0.207, -0.043]  proteins 20/73  p=1.4e-4
+  dense - pre-Top-k (z)                                    +0.203 [+0.146, +0.261]  proteins 59/73  p=1.0e-7
+  dense - Top-k (z)                                        +0.052 [+0.035, +0.069]  proteins 54/73  p=5.1e-5
+  Top-k stage (floor0.25)                                  +0.032 [+0.017, +0.055]  proteins 51/73  p=9.1e-4
+  dense - pre-Top-k (floor0.25)                            -0.029 [-0.041, -0.010]  proteins 23/73  p=2.1e-3
+  dense - Top-k (floor0.25)                                +0.021 [+0.003, +0.048]  proteins 50/73  p=2.1e-3
+  Top-k stage (center)                                     +0.013 [+0.006, +0.017]  proteins 54/73  p=5.1e-5
+  dense - pre-Top-k (center)                               +0.060 [+0.038, +0.094]  proteins 58/73  p=4.1e-7
+  dense - Top-k (center)                                   +0.099 [+0.064, +0.122]  proteins 62/73  p=9.1e-10
+block 40: assays 84, rare latents 1,063, dense R2 +0.259
+  Top-k stage (z)                                          -0.006 [-0.052, +0.056]  proteins 33/73  p=0.48
+  dense - pre-Top-k (z)                                    +0.087 [+0.034, +0.146]  proteins 54/73  p=5.1e-5
+  dense - Top-k (z)                                        +0.065 [+0.048, +0.088]  proteins 63/73  p=1.6e-10
+  Top-k stage (floor0.25)                                  +0.099 [+0.053, +0.130]  proteins 62/73  p=9.1e-10
+  dense - pre-Top-k (floor0.25)                            -0.035 [-0.067, -0.018]  proteins 19/73  p=5.1e-5
+  dense - Top-k (floor0.25)                                +0.044 [+0.020, +0.074]  proteins 56/73  p=5.3e-6
+  Top-k stage (center)                                     +0.014 [+0.007, +0.025]  proteins 52/73  p=3.7e-4
+  dense - pre-Top-k (center)                               +0.083 [+0.055, +0.109]  proteins 63/73  p=1.6e-10
+  dense - Top-k (center)                                   +0.107 [+0.063, +0.149]  proteins 62/73  p=9.1e-10
+block 70: assays 84, rare latents 1,932, dense R2 +0.386
+  Top-k stage (z)                                          -0.435 [-0.687, -0.310]  proteins 4/73  p=2.4e-16
+  dense - pre-Top-k (z)                                    +0.554 [+0.432, +0.713]  proteins 70/73  p=1.4e-17
+  dense - Top-k (z)                                        +0.072 [+0.048, +0.093]  proteins 60/73  p=2.3e-8
+  Top-k stage (floor0.25)                                  +0.035 [+0.005, +0.048]  proteins 45/73  p=0.06
+  dense - pre-Top-k (floor0.25)                            -0.001 [-0.014, +0.035]  proteins 35/73  p=0.82
+  dense - Top-k (floor0.25)                                +0.046 [+0.039, +0.064]  proteins 59/73  p=1.0e-7
+  Top-k stage (center)                                     +0.021 [+0.011, +0.026]  proteins 55/73  p=1.7e-5
+  dense - pre-Top-k (center)                               +0.005 [-0.020, +0.039]  proteins 40/73  p=0.48
+  dense - Top-k (center)                                   +0.043 [+0.006, +0.087]  proteins 50/73  p=2.1e-3
+
+== Appendix D: random validation split (tab:randomval)
+z          encode +0.334  Top-k -0.258  dense-Top-k +0.059
+zclip      encode +0.042  Top-k +0.018  dense-Top-k +0.061
+  random projection - pre-Top-k (zclip)                    +0.047 [+0.035, +0.055]  proteins 71/73  p=5.7e-19
+floor0.10  encode +0.042  Top-k +0.014  dense-Top-k +0.057
+  random projection - pre-Top-k (floor0.10)                +0.045 [+0.039, +0.056]  proteins 67/73  p=3.9e-14
+floor0.25  encode +0.027  Top-k +0.021  dense-Top-k +0.048
+  random projection - pre-Top-k (floor0.25)                +0.032 [+0.029, +0.038]  proteins 72/73  p=1.6e-20
+floor0.50  encode +0.012  Top-k +0.025  dense-Top-k +0.041
+  random projection - pre-Top-k (floor0.50)                +0.021 [+0.016, +0.029]  proteins 66/73  p=3.8e-13
+floor0.75  encode +0.006  Top-k +0.025  dense-Top-k +0.033
+  random projection - pre-Top-k (floor0.75)                +0.013 [+0.009, +0.019]  proteins 60/73  p=2.3e-8
+center     encode +0.002  Top-k +0.020  dense-Top-k +0.034
+  random projection - pre-Top-k (center)                   +0.010 [+0.006, +0.016]  proteins 59/73  p=1.0e-7
+sup5       encode +0.009  Top-k +0.087  dense-Top-k +0.097
+  random projection - pre-Top-k (sup5)                     +0.016 [+0.011, +0.021]  proteins 65/73  p=3.2e-12
+nested     encode +0.009  Top-k +0.025  dense-Top-k +0.038
+  random projection - pre-Top-k (nested)                   +0.015 [+0.010, +0.020]  proteins 58/73  p=4.1e-7
+
+== Protocol and diagnostics
+validation variants sharing a site with fitting rows (median over assays): 3.0%; row-position rank correlation 0.9999
+floor penalty-weight ratio (sigma_25 / median sd)^2: 0.11
+random projection (fixed seed): rare latents 39, live 16,370
+pre-Top-k median live SD 0.053
+Top-k vs pre-Top-k, proteins: (71, 73, np.float64(5.721707558702799e-19))
+
+== Section 4.9: robustness
+dense gap vs coverage: rho +0.160 (p=0.15)
+dense gap vs between_share: rho +0.167 (p=0.13)
+floored gap vs coverage: rho +0.125 (p=0.26)
+floored gap vs between_share: rho +0.209 (p=0.06)
+detectable |rho| at 80% power: 0.302
+largest change in a median after reweighting: 0.007

@@ -1,0 +1,311 @@
+
+== lasso: 84 assays
+r2       z         medians: dense 0.489  pre-Top-k 0.274  Top-k 0.434
+    dense - pre-Top-k  +0.147 [+0.123, +0.218] proteins 69/73 p=2.4e-16
+    pre-Top-k - Top-k  -0.090 [-0.129, -0.071] proteins 12/73 p=4.8e-09
+    dense - Top-k      +0.045 [+0.039, +0.056] proteins 65/73 p=3.2e-12
+r2       center    medians: dense 0.495  pre-Top-k 0.489  Top-k 0.458
+    dense - pre-Top-k  +0.010 [+0.004, +0.015] proteins 53/73 p=1.4e-04
+    pre-Top-k - Top-k  +0.018 [+0.013, +0.023] proteins 60/73 p=2.3e-08
+    dense - Top-k      +0.028 [+0.020, +0.036] proteins 63/73 p=1.6e-10
+spearman z         medians: dense 0.685  pre-Top-k 0.634  Top-k 0.628
+    dense - pre-Top-k  +0.044 [+0.034, +0.054] proteins 66/73 p=3.8e-13
+    pre-Top-k - Top-k  +0.003 [-0.003, +0.006] proteins 40/73 p=4.8e-01
+    dense - Top-k      +0.038 [+0.028, +0.050] proteins 65/73 p=3.2e-12
+spearman center    medians: dense 0.686  pre-Top-k 0.671  Top-k 0.656
+    dense - pre-Top-k  +0.007 [+0.005, +0.011] proteins 52/73 p=3.7e-04
+    pre-Top-k - Top-k  +0.011 [+0.008, +0.016] proteins 65/73 p=3.2e-12
+    dense - Top-k      +0.022 [+0.015, +0.031] proteins 61/73 p=4.8e-09
+lasso: assays in the table 84
+
+== mlp: 84 assays
+r2       z         medians: dense 0.488  pre-Top-k -13.572  Top-k 0.399
+    dense - pre-Top-k  +13.942 [+9.138, +39.323] proteins 73/73 p=2.1e-22
+    pre-Top-k - Top-k  -13.879 [-39.222, -9.002] proteins 0/73 p=2.1e-22
+    dense - Top-k      +0.120 [+0.106, +0.128] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.487  pre-Top-k 0.432  Top-k 0.428
+    dense - pre-Top-k  +0.099 [+0.084, +0.110] proteins 73/73 p=2.1e-22
+    pre-Top-k - Top-k  -0.010 [-0.022, +0.010] proteins 31/73 p=2.4e-01
+    dense - Top-k      +0.093 [+0.083, +0.101] proteins 73/73 p=2.1e-22
+r2       zclip     medians: dense 0.489  pre-Top-k 0.360  Top-k 0.404
+    dense - pre-Top-k  +0.135 [+0.126, +0.150] proteins 73/73 p=2.1e-22
+    pre-Top-k - Top-k  -0.034 [-0.047, -0.016] proteins 21/73 p=3.7e-04
+    dense - Top-k      +0.112 [+0.092, +0.125] proteins 73/73 p=2.1e-22
+spearman z         medians: dense 0.701  pre-Top-k 0.504  Top-k 0.630
+    dense - pre-Top-k  +0.186 [+0.168, +0.200] proteins 72/73 p=1.6e-20
+    pre-Top-k - Top-k  -0.114 [-0.126, -0.099] proteins 2/73 p=5.7e-19
+    dense - Top-k      +0.067 [+0.054, +0.074] proteins 69/73 p=2.4e-16
+spearman floor0.25 medians: dense 0.698  pre-Top-k 0.650  Top-k 0.648
+    dense - pre-Top-k  +0.041 [+0.035, +0.049] proteins 71/73 p=5.7e-19
+    pre-Top-k - Top-k  +0.008 [+0.001, +0.015] proteins 46/73 p=3.4e-02
+    dense - Top-k      +0.053 [+0.041, +0.062] proteins 69/73 p=2.4e-16
+spearman zclip     medians: dense 0.701  pre-Top-k 0.628  Top-k 0.634
+    dense - pre-Top-k  +0.063 [+0.058, +0.073] proteins 71/73 p=5.7e-19
+    pre-Top-k - Top-k  -0.005 [-0.014, +0.004] proteins 32/73 p=3.5e-01
+    dense - Top-k      +0.065 [+0.053, +0.070] proteins 68/73 p=3.4e-15
+mlp: assays in the table 84
+
+== tuned mlp, block 60: 84 assays
+tuned mlp block 60 dense: selected width 64: 0.38 256: 0.32 1024: 0.30; weight decay 0.0001: 0.22 0.01: 0.16 1: 0.62
+tuned mlp block 60 preact: selected width 64: 0.56 256: 0.23 1024: 0.22; weight decay 0.0001: 0.10 0.01: 0.09 1: 0.81
+tuned mlp block 60 topk: selected width 64: 0.45 256: 0.28 1024: 0.27; weight decay 0.0001: 0.07 0.01: 0.08 1: 0.84
+tuned mlp block 60 dense: selections at the ends of the grid: smallest width 0.38, largest width 0.30, smallest weight decay 0.22, largest weight decay 0.62
+tuned mlp block 60 preact: selections at the ends of the grid: smallest width 0.56, largest width 0.22, smallest weight decay 0.10, largest weight decay 0.81
+tuned mlp block 60 topk: selections at the ends of the grid: smallest width 0.45, largest width 0.27, smallest weight decay 0.07, largest weight decay 0.84
+r2       z         medians: dense 0.499  pre-Top-k -11.362  Top-k 0.419
+    dense - pre-Top-k  +12.052 [+7.311, +26.249] proteins 73/73 p=2.1e-22
+    pre-Top-k - Top-k  -11.873 [-26.119, -7.173] proteins 0/73 p=2.1e-22
+    dense - Top-k      +0.114 [+0.097, +0.125] proteins 72/73 p=1.6e-20
+    tuned - untuned, dense  +0.003 [+0.001, +0.006] proteins 52/73 p=3.7e-04
+    tuned - untuned, preact +2.829 [+1.596, +5.364] proteins 53/73 p=1.4e-04
+    tuned - untuned, topk   +0.008 [+0.002, +0.010] proteins 49/73 p=4.6e-03
+r2       floor0.25 medians: dense 0.497  pre-Top-k 0.446  Top-k 0.441
+    dense - pre-Top-k  +0.085 [+0.066, +0.099] proteins 71/73 p=5.7e-19
+    pre-Top-k - Top-k  -0.005 [-0.012, +0.015] proteins 34/73 p=6.4e-01
+    dense - Top-k      +0.089 [+0.072, +0.106] proteins 71/73 p=5.7e-19
+    tuned - untuned, dense  +0.003 [+0.001, +0.004] proteins 54/73 p=5.1e-05
+    tuned - untuned, preact +0.015 [+0.008, +0.025] proteins 59/73 p=1.0e-07
+    tuned - untuned, topk   +0.005 [+0.003, +0.009] proteins 47/73 p=1.9e-02
+r2       zclip     medians: dense 0.500  pre-Top-k 0.371  Top-k 0.420
+    dense - pre-Top-k  +0.115 [+0.104, +0.138] proteins 72/73 p=1.6e-20
+    pre-Top-k - Top-k  -0.012 [-0.034, +0.000] proteins 30/73 p=1.6e-01
+    dense - Top-k      +0.102 [+0.091, +0.118] proteins 72/73 p=1.6e-20
+    tuned - untuned, dense  +0.004 [+0.002, +0.006] proteins 54/73 p=5.1e-05
+    tuned - untuned, preact +0.022 [+0.017, +0.030] proteins 61/73 p=4.8e-09
+    tuned - untuned, topk   +0.004 [+0.002, +0.010] proteins 50/73 p=2.1e-03
+spearman z         medians: dense 0.696  pre-Top-k 0.530  Top-k 0.636
+    dense - pre-Top-k  +0.148 [+0.131, +0.158] proteins 72/73 p=1.6e-20
+    pre-Top-k - Top-k  -0.082 [-0.094, -0.076] proteins 2/73 p=5.7e-19
+    dense - Top-k      +0.064 [+0.059, +0.070] proteins 69/73 p=2.4e-16
+    tuned - untuned, dense  +0.001 [-0.000, +0.003] proteins 45/73 p=6.0e-02
+    tuned - untuned, preact +0.035 [+0.024, +0.041] proteins 65/73 p=3.2e-12
+    tuned - untuned, topk   +0.002 [+0.001, +0.005] proteins 51/73 p=9.1e-04
+spearman floor0.25 medians: dense 0.696  pre-Top-k 0.661  Top-k 0.652
+    dense - pre-Top-k  +0.037 [+0.030, +0.043] proteins 67/73 p=3.9e-14
+    pre-Top-k - Top-k  +0.014 [+0.003, +0.020] proteins 49/73 p=4.6e-03
+    dense - Top-k      +0.049 [+0.039, +0.057] proteins 67/73 p=3.9e-14
+    tuned - untuned, dense  -0.000 [-0.001, +0.001] proteins 37/73 p=1.0e+00
+    tuned - untuned, preact +0.005 [+0.004, +0.007] proteins 56/73 p=5.3e-06
+    tuned - untuned, topk   +0.003 [+0.000, +0.004] proteins 50/73 p=2.1e-03
+spearman zclip     medians: dense 0.696  pre-Top-k 0.631  Top-k 0.635
+    dense - pre-Top-k  +0.055 [+0.049, +0.060] proteins 69/73 p=2.4e-16
+    pre-Top-k - Top-k  +0.002 [-0.004, +0.011] proteins 41/73 p=3.5e-01
+    dense - Top-k      +0.063 [+0.051, +0.067] proteins 69/73 p=2.4e-16
+    tuned - untuned, dense  +0.001 [-0.001, +0.003] proteins 45/73 p=6.0e-02
+    tuned - untuned, preact +0.009 [+0.006, +0.011] proteins 57/73 p=1.5e-06
+    tuned - untuned, topk   +0.002 [+0.001, +0.005] proteins 51/73 p=9.1e-04
+
+== wide-grid mlp, block 60: 84 assays
+wide-grid mlp block 60 dense: selected width 16: 0.18 64: 0.24 256: 0.30 1024: 0.28; weight decay 0.0001: 0.08 0.01: 0.08 1: 0.15 10: 0.52 100: 0.18
+wide-grid mlp block 60 preact: selected width 16: 0.31 64: 0.19 256: 0.21 1024: 0.29; weight decay 0.0001: 0.03 0.01: 0.03 1: 0.06 10: 0.28 100: 0.60
+wide-grid mlp block 60 topk: selected width 16: 0.20 64: 0.22 256: 0.23 1024: 0.35; weight decay 0.0001: 0.04 0.01: 0.04 1: 0.07 10: 0.42 100: 0.43
+wide-grid mlp block 60 dense: selections at the ends of the grid: smallest width 0.18, largest width 0.28, smallest weight decay 0.08, largest weight decay 0.18
+wide-grid mlp block 60 preact: selections at the ends of the grid: smallest width 0.31, largest width 0.29, smallest weight decay 0.03, largest weight decay 0.60
+wide-grid mlp block 60 topk: selections at the ends of the grid: smallest width 0.20, largest width 0.35, smallest weight decay 0.04, largest weight decay 0.43
+r2       z         medians: dense 0.511  pre-Top-k 0.091  Top-k 0.437
+    dense - pre-Top-k  +0.391 [+0.289, +0.477] proteins 73/73 p=2.1e-22
+    pre-Top-k - Top-k  -0.302 [-0.404, -0.230] proteins 0/73 p=2.1e-22
+    dense - Top-k      +0.092 [+0.075, +0.108] proteins 67/73 p=3.9e-14
+    tuned - untuned, dense  +0.013 [+0.010, +0.022] proteins 59/73 p=1.0e-07
+    tuned - untuned, preact +12.795 [+8.705, +30.745] proteins 73/73 p=2.1e-22
+    tuned - untuned, topk   +0.033 [+0.026, +0.049] proteins 65/73 p=3.2e-12
+r2       floor0.25 medians: dense 0.519  pre-Top-k 0.468  Top-k 0.452
+    dense - pre-Top-k  +0.048 [+0.036, +0.058] proteins 66/73 p=3.8e-13
+    pre-Top-k - Top-k  +0.020 [+0.012, +0.028] proteins 56/73 p=5.3e-06
+    dense - Top-k      +0.074 [+0.063, +0.091] proteins 66/73 p=3.8e-13
+    tuned - untuned, dense  +0.012 [+0.007, +0.018] proteins 59/73 p=1.0e-07
+    tuned - untuned, preact +0.044 [+0.035, +0.067] proteins 69/73 p=2.4e-16
+    tuned - untuned, topk   +0.023 [+0.018, +0.029] proteins 62/73 p=9.1e-10
+r2       zclip     medians: dense 0.512  pre-Top-k 0.452  Top-k 0.438
+    dense - pre-Top-k  +0.058 [+0.048, +0.083] proteins 68/73 p=3.4e-15
+    pre-Top-k - Top-k  +0.015 [+0.006, +0.024] proteins 51/73 p=9.1e-04
+    dense - Top-k      +0.087 [+0.073, +0.106] proteins 67/73 p=3.9e-14
+    tuned - untuned, dense  +0.014 [+0.010, +0.022] proteins 60/73 p=2.3e-08
+    tuned - untuned, preact +0.077 [+0.059, +0.087] proteins 68/73 p=3.4e-15
+    tuned - untuned, topk   +0.026 [+0.023, +0.040] proteins 65/73 p=3.2e-12
+spearman z         medians: dense 0.708  pre-Top-k 0.607  Top-k 0.650
+    dense - pre-Top-k  +0.080 [+0.064, +0.092] proteins 71/73 p=5.7e-19
+    pre-Top-k - Top-k  -0.022 [-0.035, -0.014] proteins 13/73 p=2.3e-08
+    dense - Top-k      +0.057 [+0.050, +0.065] proteins 71/73 p=5.7e-19
+    tuned - untuned, dense  +0.004 [+0.001, +0.005] proteins 51/73 p=9.1e-04
+    tuned - untuned, preact +0.097 [+0.085, +0.100] proteins 73/73 p=2.1e-22
+    tuned - untuned, topk   +0.010 [+0.007, +0.014] proteins 56/73 p=5.3e-06
+spearman floor0.25 medians: dense 0.702  pre-Top-k 0.677  Top-k 0.660
+    dense - pre-Top-k  +0.028 [+0.021, +0.035] proteins 67/73 p=3.9e-14
+    pre-Top-k - Top-k  +0.016 [+0.012, +0.021] proteins 57/73 p=1.5e-06
+    dense - Top-k      +0.051 [+0.043, +0.056] proteins 70/73 p=1.4e-17
+    tuned - untuned, dense  +0.004 [+0.001, +0.006] proteins 49/73 p=4.6e-03
+    tuned - untuned, preact +0.012 [+0.007, +0.016] proteins 60/73 p=2.3e-08
+    tuned - untuned, topk   +0.006 [+0.002, +0.009] proteins 54/73 p=5.1e-05
+spearman zclip     medians: dense 0.708  pre-Top-k 0.669  Top-k 0.652
+    dense - pre-Top-k  +0.044 [+0.037, +0.051] proteins 67/73 p=3.9e-14
+    pre-Top-k - Top-k  +0.009 [+0.005, +0.013] proteins 53/73 p=1.4e-04
+    dense - Top-k      +0.058 [+0.048, +0.066] proteins 71/73 p=5.7e-19
+    tuned - untuned, dense  +0.004 [+0.002, +0.006] proteins 52/73 p=3.7e-04
+    tuned - untuned, preact +0.024 [+0.020, +0.027] proteins 60/73 p=2.3e-08
+    tuned - untuned, topk   +0.009 [+0.006, +0.013] proteins 56/73 p=5.3e-06
+
+== Lasso, InterPLM L1 code, ESM-2 layer 18: 84 assays
+Lasso layer 18, repeat with the convergence record: 84 assays in both runs
+Lasso layer 18, repeat with the convergence record dense|z: median R2 0.4798 -> 0.4798, median paired change +0.0000, largest |change| 0.00e+00, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 0.00e+00
+Lasso layer 18, repeat with the convergence record dense|center: median R2 0.4735 -> 0.4735, median paired change +0.0000, largest |change| 0.00e+00, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 0.00e+00
+Lasso layer 18, repeat with the convergence record sae|z: median R2 0.1760 -> 0.1760, median paired change +0.0000, largest |change| 0.00e+00, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 0.00e+00
+Lasso layer 18, repeat with the convergence record sae|center: median R2 0.4521 -> 0.4521, median paired change +0.0000, largest |change| 0.00e+00, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 0.00e+00
+Lasso layer 18, repeat with the convergence record dense|z: folds 420, selected point converged 0.712, selected at the largest penalty 0.012, at the smallest penalty 0.007
+Lasso layer 18, repeat with the convergence record dense|center: folds 420, selected point converged 0.536, selected at the largest penalty 0.007, at the smallest penalty 0.033
+Lasso layer 18, repeat with the convergence record sae|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.024, at the smallest penalty 0.000
+Lasso layer 18, repeat with the convergence record sae|center: folds 420, selected point converged 0.833, selected at the largest penalty 0.014, at the smallest penalty 0.093
+r2       z         medians: dense 0.480  L1 code 0.176  dense - L1 code +0.185 [+0.132, +0.251] proteins 70/73 p=1.4e-17
+r2       center    medians: dense 0.474  L1 code 0.452  dense - L1 code +0.027 [+0.023, +0.034] proteins 60/73 p=2.3e-08
+spearman z         medians: dense 0.676  L1 code 0.612  dense - L1 code +0.062 [+0.052, +0.068] proteins 70/73 p=1.4e-17
+spearman center    medians: dense 0.673  L1 code 0.663  dense - L1 code +0.019 [+0.016, +0.023] proteins 60/73 p=2.3e-08
+
+== Lasso, InterPLM L1 code, ESM-2 layer 24: 84 assays
+Lasso layer 24 dense|z: folds 420, selected point converged 0.714, selected at the largest penalty 0.012, at the smallest penalty 0.014
+Lasso layer 24 dense|center: folds 420, selected point converged 0.619, selected at the largest penalty 0.010, at the smallest penalty 0.090
+Lasso layer 24 sae|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.019, at the smallest penalty 0.000
+Lasso layer 24 sae|center: folds 420, selected point converged 0.900, selected at the largest penalty 0.014, at the smallest penalty 0.124
+Lasso layer 24, iteration limit 20,000: 84 assays in both runs
+Lasso layer 24, iteration limit 20,000 dense|z: median R2 0.4748 -> 0.4752, median paired change +0.0000, largest |change| 1.32e-02, assays with |change| > 0.005: 2, > 0.001: 15, > 1e-6: 43; largest |change| relative to max(1, |R2|) 1.32e-02
+Lasso layer 24, iteration limit 20,000 dense|center: median R2 0.4722 -> 0.4770, median paired change +0.0000, largest |change| 1.37e-02, assays with |change| > 0.005: 4, > 0.001: 14, > 1e-6: 52; largest |change| relative to max(1, |R2|) 1.37e-02
+Lasso layer 24, iteration limit 20,000 sae|z: median R2 0.2056 -> 0.2056, median paired change -0.0000, largest |change| 2.46e-01, assays with |change| > 0.005: 2, > 0.001: 2, > 1e-6: 14; largest |change| relative to max(1, |R2|) 2.64e-03
+    HSP82_YEAST_Mishra_2016: R2 -93.14 -> -93.39 (|change| 0.246), Spearman 0.5349 -> 0.5348
+    KCNJ2_MOUSE_Coyote-Maestas_2022_surface: R2 -20486.74 -> -20486.76 (|change| 0.021), Spearman 0.3796 -> 0.3796
+Lasso layer 24, iteration limit 20,000 sae|center: median R2 0.4335 -> 0.4333, median paired change -0.0000, largest |change| 1.37e-03, assays with |change| > 0.005: 0, > 0.001: 1, > 1e-6: 20; largest |change| relative to max(1, |R2|) 1.37e-03
+    MBD11_ARATH_Tsuboyama_2023_6ACV: R2 0.74 -> 0.74 (|change| 0.001), Spearman 0.8546 -> 0.8581
+Lasso layer 24, iteration limit 20,000 dense|z: folds 420, selected point converged 0.981, selected at the largest penalty 0.012, at the smallest penalty 0.017
+Lasso layer 24, iteration limit 20,000 dense|center: folds 420, selected point converged 0.979, selected at the largest penalty 0.010, at the smallest penalty 0.095
+Lasso layer 24, iteration limit 20,000 sae|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.019, at the smallest penalty 0.000
+Lasso layer 24, iteration limit 20,000 sae|center: folds 420, selected point converged 1.000, selected at the largest penalty 0.014, at the smallest penalty 0.126
+Lasso layer 24, iteration limit 20,000 z dense - sae, 84 assays: first run +0.2104 [+0.1723, +0.2759], this run +0.2111 [+0.1688, +0.2793], median change of the difference +0.0000, range -0.0132 to +0.2458, largest |change| rounded up 0.2459
+Lasso layer 24, iteration limit 20,000 center dense - sae, 84 assays: first run +0.0353 [+0.0257, +0.0467], this run +0.0356 [+0.0256, +0.0447], median change of the difference +0.0000, range -0.0126 to +0.0137, largest |change| rounded up 0.0138
+r2       z         medians: dense 0.475  L1 code 0.206  dense - L1 code +0.210 [+0.172, +0.276] proteins 71/73 p=5.7e-19
+r2       center    medians: dense 0.472  L1 code 0.433  dense - L1 code +0.035 [+0.026, +0.047] proteins 62/73 p=9.1e-10
+spearman z         medians: dense 0.678  L1 code 0.614  dense - L1 code +0.064 [+0.054, +0.073] proteins 71/73 p=5.7e-19
+spearman center    medians: dense 0.678  L1 code 0.641  dense - L1 code +0.023 [+0.018, +0.027] proteins 59/73 p=1.0e-07
+
+== Lasso, InterPLM L1 code, ESM-2 layer 30: 84 assays
+Lasso layer 30 dense|z: folds 420, selected point converged 0.964, selected at the largest penalty 0.010, at the smallest penalty 0.005
+Lasso layer 30 dense|center: folds 420, selected point converged 0.967, selected at the largest penalty 0.010, at the smallest penalty 0.133
+Lasso layer 30 sae|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.029, at the smallest penalty 0.000
+Lasso layer 30 sae|center: folds 420, selected point converged 1.000, selected at the largest penalty 0.007, at the smallest penalty 0.026
+r2       z         medians: dense 0.506  L1 code 0.288  dense - L1 code +0.166 [+0.140, +0.205] proteins 73/73 p=2.1e-22
+r2       center    medians: dense 0.499  L1 code 0.469  dense - L1 code +0.018 [+0.009, +0.030] proteins 56/73 p=5.3e-06
+spearman z         medians: dense 0.699  L1 code 0.633  dense - L1 code +0.054 [+0.049, +0.064] proteins 70/73 p=1.4e-17
+spearman center    medians: dense 0.696  L1 code 0.668  dense - L1 code +0.016 [+0.009, +0.023] proteins 59/73 p=1.0e-07
+
+== MLP, InterPLM L1 code, ESM-2 layer 18: 84 assays
+r2       z         medians: dense 0.483  L1 code -7.165  dense - L1 code +7.565 [+4.761, +13.213] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.486  L1 code 0.394  dense - L1 code +0.121 [+0.094, +0.140] proteins 71/73 p=5.7e-19
+r2       zclip     medians: dense 0.483  L1 code 0.405  dense - L1 code +0.102 [+0.086, +0.124] proteins 70/73 p=1.4e-17
+spearman z         medians: dense 0.699  L1 code 0.577  dense - L1 code +0.114 [+0.105, +0.129] proteins 73/73 p=2.1e-22
+spearman floor0.25 medians: dense 0.703  L1 code 0.659  dense - L1 code +0.053 [+0.042, +0.057] proteins 71/73 p=5.7e-19
+spearman zclip     medians: dense 0.699  L1 code 0.654  dense - L1 code +0.056 [+0.047, +0.068] proteins 70/73 p=1.4e-17
+
+== MLP, InterPLM L1 code, ESM-2 layer 24: 84 assays
+r2       z         medians: dense 0.484  L1 code -8.956  dense - L1 code +9.705 [+5.426, +27.761] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.485  L1 code 0.368  dense - L1 code +0.146 [+0.130, +0.183] proteins 73/73 p=2.1e-22
+r2       zclip     medians: dense 0.485  L1 code 0.395  dense - L1 code +0.123 [+0.106, +0.135] proteins 72/73 p=1.6e-20
+spearman z         medians: dense 0.705  L1 code 0.569  dense - L1 code +0.128 [+0.119, +0.139] proteins 73/73 p=2.1e-22
+spearman floor0.25 medians: dense 0.708  L1 code 0.633  dense - L1 code +0.064 [+0.058, +0.073] proteins 72/73 p=1.6e-20
+spearman zclip     medians: dense 0.706  L1 code 0.634  dense - L1 code +0.065 [+0.053, +0.073] proteins 72/73 p=1.6e-20
+
+== MLP, InterPLM L1 code, ESM-2 layer 30: 84 assays
+r2       z         medians: dense 0.536  L1 code -22.418  dense - L1 code +22.935 [+13.514, +41.789] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.534  L1 code 0.357  dense - L1 code +0.177 [+0.167, +0.191] proteins 73/73 p=2.1e-22
+r2       zclip     medians: dense 0.536  L1 code 0.418  dense - L1 code +0.110 [+0.092, +0.130] proteins 70/73 p=1.4e-17
+spearman z         medians: dense 0.720  L1 code 0.552  dense - L1 code +0.165 [+0.158, +0.175] proteins 73/73 p=2.1e-22
+spearman floor0.25 medians: dense 0.720  L1 code 0.642  dense - L1 code +0.076 [+0.069, +0.083] proteins 72/73 p=1.6e-20
+spearman zclip     medians: dense 0.720  L1 code 0.649  dense - L1 code +0.067 [+0.060, +0.076] proteins 71/73 p=5.7e-19
+
+== MLP, 3 x 3 grid, InterPLM L1 code, ESM-2 layer 24: 84 assays
+MLP, 3 x 3 grid layer 24 dense: selected width 64: 0.32 256: 0.31 1024: 0.37; weight decay 0.0001: 0.14 0.01: 0.17 1: 0.68
+MLP, 3 x 3 grid layer 24 sae: selected width 64: 0.48 256: 0.27 1024: 0.26; weight decay 0.0001: 0.06 0.01: 0.06 1: 0.88
+MLP, 3 x 3 grid layer 24 dense: selections at the ends of the grid: smallest width 0.32, largest width 0.37, smallest weight decay 0.14, largest weight decay 0.68
+MLP, 3 x 3 grid layer 24 sae: selections at the ends of the grid: smallest width 0.48, largest width 0.26, smallest weight decay 0.06, largest weight decay 0.88
+r2       z         medians: dense 0.482  L1 code -9.818  dense - L1 code +10.351 [+4.371, +18.635] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.484  L1 code 0.390  dense - L1 code +0.137 [+0.126, +0.162] proteins 73/73 p=2.1e-22
+r2       zclip     medians: dense 0.483  L1 code 0.413  dense - L1 code +0.113 [+0.094, +0.134] proteins 73/73 p=2.1e-22
+spearman z         medians: dense 0.702  L1 code 0.570  dense - L1 code +0.122 [+0.115, +0.143] proteins 73/73 p=2.1e-22
+spearman floor0.25 medians: dense 0.703  L1 code 0.636  dense - L1 code +0.062 [+0.052, +0.068] proteins 71/73 p=5.7e-19
+spearman zclip     medians: dense 0.702  L1 code 0.639  dense - L1 code +0.064 [+0.056, +0.071] proteins 71/73 p=5.7e-19
+
+== MLP, 4 x 5 grid, InterPLM L1 code, ESM-2 layer 24: 84 assays
+MLP, 4 x 5 grid layer 24 dense: selected width 16: 0.19 64: 0.17 256: 0.29 1024: 0.35; weight decay 0.0001: 0.09 0.01: 0.09 1: 0.13 10: 0.52 100: 0.17
+MLP, 4 x 5 grid layer 24 sae: selected width 16: 0.27 64: 0.28 256: 0.24 1024: 0.21; weight decay 0.0001: 0.04 0.01: 0.02 1: 0.04 10: 0.21 100: 0.70
+MLP, 4 x 5 grid layer 24 dense: selections at the ends of the grid: smallest width 0.19, largest width 0.35, smallest weight decay 0.09, largest weight decay 0.17
+MLP, 4 x 5 grid layer 24 sae: selections at the ends of the grid: smallest width 0.27, largest width 0.21, smallest weight decay 0.04, largest weight decay 0.70
+r2       z         medians: dense 0.504  L1 code -0.197  dense - L1 code +0.624 [+0.449, +0.943] proteins 73/73 p=2.1e-22
+r2       floor0.25 medians: dense 0.501  L1 code 0.434  dense - L1 code +0.085 [+0.059, +0.102] proteins 67/73 p=3.9e-14
+r2       zclip     medians: dense 0.503  L1 code 0.439  dense - L1 code +0.089 [+0.055, +0.106] proteins 68/73 p=3.4e-15
+spearman z         medians: dense 0.703  L1 code 0.594  dense - L1 code +0.103 [+0.090, +0.125] proteins 71/73 p=5.7e-19
+spearman floor0.25 medians: dense 0.708  L1 code 0.657  dense - L1 code +0.055 [+0.041, +0.064] proteins 70/73 p=1.4e-17
+spearman zclip     medians: dense 0.703  L1 code 0.655  dense - L1 code +0.060 [+0.047, +0.069] proteins 69/73 p=2.4e-16
+
+== Lasso, block 60, repeat with the convergence record
+Lasso block 60, repeat: 84 assays in both runs
+Lasso block 60, repeat dense|z: median R2 0.4892 -> 0.4892, median paired change +0.0000, largest |change| 3.00e-15, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 3.00e-15
+Lasso block 60, repeat dense|center: median R2 0.4951 -> 0.4951, median paired change +0.0000, largest |change| 2.72e-15, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 2.72e-15
+Lasso block 60, repeat preact|z: median R2 0.2740 -> 0.2740, median paired change +0.0000, largest |change| 1.08e+00, assays with |change| > 0.005: 1, > 0.001: 2, > 1e-6: 16; largest |change| relative to max(1, |R2|) 2.44e-02
+    CASP7_HUMAN_Roychowdhury_2020: R2 -0.27 -> -0.27 (|change| 0.004), Spearman 0.5185 -> 0.5185
+    MBD11_ARATH_Tsuboyama_2023_6ACV: R2 -44.19 -> -43.11 (|change| 1.078), Spearman 0.8643 -> 0.8643
+Lasso block 60, repeat preact|center: median R2 0.4886 -> 0.4886, median paired change +0.0000, largest |change| 1.95e-07, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 1.95e-07
+Lasso block 60, repeat topk|z: median R2 0.4339 -> 0.4339, median paired change -0.0000, largest |change| 7.70e-08, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 7.70e-08
+Lasso block 60, repeat topk|center: median R2 0.4582 -> 0.4582, median paired change +0.0000, largest |change| 7.06e-08, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 7.06e-08
+Lasso block 60, repeat dense|z: folds 420, selected point converged 0.705, selected at the largest penalty 0.007, at the smallest penalty 0.026
+Lasso block 60, repeat dense|center: folds 420, selected point converged 0.660, selected at the largest penalty 0.005, at the smallest penalty 0.240
+Lasso block 60, repeat preact|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.024, at the smallest penalty 0.000
+Lasso block 60, repeat preact|center: folds 420, selected point converged 0.845, selected at the largest penalty 0.007, at the smallest penalty 0.343
+Lasso block 60, repeat topk|z: folds 420, selected point converged 1.000, selected at the largest penalty 0.014, at the smallest penalty 0.000
+Lasso block 60, repeat topk|center: folds 420, selected point converged 0.974, selected at the largest penalty 0.014, at the smallest penalty 0.121
+
+== Lasso block 60, iteration limit 20,000
+Lasso block 60, iteration limit 20,000: 21 assays in both runs
+Lasso block 60, iteration limit 20,000 dense|z: median R2 0.4769 -> 0.4768, median paired change +0.0000, largest |change| 3.01e-03, assays with |change| > 0.005: 0, > 0.001: 3, > 1e-6: 9; largest |change| relative to max(1, |R2|) 3.01e-03
+    ARGR_ECOLI_Tsuboyama_2023_1AOY: R2 0.79 -> 0.79 (|change| 0.002), Spearman 0.8367 -> 0.8377
+    MAFG_MOUSE_Tsuboyama_2023_1K1V: R2 0.78 -> 0.78 (|change| 0.001), Spearman 0.8541 -> 0.8533
+    NPC1_HUMAN_Erwood_2022_HEK293T: R2 0.30 -> 0.30 (|change| 0.003), Spearman 0.6389 -> 0.6398
+Lasso block 60, iteration limit 20,000 dense|center: median R2 0.4786 -> 0.4786, median paired change +0.0000, largest |change| 2.90e-03, assays with |change| > 0.005: 0, > 0.001: 5, > 1e-6: 9; largest |change| relative to max(1, |R2|) 2.90e-03
+Lasso block 60, iteration limit 20,000 preact|z: median R2 0.1211 -> 0.1211, median paired change +0.0000, largest |change| 2.31e-06, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 1; largest |change| relative to max(1, |R2|) 2.31e-06
+Lasso block 60, iteration limit 20,000 preact|center: median R2 0.4639 -> 0.4639, median paired change +0.0000, largest |change| 5.04e-04, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 7; largest |change| relative to max(1, |R2|) 5.04e-04
+Lasso block 60, iteration limit 20,000 topk|z: median R2 0.4380 -> 0.4380, median paired change +0.0000, largest |change| 6.95e-09, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 0; largest |change| relative to max(1, |R2|) 6.95e-09
+Lasso block 60, iteration limit 20,000 topk|center: median R2 0.4712 -> 0.4712, median paired change +0.0000, largest |change| 1.63e-04, assays with |change| > 0.005: 0, > 0.001: 0, > 1e-6: 3; largest |change| relative to max(1, |R2|) 1.63e-04
+Lasso block 60, iteration limit 20,000 dense|z: folds 105, selected point converged 1.000, selected at the largest penalty 0.029, at the smallest penalty 0.010
+Lasso block 60, iteration limit 20,000 dense|center: folds 105, selected point converged 0.971, selected at the largest penalty 0.019, at the smallest penalty 0.162
+Lasso block 60, iteration limit 20,000 preact|z: folds 105, selected point converged 1.000, selected at the largest penalty 0.076, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000 preact|center: folds 105, selected point converged 1.000, selected at the largest penalty 0.029, at the smallest penalty 0.286
+Lasso block 60, iteration limit 20,000 topk|z: folds 105, selected point converged 1.000, selected at the largest penalty 0.038, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000 topk|center: folds 105, selected point converged 1.000, selected at the largest penalty 0.057, at the smallest penalty 0.067
+Lasso block 60, iteration limit 20,000 z dense - preact, 21 assays: first run +0.2282 [+0.0458, +1.1996], this run +0.2270 [+0.0458, +1.1996], median change of the difference +0.0000, range -0.0012 to +0.0030, largest |change| rounded up 0.0031
+Lasso block 60, iteration limit 20,000 z preact - topk, 21 assays: first run -0.1275 [-1.2029, -0.0277], this run -0.1275 [-1.2029, -0.0277], median change of the difference +0.0000, range -0.0000 to +0.0000, largest |change| rounded up 0.0001
+Lasso block 60, iteration limit 20,000 z dense - topk, 21 assays: first run +0.0420 [+0.0109, +0.0703], this run +0.0420 [+0.0109, +0.0701], median change of the difference +0.0000, range -0.0012 to +0.0030, largest |change| rounded up 0.0031
+Lasso block 60, iteration limit 20,000 center dense - preact, 21 assays: first run +0.0147 [-0.0002, +0.0220], this run +0.0147 [-0.0002, +0.0250], median change of the difference +0.0000, range -0.0000 to +0.0032, largest |change| rounded up 0.0033
+Lasso block 60, iteration limit 20,000 center preact - topk, 21 assays: first run +0.0235 [+0.0116, +0.0345], this run +0.0235 [+0.0116, +0.0345], median change of the difference +0.0000, range -0.0003 to +0.0003, largest |change| rounded up 0.0004
+Lasso block 60, iteration limit 20,000 center dense - topk, 21 assays: first run +0.0282 [+0.0197, +0.0563], this run +0.0284 [+0.0210, +0.0563], median change of the difference +0.0000, range -0.0000 to +0.0029, largest |change| rounded up 0.0029
+
+== Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4: 21 assays in both runs
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 dense|z: median R2 0.4769 -> 0.4807, median paired change -0.0001, largest |change| 6.45e-02, assays with |change| > 0.005: 5, > 0.001: 15, > 1e-6: 21; largest |change| relative to max(1, |R2|) 6.45e-02
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 dense|center: median R2 0.4786 -> 0.4792, median paired change +0.0004, largest |change| 2.49e-02, assays with |change| > 0.005: 6, > 0.001: 14, > 1e-6: 21; largest |change| relative to max(1, |R2|) 2.49e-02
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 preact|z: median R2 0.1211 -> 0.1213, median paired change -0.0293, largest |change| 2.37e+00, assays with |change| > 0.005: 13, > 0.001: 17, > 1e-6: 20; largest |change| relative to max(1, |R2|) 7.90e-01
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 preact|center: median R2 0.4639 -> 0.4657, median paired change +0.0003, largest |change| 2.56e-02, assays with |change| > 0.005: 7, > 0.001: 13, > 1e-6: 21; largest |change| relative to max(1, |R2|) 2.56e-02
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 topk|z: median R2 0.4380 -> 0.4408, median paired change -0.0002, largest |change| 7.99e-03, assays with |change| > 0.005: 1, > 0.001: 11, > 1e-6: 21; largest |change| relative to max(1, |R2|) 7.99e-03
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 topk|center: median R2 0.4712 -> 0.4735, median paired change +0.0010, largest |change| 1.47e-02, assays with |change| > 0.005: 8, > 0.001: 17, > 1e-6: 21; largest |change| relative to max(1, |R2|) 1.47e-02
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 dense|z: folds 105, selected point converged 0.990, selected at the largest penalty 0.029, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 dense|center: folds 105, selected point converged 0.943, selected at the largest penalty 0.019, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 preact|z: folds 105, selected point converged 1.000, selected at the largest penalty 0.076, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 preact|center: folds 105, selected point converged 0.943, selected at the largest penalty 0.029, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 topk|z: folds 105, selected point converged 1.000, selected at the largest penalty 0.038, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 topk|center: folds 105, selected point converged 1.000, selected at the largest penalty 0.057, at the smallest penalty 0.000
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 z dense - preact, 21 assays: first run +0.2282 [+0.0458, +1.1996], this run +0.2368 [+0.0502, +1.4261], median change of the difference +0.0291, range -0.0084 to +2.4363, largest |change| rounded up 2.4363
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 z preact - topk, 21 assays: first run -0.1275 [-1.2029, -0.0277], this run -0.1449 [-1.3816, -0.0387], median change of the difference -0.0278, range -2.3698 to +0.0093, largest |change| rounded up 2.3699
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 z dense - topk, 21 assays: first run +0.0420 [+0.0109, +0.0703], this run +0.0429 [+0.0374, +0.0711], median change of the difference -0.0001, range -0.0136 to +0.0664, largest |change| rounded up 0.0665
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 center dense - preact, 21 assays: first run +0.0147 [-0.0002, +0.0220], this run +0.0106 [+0.0011, +0.0285], median change of the difference +0.0001, range -0.0289 to +0.0134, largest |change| rounded up 0.0289
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 center preact - topk, 21 assays: first run +0.0235 [+0.0116, +0.0345], this run +0.0269 [+0.0064, +0.0349], median change of the difference -0.0003, range -0.0140 to +0.0356, largest |change| rounded up 0.0356
+Lasso block 60, iteration limit 20,000, 26 penalties to 1e-4 center dense - topk, 21 assays: first run +0.0282 [+0.0197, +0.0563], this run +0.0287 [+0.0208, +0.0435], median change of the difference -0.0005, range -0.0194 to +0.0349, largest |change| rounded up 0.0349
+Lasso block 60, 20 against 26 penalties dense|z: same selected index in 84 of 105 folds, largest selected index in the longer path 21 (indices 0 to 25)
+Lasso block 60, 20 against 26 penalties dense|center: same selected index in 74 of 105 folds, largest selected index in the longer path 23 (indices 0 to 25)
+Lasso block 60, 20 against 26 penalties preact|z: same selected index in 101 of 105 folds, largest selected index in the longer path 12 (indices 0 to 25)
+Lasso block 60, 20 against 26 penalties preact|center: same selected index in 66 of 105 folds, largest selected index in the longer path 24 (indices 0 to 25)
+Lasso block 60, 20 against 26 penalties topk|z: same selected index in 95 of 105 folds, largest selected index in the longer path 15 (indices 0 to 25)
+Lasso block 60, 20 against 26 penalties topk|center: same selected index in 84 of 105 folds, largest selected index in the longer path 22 (indices 0 to 25)

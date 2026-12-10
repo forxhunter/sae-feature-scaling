@@ -1,0 +1,18 @@
+{
+  "title": "Code and results for: Feature Scaling Distorts Linear-Probe Evaluation of Protein Sparse Autoencoder Codes That Keep Weakly Active Rare Latents",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Wu, Tianyu"
+    }
+  ],
+  "license": "MIT",
+  "description": "Analysis code, per-assay probe results and summary files for a study of how feature scaling affects linear-probe comparisons between protein language model activations and sparse autoencoder codes. Code is under the MIT licence; the files under analysis/outputs are under CC BY 4.0 (LICENSE-DATA.txt).",
+  "keywords": [
+    "sparse autoencoder",
+    "protein language model",
+    "linear probe",
+    "feature scaling",
+    "ProteinGym"
+  ]
+}

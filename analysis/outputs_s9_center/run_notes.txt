@@ -1,0 +1,191 @@
+kras seed0 sae: dropped 13858 zero-variance features
+kras seed0 tau_q=0.95: shared-positive group empty
+kras seed0 tau_q=0.99: shared-positive group empty
+kras seed0: mutation-distance component has zero training variance
+kras seed1 sae: dropped 13860 zero-variance features
+kras seed10 sae: dropped 13861 zero-variance features
+kras seed10: mutation-distance component has zero training variance
+kras seed11 sae: dropped 13855 zero-variance features
+kras seed11 tau_q=0.95: shared-positive group empty
+kras seed11 tau_q=0.99: shared-positive group empty
+kras seed11: mutation-distance component has zero training variance
+kras seed12 sae: dropped 13853 zero-variance features
+kras seed12 tau_q=0.95: shared-positive group empty
+kras seed12 tau_q=0.99: shared-positive group empty
+kras seed12: mutation-distance component has zero training variance
+kras seed13 sae: dropped 13869 zero-variance features
+kras seed13: mutation-distance component has zero training variance
+kras seed14 sae: dropped 13869 zero-variance features
+kras seed14 tau_q=0.99: shared-positive group empty
+kras seed14: mutation-distance component has zero training variance
+kras seed15 sae: dropped 13869 zero-variance features
+kras seed15 tau_q=0.99: shared-positive group empty
+kras seed15: mutation-distance component has zero training variance
+kras seed16 sae: dropped 13861 zero-variance features
+kras seed16: mutation-distance component has zero training variance
+kras seed17 sae: dropped 13856 zero-variance features
+kras seed17 tau_q=0.99: shared-positive group empty
+kras seed17: mutation-distance component has zero training variance
+kras seed18 sae: dropped 13862 zero-variance features
+kras seed18: mutation-distance component has zero training variance
+kras seed19 sae: dropped 13862 zero-variance features
+kras seed19: mutation-distance component has zero training variance
+kras seed1: mutation-distance component has zero training variance
+kras seed2 sae: dropped 13864 zero-variance features
+kras seed2 tau_q=0.95: shared-positive group empty
+kras seed2 tau_q=0.99: shared-positive group empty
+kras seed2: mutation-distance component has zero training variance
+kras seed3 sae: dropped 13871 zero-variance features
+kras seed3: mutation-distance component has zero training variance
+kras seed4 sae: dropped 13854 zero-variance features
+kras seed4: mutation-distance component has zero training variance
+kras seed5 sae: dropped 13860 zero-variance features
+kras seed5: mutation-distance component has zero training variance
+kras seed6 sae: dropped 13861 zero-variance features
+kras seed6: mutation-distance component has zero training variance
+kras seed7 sae: dropped 13859 zero-variance features
+kras seed7: mutation-distance component has zero training variance
+kras seed8 sae: dropped 13868 zero-variance features
+kras seed8: mutation-distance component has zero training variance
+kras seed9 sae: dropped 13856 zero-variance features
+kras seed9 tau_q=0.99: shared-positive group empty
+kras seed9: mutation-distance component has zero training variance
+oxda seed0 sae: dropped 13608 zero-variance features
+oxda seed0: mutation-distance component has zero training variance
+oxda seed1 sae: dropped 13620 zero-variance features
+oxda seed10 sae: dropped 13605 zero-variance features
+oxda seed10: mutation-distance component has zero training variance
+oxda seed11 sae: dropped 13622 zero-variance features
+oxda seed11: mutation-distance component has zero training variance
+oxda seed12 sae: dropped 13627 zero-variance features
+oxda seed12: mutation-distance component has zero training variance
+oxda seed13 sae: dropped 13616 zero-variance features
+oxda seed13: mutation-distance component has zero training variance
+oxda seed14 sae: dropped 13618 zero-variance features
+oxda seed14: mutation-distance component has zero training variance
+oxda seed15 sae: dropped 13609 zero-variance features
+oxda seed15: mutation-distance component has zero training variance
+oxda seed16 sae: dropped 13610 zero-variance features
+oxda seed16: mutation-distance component has zero training variance
+oxda seed17 sae: dropped 13628 zero-variance features
+oxda seed17: mutation-distance component has zero training variance
+oxda seed18 sae: dropped 13612 zero-variance features
+oxda seed18: mutation-distance component has zero training variance
+oxda seed19 sae: dropped 13608 zero-variance features
+oxda seed19: mutation-distance component has zero training variance
+oxda seed1: mutation-distance component has zero training variance
+oxda seed2 sae: dropped 13611 zero-variance features
+oxda seed2: mutation-distance component has zero training variance
+oxda seed3 sae: dropped 13607 zero-variance features
+oxda seed3: mutation-distance component has zero training variance
+oxda seed4 sae: dropped 13611 zero-variance features
+oxda seed4: mutation-distance component has zero training variance
+oxda seed5 sae: dropped 13610 zero-variance features
+oxda seed5: mutation-distance component has zero training variance
+oxda seed6 sae: dropped 13626 zero-variance features
+oxda seed6: mutation-distance component has zero training variance
+oxda seed7 sae: dropped 13633 zero-variance features
+oxda seed7: mutation-distance component has zero training variance
+oxda seed8 sae: dropped 13627 zero-variance features
+oxda seed8: mutation-distance component has zero training variance
+oxda seed9 sae: dropped 13609 zero-variance features
+oxda seed9 tau_q=0.99: shared-positive group empty
+oxda seed9: mutation-distance component has zero training variance
+pten seed0 sae: dropped 13964 zero-variance features
+pten seed0 tau_q=0.99: shared-positive group empty
+pten seed0: mutation-distance component has zero training variance
+pten seed1 sae: dropped 13961 zero-variance features
+pten seed1 tau_q=0.95: shared-positive group empty
+pten seed1 tau_q=0.99: shared-positive group empty
+pten seed10 sae: dropped 13965 zero-variance features
+pten seed10: mutation-distance component has zero training variance
+pten seed11 sae: dropped 13960 zero-variance features
+pten seed11: mutation-distance component has zero training variance
+pten seed12 sae: dropped 13973 zero-variance features
+pten seed12: mutation-distance component has zero training variance
+pten seed13 sae: dropped 13966 zero-variance features
+pten seed13 tau_q=0.95: shared-positive group empty
+pten seed13 tau_q=0.99: shared-positive group empty
+pten seed13: mutation-distance component has zero training variance
+pten seed14 sae: dropped 13990 zero-variance features
+pten seed14: mutation-distance component has zero training variance
+pten seed15 sae: dropped 13963 zero-variance features
+pten seed15: mutation-distance component has zero training variance
+pten seed16 sae: dropped 13972 zero-variance features
+pten seed16: mutation-distance component has zero training variance
+pten seed17 sae: dropped 13979 zero-variance features
+pten seed17 tau_q=0.95: shared-positive group empty
+pten seed17 tau_q=0.99: shared-positive group empty
+pten seed17: mutation-distance component has zero training variance
+pten seed18 sae: dropped 13973 zero-variance features
+pten seed18 tau_q=0.99: shared-positive group empty
+pten seed18: mutation-distance component has zero training variance
+pten seed19 sae: dropped 13967 zero-variance features
+pten seed19: mutation-distance component has zero training variance
+pten seed1: mutation-distance component has zero training variance
+pten seed2 sae: dropped 13971 zero-variance features
+pten seed2: mutation-distance component has zero training variance
+pten seed3 sae: dropped 13970 zero-variance features
+pten seed3 tau_q=0.99: shared-positive group empty
+pten seed3: mutation-distance component has zero training variance
+pten seed4 sae: dropped 13977 zero-variance features
+pten seed4: mutation-distance component has zero training variance
+pten seed5 sae: dropped 13965 zero-variance features
+pten seed5: mutation-distance component has zero training variance
+pten seed6 sae: dropped 13962 zero-variance features
+pten seed6 tau_q=0.99: shared-positive group empty
+pten seed6: mutation-distance component has zero training variance
+pten seed7 sae: dropped 13968 zero-variance features
+pten seed7 tau_q=0.99: shared-positive group empty
+pten seed7: mutation-distance component has zero training variance
+pten seed8 sae: dropped 13975 zero-variance features
+pten seed8 tau_q=0.95: shared-positive group empty
+pten seed8 tau_q=0.99: shared-positive group empty
+pten seed8: mutation-distance component has zero training variance
+pten seed9 sae: dropped 13973 zero-variance features
+pten seed9: mutation-distance component has zero training variance
+rbd seed0 sae: dropped 15381 zero-variance features
+rbd seed0: mutation-distance component has zero training variance
+rbd seed1 sae: dropped 15384 zero-variance features
+rbd seed10 sae: dropped 15375 zero-variance features
+rbd seed10: mutation-distance component has zero training variance
+rbd seed11 sae: dropped 15378 zero-variance features
+rbd seed11: mutation-distance component has zero training variance
+rbd seed12 sae: dropped 15390 zero-variance features
+rbd seed12 tau_q=0.95: shared-positive group empty
+rbd seed12 tau_q=0.99: shared-positive group empty
+rbd seed12: mutation-distance component has zero training variance
+rbd seed13 sae: dropped 15378 zero-variance features
+rbd seed13: mutation-distance component has zero training variance
+rbd seed14 sae: dropped 15380 zero-variance features
+rbd seed14: mutation-distance component has zero training variance
+rbd seed15 sae: dropped 15380 zero-variance features
+rbd seed15: mutation-distance component has zero training variance
+rbd seed16 sae: dropped 15372 zero-variance features
+rbd seed16 tau_q=0.99: shared-positive group empty
+rbd seed16: mutation-distance component has zero training variance
+rbd seed17 sae: dropped 15376 zero-variance features
+rbd seed17: mutation-distance component has zero training variance
+rbd seed18 sae: dropped 15378 zero-variance features
+rbd seed18: mutation-distance component has zero training variance
+rbd seed19 sae: dropped 15382 zero-variance features
+rbd seed19: mutation-distance component has zero training variance
+rbd seed1: mutation-distance component has zero training variance
+rbd seed2 sae: dropped 15380 zero-variance features
+rbd seed2: mutation-distance component has zero training variance
+rbd seed3 sae: dropped 15377 zero-variance features
+rbd seed3: mutation-distance component has zero training variance
+rbd seed4 sae: dropped 15363 zero-variance features
+rbd seed4 tau_q=0.99: shared-positive group empty
+rbd seed4: mutation-distance component has zero training variance
+rbd seed5 sae: dropped 15376 zero-variance features
+rbd seed5: mutation-distance component has zero training variance
+rbd seed6 sae: dropped 15374 zero-variance features
+rbd seed6: mutation-distance component has zero training variance
+rbd seed7 sae: dropped 15381 zero-variance features
+rbd seed7 tau_q=0.99: shared-positive group empty
+rbd seed7: mutation-distance component has zero training variance
+rbd seed8 sae: dropped 15362 zero-variance features
+rbd seed8: mutation-distance component has zero training variance
+rbd seed9 sae: dropped 15375 zero-variance features
+rbd seed9: mutation-distance component has zero training variance

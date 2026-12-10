@@ -1,0 +1,15 @@
+family,claim,alternative,wins_assay,n_assay,p_assay,wins_protein,n_protein,p_protein,holm_protein,holm_assay,survives
+matched reductions,Top-k beats random coordinates,two-sided,83.0,84,8.788794008375919e-24,72.0,73,1.5670109524204556e-20,2.193815333388638e-19,1.2304311611726287e-22,True
+matched reductions,Top-k beats an extended penalty grid,two-sided,83.0,84,8.788794008375919e-24,72.0,73,1.5670109524204556e-20,2.193815333388638e-19,1.2304311611726287e-22,True
+stage decomposition,Dense leads the floored Top-k codes,two-sided,69.0,84,1.938192405161976e-09,60.0,73,2.3070738505242644e-08,2.768488620629117e-07,2.132011645678174e-08,True
+stage decomposition,Random projection leads the learned encoder under the floor,two-sided,69.0,84,1.938192405161976e-09,60.0,73,2.3070738505242644e-08,2.768488620629117e-07,2.132011645678174e-08,True
+sparsity sweep,Dense leads nested selection of k,two-sided,68.0,84,8.542340953724185e-09,60.0,73,2.3070738505242644e-08,2.768488620629117e-07,6.833872762979348e-08,True
+matched reductions,Top-k beats rank-matched PCA,two-sided,70.0,84,4.067956402779855e-10,60.0,73,2.3070738505242644e-08,2.768488620629117e-07,4.881547683335826e-09,True
+scaling remedies,5% support filter beats Top-k,two-sided,69.0,84,1.938192405161976e-09,59.0,73,1.0136448982171495e-07,8.109159185737196e-07,2.132011645678174e-08,True
+scaling remedies,Centring without scaling beats Top-k,two-sided,66.0,84,1.3328736909323258e-07,57.0,73,1.5256583158538737e-06,1.0679608210977117e-05,9.330115836526281e-07,True
+scaling remedies,Variance floor beats Top-k,two-sided,56.0,84,0.002985323184447229,48.0,73,0.009542211425865477,0.05725326855519286,0.017911939106683372,False
+stage decomposition,Encode stage costs accuracy under the floor,two-sided,53.0,84,0.021383189937144585,46.0,73,0.034415913668175036,0.17207956834087518,0.10691594968572292,False
+stage decomposition,Dense leads the floored pre-Top-k code,two-sided,50.0,84,0.10113634213880449,44.0,73,0.10064367752023572,0.40257471008094287,0.40454536855521794,False
+robustness,Dense gap varies with shared context,two-sided,,84,0.12964637774211155,,73,0.12544623026495672,0.40257471008094287,0.40454536855521794,False
+matched reductions,Top-k differs from a global threshold,two-sided,39.0,84,0.5856467947212256,32.0,73,0.34918183817058834,0.6983636763411767,1.0,False
+stage decomposition,Top-k step changes accuracy under the floor,two-sided,45.0,84,0.5856467947212256,40.0,73,0.48278855684402133,0.6983636763411767,1.0,False

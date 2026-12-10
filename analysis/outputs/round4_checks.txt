@@ -1,0 +1,39 @@
+== study25_check_4cores.log: E9 pilot with 4 threads (criterion missed; kept as a record)
+[check] ERBB2_HUMAN_Elazar_2016 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 1.71e-05, relative to max(1, |R2|) 1.71e-05
+[check] ERBB2_HUMAN_Elazar_2016 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 3.16e-03, relative to max(1, |R2|) 3.16e-03
+[check] ERBB2_HUMAN_Elazar_2016: permuted outcome, clipped arms: max R2 = -0.005, median -0.008
+[check] R1AB_SARS2_Flynn_2022 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 1.18e-07, relative to max(1, |R2|) 1.18e-07
+[check] R1AB_SARS2_Flynn_2022 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 3.52e-06, relative to max(1, |R2|) 3.52e-06
+[check] R1AB_SARS2_Flynn_2022: permuted outcome, clipped arms: max R2 = +0.003, median -0.002
+[check] TAT_HV1BR_Fernandes_2016 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 2.50e-08, relative to max(1, |R2|) 2.50e-08
+[check] TAT_HV1BR_Fernandes_2016 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 1.35e-02, relative to max(1, |R2|) 4.97e-03
+[check] TAT_HV1BR_Fernandes_2016: permuted outcome, clipped arms: max R2 = +0.004, median -0.000
+
+== study25_check.log: E9 pilot with 5 threads, the thread count of the stored runs
+[check] ERBB2_HUMAN_Elazar_2016 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 8.67e-17, relative to max(1, |R2|) 8.67e-17
+[check] ERBB2_HUMAN_Elazar_2016 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 8.33e-17, relative to max(1, |R2|) 8.33e-17
+[check] ERBB2_HUMAN_Elazar_2016: permuted outcome, clipped arms: max R2 = -0.005, median -0.008
+[check] R1AB_SARS2_Flynn_2022 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 8.33e-17, relative to max(1, |R2|) 8.33e-17
+[check] R1AB_SARS2_Flynn_2022 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 9.02e-17, relative to max(1, |R2|) 9.02e-17
+[check] R1AB_SARS2_Flynn_2022: permuted outcome, clipped arms: max R2 = +0.003, median -0.002
+[check] TAT_HV1BR_Fernandes_2016 topk: z arm against studies 22 and 24, 7 arms, largest |difference| 8.85e-17, relative to max(1, |R2|) 8.85e-17
+[check] TAT_HV1BR_Fernandes_2016 preact: z arm against studies 22 and 24, 7 arms, largest |difference| 6.25e-17, relative to max(1, |R2|) 6.25e-17
+[check] TAT_HV1BR_Fernandes_2016: permuted outcome, clipped arms: max R2 = +0.004, median -0.000
+
+== study26_check_v1.log: E10 first check, each convention fitted on uncentred features (criterion missed; kept as a record)
+[check] dense z C=0.01: objective ours 19.136126 scikit-learn 19.136126 (relative difference +9.45e-10); test accuracy 0.6809 | 0.6809; test log-loss 0.9229 | 0.9229; iterations 99, largest gradient 2.2e-06
+[check] dense z C=1: objective ours 434.876305 scikit-learn 434.875560 (relative difference +1.71e-06); test accuracy 0.5876 | 0.5876; test log-loss 5.5004 | 5.5013; iterations 352, largest gradient 2.1e-06
+[check] dense none C=0.01: objective ours 6.046440 scikit-learn 6.045166 (relative difference +2.11e-04); test accuracy 0.5979 | 0.5975; test log-loss 4.0634 | 4.0667; iterations 577, largest gradient 6.2e-04
+
+== study26_check.log: E10 check, every convention fitted on centred features
+[check] dense z C=0.01: objective ours 19.136126 scikit-learn 19.136126 (relative difference +9.45e-10); test accuracy 0.6809 | 0.6809; test log-loss 0.9229 | 0.9229; iterations 99, largest gradient 2.2e-06; 1 s ours, 5 s scikit-learn (170 iterations)
+[check] dense z C=1: objective ours 434.876305 scikit-learn 434.875560 (relative difference +1.71e-06); test accuracy 0.5876 | 0.5876; test log-loss 5.5004 | 5.5013; iterations 352, largest gradient 2.1e-06; 1 s ours, 19 s scikit-learn (730 iterations)
+[check] dense none C=0.01: objective ours 6.045181 scikit-learn 6.045165 (relative difference +2.62e-06); test accuracy 0.5975 | 0.5975; test log-loss 4.0667 | 4.0666; iterations 648, largest gradient 4.4e-05; 1 s ours, 59 s scikit-learn (2295 iterations)
+[check] dense none C=1: objective ours 42.675876 scikit-learn 42.674784 (relative difference +2.56e-05); test accuracy 0.5767 | 0.5768; test log-loss 14.8554 | 14.8631; iterations 1940, largest gradient 8.0e-06; 4 s ours, 119 s scikit-learn (4672 iterations)
+[check] dense none, uncentred in scikit-learn C=0.01: objective ours 6.045181 scikit-learn 6.045166 (relative difference +2.43e-06); test accuracy 0.5975 | 0.5975; test log-loss 4.0667 | 4.0667; iterations 648, largest gradient 4.4e-05; 1 s ours, 177 s scikit-learn (6615 iterations)
+[check] l1 z C=0.01: objective ours 4.747589 scikit-learn 4.747589 (relative difference +8.99e-09); test accuracy 0.5131 | 0.5131; test log-loss 16.4765 | inf; iterations 108, largest gradient 9.7e-07; 0 s ours, 22 s scikit-learn (171 iterations)
+[check] l1 z C=1: objective ours 18.919646 scikit-learn 18.919641 (relative difference +2.57e-07); test accuracy 0.4960 | 0.4960; test log-loss 27.8561 | inf; iterations 151, largest gradient 1.3e-07; 0 s ours, 28 s scikit-learn (233 iterations)
+[check] l1 none C=0.01: objective ours 70.419938 scikit-learn 70.419938 (relative difference -2.18e-10); test accuracy 0.5188 | 0.5188; test log-loss 0.9998 | 0.9998; iterations 20, largest gradient 8.9e-07; 0 s ours, 5 s scikit-learn (29 iterations)
+[check] l1 none C=1: objective ours 3128.797441 scikit-learn 3128.797435 (relative difference +1.82e-09); test accuracy 0.7351 | 0.7351; test log-loss 0.6617 | 0.6617; iterations 85, largest gradient 2.8e-06; 0 s ours, 21 s scikit-learn (161 iterations)
+[check] l1 none, uncentred in scikit-learn C=0.01: objective ours 70.419938 scikit-learn 70.419938 (relative difference -2.03e-10); test accuracy 0.5188 | 0.5188; test log-loss 0.9998 | 0.9998; iterations 22, largest gradient 9.1e-07; 0 s ours, 5 s scikit-learn (28 iterations)
+[check] permuted training labels: test accuracy max 0.3918, median 0.3690; share of the largest class 0.4271

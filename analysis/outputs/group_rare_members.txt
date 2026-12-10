@@ -1,0 +1,48 @@
+oxda: 6387 variants; latents nonzero on at least one variant 2818, of which rare over the whole library 1724
+kras: 2948 variants; latents nonzero on at least one variant 2562, of which rare over the whole library 1323
+pten: 4839 variants; latents nonzero on at least one variant 2444, of which rare over the whole library 1571
+rbd: 3797 variants; latents nonzero on at least one variant 1057, of which rare over the whole library 622
+
+Members that are rare (nonzero on fewer than 1% of the training variants of the split), summed over 20 splits
+oxda tau quantile 0.90 shared_positive: members 577 (mean 28.9 per split), rare in training 232 (40.2%), rare over the library 234; median support of a member 0.017, smallest 0.0002
+oxda tau quantile 0.90 shared_negative: members 358 (mean 17.9 per split), rare in training 124 (34.6%), rare over the library 116; median support of a member 0.039, smallest 0.0002
+oxda tau quantile 0.90 antagonistic: members 205 (mean 10.2 per split), rare in training 65 (31.7%), rare over the library 66; median support of a member 0.015, smallest 0.0002
+oxda tau quantile 0.95 shared_positive: members 209 (mean 10.4 per split), rare in training 66 (31.6%), rare over the library 67; median support of a member 0.032, smallest 0.0004
+oxda tau quantile 0.95 shared_negative: members 150 (mean 7.5 per split), rare in training 26 (17.3%), rare over the library 23; median support of a member 0.049, smallest 0.0002
+oxda tau quantile 0.95 antagonistic: members 88 (mean 4.4 per split), rare in training 23 (26.1%), rare over the library 26; median support of a member 0.014, smallest 0.0002
+oxda tau quantile 0.99 shared_positive: members 22 (mean 1.1 per split), rare in training 2 (9.1%), rare over the library 2; median support of a member 0.925, smallest 0.0047
+oxda tau quantile 0.99 shared_negative: members 46 (mean 2.3 per split), rare in training 0 (0.0%), rare over the library 0; median support of a member 0.050, smallest 0.0101
+oxda tau quantile 0.99 antagonistic: members 5 (mean 0.2 per split), rare in training 5 (100.0%), rare over the library 5; median support of a member 0.009, smallest 0.0072
+kras tau quantile 0.90 shared_positive: members 843 (mean 42.1 per split), rare in training 382 (45.3%), rare over the library 397; median support of a member 0.012, smallest 0.0005
+kras tau quantile 0.90 shared_negative: members 847 (mean 42.4 per split), rare in training 431 (50.9%), rare over the library 428; median support of a member 0.010, smallest 0.0005
+kras tau quantile 0.90 antagonistic: members 32 (mean 1.6 per split), rare in training 29 (90.6%), rare over the library 29; median support of a member 0.003, smallest 0.0005
+kras tau quantile 0.95 shared_positive: members 416 (mean 20.8 per split), rare in training 173 (41.6%), rare over the library 177; median support of a member 0.021, smallest 0.0005
+kras tau quantile 0.95 shared_negative: members 384 (mean 19.2 per split), rare in training 152 (39.6%), rare over the library 149; median support of a member 0.022, smallest 0.0005
+kras tau quantile 0.95 antagonistic: members 6 (mean 0.3 per split), rare in training 6 (100.0%), rare over the library 6; median support of a member 0.003, smallest 0.0024
+kras tau quantile 0.99 shared_positive: members 60 (mean 3.0 per split), rare in training 10 (16.7%), rare over the library 10; median support of a member 0.255, smallest 0.0019
+kras tau quantile 0.99 shared_negative: members 90 (mean 4.5 per split), rare in training 1 (1.1%), rare over the library 1; median support of a member 0.053, smallest 0.0005
+kras tau quantile 0.99 antagonistic: members 0 (mean 0.0 per split), rare in training 0, rare over the library 0
+pten tau quantile 0.90 shared_positive: members 558 (mean 27.9 per split), rare in training 234 (41.9%), rare over the library 233; median support of a member 0.019, smallest 0.0003
+pten tau quantile 0.90 shared_negative: members 792 (mean 39.6 per split), rare in training 368 (46.5%), rare over the library 364; median support of a member 0.011, smallest 0.0003
+pten tau quantile 0.90 antagonistic: members 171 (mean 8.6 per split), rare in training 104 (60.8%), rare over the library 109; median support of a member 0.007, smallest 0.0006
+pten tau quantile 0.95 shared_positive: members 229 (mean 11.4 per split), rare in training 77 (33.6%), rare over the library 77; median support of a member 0.049, smallest 0.0003
+pten tau quantile 0.95 shared_negative: members 357 (mean 17.9 per split), rare in training 129 (36.1%), rare over the library 130; median support of a member 0.014, smallest 0.0003
+pten tau quantile 0.95 antagonistic: members 41 (mean 2.0 per split), rare in training 21 (51.2%), rare over the library 24; median support of a member 0.009, smallest 0.0006
+pten tau quantile 0.99 shared_positive: members 57 (mean 2.9 per split), rare in training 0 (0.0%), rare over the library 0; median support of a member 0.867, smallest 0.0145
+pten tau quantile 0.99 shared_negative: members 108 (mean 5.4 per split), rare in training 20 (18.5%), rare over the library 20; median support of a member 0.031, smallest 0.0015
+pten tau quantile 0.99 antagonistic: members 0 (mean 0.0 per split), rare in training 0, rare over the library 0
+rbd tau quantile 0.90 shared_positive: members 306 (mean 15.3 per split), rare in training 51 (16.7%), rare over the library 41; median support of a member 0.043, smallest 0.0004
+rbd tau quantile 0.90 shared_negative: members 583 (mean 29.1 per split), rare in training 123 (21.1%), rare over the library 104; median support of a member 0.054, smallest 0.0015
+rbd tau quantile 0.90 antagonistic: members 12 (mean 0.6 per split), rare in training 0 (0.0%), rare over the library 0; median support of a member 0.062, smallest 0.0568
+rbd tau quantile 0.95 shared_positive: members 74 (mean 3.7 per split), rare in training 12 (16.2%), rare over the library 7; median support of a member 0.041, smallest 0.0038
+rbd tau quantile 0.95 shared_negative: members 327 (mean 16.4 per split), rare in training 53 (16.2%), rare over the library 40; median support of a member 0.136, smallest 0.0023
+rbd tau quantile 0.95 antagonistic: members 0 (mean 0.0 per split), rare in training 0, rare over the library 0
+rbd tau quantile 0.99 shared_positive: members 0 (mean 0.0 per split), rare in training 0, rare over the library 0
+rbd tau quantile 0.99 shared_negative: members 72 (mean 3.6 per split), rare in training 13 (18.1%), rare over the library 0; median support of a member 0.051, smallest 0.0087
+rbd tau quantile 0.99 antagonistic: members 0 (mean 0.0 per split), rare in training 0, rare over the library 0
+
+oxda: live latents per split, mean 2768.2; of these rare, mean 1679.0 (60.7%)
+kras: live latents per split, mean 2522.6; of these rare, mean 1278.8 (50.7%)
+pten: live latents per split, mean 2414.3; of these rare, mean 1529.3 (63.3%)
+rbd: live latents per split, mean 1006.9; of these rare, mean 575.7 (57.2%)
+all libraries, tau quantile 0.90, shared-positive and antagonistic groups: 1097 rare of 2704 members (40.6%)

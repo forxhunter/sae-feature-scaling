@@ -1,0 +1,14 @@
+low-coverage assays 44, high-coverage 40, truncated 9
+encode, z                    unweighted +0.2950 weighted +0.3215 [+0.2237, +0.5666] shift +0.0265 | truncated +0.2849 vs others +0.2997 p=0.426
+encode, nested               unweighted +0.0087 weighted +0.0080 [+0.0052, +0.0117] shift -0.0006 | truncated +0.0281 vs others +0.0067 p=0.020
+Top-k step, z                unweighted -0.2164 weighted -0.2270 [-0.4248, -0.1511] shift -0.0106 | truncated -0.1572 vs others -0.2355 p=0.418
+Top-k step, nested           unweighted +0.0254 weighted +0.0265 [+0.0129, +0.0382] shift +0.0012 | truncated +0.0255 vs others +0.0252 p=0.729
+dense - Top-k, z             unweighted +0.0594 weighted +0.0618 [+0.0480, +0.0849] shift +0.0024 | truncated +0.0488 vs others +0.0604 p=0.633
+dense - Top-k, nested        unweighted +0.0385 weighted +0.0390 [+0.0189, +0.0457] shift +0.0005 | truncated +0.0343 vs others +0.0390 p=0.840
+random - pre-Top-k, nested   unweighted +0.0150 weighted +0.0150 [+0.0115, +0.0190] shift -0.0000 | truncated +0.0386 vs others +0.0145 p=0.028
+largest shift 0.0265
+gap (z) vs coverage: rho +0.148 p=0.179
+gap (z) vs between_share: rho +0.019 p=0.866
+gap (nested) vs coverage: rho +0.030 p=0.788
+gap (nested) vs between_share: rho -0.119 p=0.281
+detectable |rho| at 80% power: 0.302
