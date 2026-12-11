@@ -45,6 +45,9 @@ NESTED_POOL = ("z",) + tuple(f"floor{q:.2f}" for q in FLOORS) + ("center",)
 FULL = ("z", "zclip") + tuple(f"floor{q:.2f}" for q in FLOORS) + (
     "center", "sup1", "sup5", "maxabs", "binary")
 CLIPS = ("zclip_rare", "zclip_common")
+# Further clipping arms: name -> function of the live fitting columns that returns the
+# boolean mask of the columns to clip (filled by study27_magnitude.py; empty otherwise).
+CLIP_MASKS: dict = {}
 KS = [1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 16384]
 
 
@@ -92,10 +95,12 @@ def fold_fit(X, y, tr, va, te, conv, n_all):
     elif conv == "maxabs":
         s = np.abs(Xtr[:, live] - mu).max(axis=0)
     S = ((X[:, live] - mu) / s).astype(np.float32)
-    if conv in ("zclip", "zclip_rare", "zclip_common"):
+    if conv in ("zclip", "zclip_rare", "zclip_common") or conv in CLIP_MASKS:
         lo, hi = S[tr].min(axis=0), S[tr].max(axis=0)
         cols = np.ones(S.shape[1], bool)
-        if conv != "zclip":
+        if conv in CLIP_MASKS:
+            cols = CLIP_MASKS[conv](Xtr[:, live])
+        elif conv != "zclip":
             rare = (Xtr[:, live] > 0).sum(axis=0) < 0.01 * len(tr)
             cols = rare if conv == "zclip_rare" else ~rare
         S[np.ix_(va, cols)] = np.clip(S[np.ix_(va, cols)], lo[cols], hi[cols])

@@ -58,7 +58,7 @@ Change in R2 of the released Top-k code under clipping (median, 95% interval):
   0.000, 0.000, 0.052, 0.043, 0.003, 0.013, 0.024).
 - Decision rule (change above 0.0198 at any SAE): not met. The largest median is 0.018 at
   block 60, and its interval reaches 0.032. The manuscript states this value and its
-  interval, and states that the change is about fifteen times the value under random folds.
+  interval, and gives the value under random folds (0.001) beside it.
 - Not predicted: at block 70 and layer 32 the gap under z-scoring (0.077, 0.099) is hardly
   reduced by clipping (0.067, 0.069) and is removed by centring (0.006, 0.005). The larger
   gap of the deeper released codes at unseen positions therefore comes from the weighting of

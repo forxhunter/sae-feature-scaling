@@ -1,0 +1,369 @@
+== B1: magnitude of the rare latents of the released L1 codes, random folds, assays 84 (complete rows 84)
+-- layer 18
+  median R2: z +0.0018  center +0.4689  zclip +0.4524  zclip_rare +0.4485  zclip_common +0.0032
+  z arm against study15: largest |difference| 1.80e-03, difference of medians -4.9e-05
+  center arm against study15: largest |difference| 1.14e-06, difference of medians -7.0e-07
+  zclip arm against study15: largest |difference| 1.91e-07, difference of medians -4.7e-09
+  zclip_rare arm against study15: largest |difference| 2.02e-07, difference of medians -2.6e-11
+  recovery (arm - z):
+    centring:                      +0.4190 [+0.3225, +0.5664] assays 83/84 proteins 73/73
+    all latents clipped:           +0.3659 [+0.2775, +0.5521] assays 83/84 proteins 72/73
+    all rare latents clipped:      +0.3643 [+0.2760, +0.5510] assays 83/84 proteins 72/73
+    all common latents clipped:    -0.0003 [-0.0005, -0.0001] assays 30/84 proteins 26/73
+    rare, ratio below 0.01  :      +0.2573 [+0.1867, +0.3713] assays 82/84 proteins 71/73
+    rare, ratio 0.01 to 0.1 :      +0.0049 [+0.0004, +0.0198] assays 52/84 proteins 43/73
+    rare, ratio 0.1 to 1    :      +0.0003 [-0.0010, +0.0013] assays 44/84 proteins 39/73
+    rare, ratio 1 or more   :      +0.0000 [-0.0000, +0.0001] assays 46/84 proteins 39/72
+    common, ratio below 0.01  :    +0.0000 [+0.0000, +0.0000] assays 1/84 proteins 1/1
+    common, ratio 0.01 to 0.1 :    +0.0000 [-0.0000, +0.0000] assays 30/84 proteins 28/65
+    common, ratio 0.1 to 1    :    -0.0002 [-0.0003, +0.0000] assays 35/84 proteins 31/73
+    common, ratio 1 or more   :    -0.0001 [-0.0004, -0.0000] assays 28/84 proteins 23/73
+    rare, ratio below 0.1:         +0.3389 [+0.2301, +0.5366] assays 84/84 proteins 73/73
+    rare, ratio below 1:           +0.3641 [+0.2739, +0.5503] assays 83/84 proteins 72/73
+    share of the rare-latent recovery, rare latents with ratio below 0.1: 0.930 [0.774, 1.001]
+    share of the rare-latent recovery, rare latents with ratio below 1: 0.999 [0.995, 1.001]
+    share of the rare-latent recovery, rare latents with ratio 1 or more: 0.000 [-0.000, 0.000]
+    share of the rare-latent recovery, single cell, rare latents with ratio below 0.01: 0.706 [0.573, 0.785]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.01 to 0.1: 0.013 [0.001, 0.053]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.1 to 1: 0.001 [-0.003, 0.004]
+    rare latents with ratio below 0.1, share of the recovery from centring: 0.809 [0.688, 0.964]
+    rare latents with ratio below 0.1, share of the recovery from clipping all latents: 0.926 [0.750, 0.996]
+    all rare clipped - rare below 1 clipped:  +0.0003 [+0.0002, +0.0005] assays 67/84 proteins 57/72
+    rare below 1 clipped - rare 1 or more clipped: +0.3641 [+0.2738, +0.5481] assays 83/84 proteins 72/73
+    largest |median change| from clipping one common cell: 0.0002
+  threshold arms (activations below tau x median nonzero activation set to zero):
+    tau 0.001: median R2 under z +0.1456, under centring +0.4689
+      thresholded - full code, z:        +0.0454 [+0.0109, +0.1029] assays 71/84 proteins 61/73
+      thresholded - full code, centring: -0.0000 [-0.0000, +0.0000] assays 39/84 proteins 35/73
+      rare clipped - thresholded, z:     +0.2331 [+0.1816, +0.2776] assays 82/84 proteins 71/73
+    tau 0.01: median R2 under z +0.3030, under centring +0.4689
+      thresholded - full code, z:        +0.2580 [+0.1854, +0.3687] assays 80/84 proteins 70/73
+      thresholded - full code, centring: -0.0000 [-0.0000, +0.0000] assays 37/84 proteins 32/73
+      rare clipped - thresholded, z:     +0.0865 [+0.0741, +0.1162] assays 82/84 proteins 71/73
+    tau 0.1: median R2 under z +0.4294, under centring +0.4682
+      thresholded - full code, z:        +0.3473 [+0.2198, +0.5347] assays 84/84 proteins 73/73
+      thresholded - full code, centring: -0.0001 [-0.0002, -0.0000] assays 30/84 proteins 28/73
+      rare clipped - thresholded, z:     +0.0250 [+0.0207, +0.0337] assays 77/84 proteins 66/73
+  median nonzero activation of the code in the fitting rows, median over assays: 0.0375
+  rare latents with ratio below 0.1: 219 per assay (median), 23.8% of the rare latents (median over assays; range 11.7% to 48.1%)
+  cells (median over assays of the per-fold mean):
+    rare   ratio below 0.01  : latents     22.5 (2.4% of rare), with a held-out value above the fitting maximum     6.8 (29.5%), factor above the maximum: median 17.01, 90th percentile 72.28
+    rare   ratio 0.01 to 0.1 : latents    197.1 (21.2% of rare), with a held-out value above the fitting maximum    57.9 (29.1%), factor above the maximum: median 2.43, 90th percentile 7.77
+    rare   ratio 0.1 to 1    : latents    560.0 (63.0% of rare), with a held-out value above the fitting maximum   145.0 (26.5%), factor above the maximum: median 1.36, 90th percentile 2.48
+    rare   ratio 1 or more   : latents     79.4 (10.6% of rare), with a held-out value above the fitting maximum    20.6 (24.8%), factor above the maximum: median 1.13, 90th percentile 1.47
+    common ratio below 0.01  : latents      0.0, with a held-out value above the fitting maximum     0.0 (0.0%), factor above the maximum: median 2.56, 90th percentile 2.98
+    common ratio 0.01 to 0.1 : latents      1.6, with a held-out value above the fitting maximum     0.8 (50.0%), factor above the maximum: median 1.39, 90th percentile 1.75
+    common ratio 0.1 to 1    : latents    491.2, with a held-out value above the fitting maximum   169.8 (33.6%), factor above the maximum: median 1.13, 90th percentile 1.52
+    common ratio 1 or more   : latents   1499.7, with a held-out value above the fitting maximum   453.1 (30.3%), factor above the maximum: median 1.04, 90th percentile 1.19
+-- layer 24
+  median R2: z +0.0568  center +0.4625  zclip +0.4438  zclip_rare +0.4379  zclip_common +0.0562
+  z arm against study15: largest |difference| 1.27e-01, difference of medians -5.3e-06
+  center arm against study15: largest |difference| 1.81e-06, difference of medians -5.4e-08
+  zclip arm against study15: largest |difference| 1.71e-07, difference of medians +9.1e-08
+  zclip_rare arm against study15: largest |difference| 2.94e-06, difference of medians -8.0e-09
+  z arm differs from study15 by more than 0.01 on Q2N0S5_9HIV1_Haddox_2018: -11.108 against -10.980
+  recovery (arm - z):
+    centring:                      +0.3423 [+0.2826, +0.5342] assays 83/84 proteins 72/73
+    all latents clipped:           +0.3190 [+0.2671, +0.5103] assays 83/84 proteins 72/73
+    all rare latents clipped:      +0.3143 [+0.2682, +0.5077] assays 82/84 proteins 71/73
+    all common latents clipped:    -0.0006 [-0.0009, -0.0003] assays 24/84 proteins 21/73
+    rare, ratio below 0.01  :      +0.2068 [+0.1312, +0.4237] assays 75/84 proteins 65/73
+    rare, ratio 0.01 to 0.1 :      +0.0090 [-0.0017, +0.0179] assays 48/84 proteins 42/73
+    rare, ratio 0.1 to 1    :      -0.0009 [-0.0012, +0.0002] assays 35/84 proteins 29/73
+    rare, ratio 1 or more   :      -0.0001 [-0.0001, +0.0000] assays 36/84 proteins 31/72
+    common, ratio below 0.01  :    +0.0000 [+0.0000, +0.0000] assays 0/84 proteins 0/0
+    common, ratio 0.01 to 0.1 :    +0.0000 [+0.0000, +0.0000] assays 15/84 proteins 15/36
+    common, ratio 0.1 to 1    :    -0.0002 [-0.0005, -0.0001] assays 28/84 proteins 24/73
+    common, ratio 1 or more   :    -0.0003 [-0.0005, -0.0002] assays 17/84 proteins 17/73
+    rare, ratio below 0.1:         +0.2959 [+0.2349, +0.5133] assays 81/84 proteins 71/73
+    rare, ratio below 1:           +0.3156 [+0.2657, +0.5075] assays 82/84 proteins 71/73
+    share of the rare-latent recovery, rare latents with ratio below 0.1: 0.941 [0.858, 0.990]
+    share of the rare-latent recovery, rare latents with ratio below 1: 1.004 [0.946, 1.030]
+    share of the rare-latent recovery, rare latents with ratio 1 or more: -0.000 [-0.000, 0.000]
+    share of the rare-latent recovery, single cell, rare latents with ratio below 0.01: 0.658 [0.458, 0.869]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.01 to 0.1: 0.029 [-0.005, 0.055]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.1 to 1: -0.003 [-0.004, 0.000]
+    rare latents with ratio below 0.1, share of the recovery from centring: 0.865 [0.782, 0.961]
+    rare latents with ratio below 0.1, share of the recovery from clipping all latents: 0.928 [0.853, 0.984]
+    all rare clipped - rare below 1 clipped:  +0.0004 [+0.0001, +0.0007] assays 56/84 proteins 50/72
+    rare below 1 clipped - rare 1 or more clipped: +0.3159 [+0.2664, +0.5075] assays 82/84 proteins 71/73
+    largest |median change| from clipping one common cell: 0.0003
+  threshold arms (activations below tau x median nonzero activation set to zero):
+    tau 0.001: median R2 under z +0.1803, under centring +0.4625
+      thresholded - full code, z:        +0.0320 [+0.0052, +0.0579] assays 61/84 proteins 54/73
+      thresholded - full code, centring: +0.0000 [-0.0000, +0.0000] assays 48/84 proteins 40/73
+      rare clipped - thresholded, z:     +0.2018 [+0.1654, +0.2684] assays 81/84 proteins 71/73
+    tau 0.01: median R2 under z +0.3175, under centring +0.4625
+      thresholded - full code, z:        +0.2080 [+0.1162, +0.4206] assays 75/84 proteins 65/73
+      thresholded - full code, centring: -0.0000 [-0.0000, +0.0000] assays 38/84 proteins 32/73
+      rare clipped - thresholded, z:     +0.1057 [+0.0823, +0.1243] assays 81/84 proteins 70/73
+    tau 0.1: median R2 under z +0.4105, under centring +0.4632
+      thresholded - full code, z:        +0.2910 [+0.2361, +0.4968] assays 82/84 proteins 71/73
+      thresholded - full code, centring: -0.0000 [-0.0001, +0.0000] assays 37/84 proteins 30/73
+      rare clipped - thresholded, z:     +0.0221 [+0.0165, +0.0264] assays 73/84 proteins 63/73
+  median nonzero activation of the code in the fitting rows, median over assays: 0.0330
+  rare latents with ratio below 0.1: 219 per assay (median), 21.7% of the rare latents (median over assays; range 9.5% to 52.1%)
+  cells (median over assays of the per-fold mean):
+    rare   ratio below 0.01  : latents     22.8 (2.2% of rare), with a held-out value above the fitting maximum     6.6 (29.9%), factor above the maximum: median 19.51, 90th percentile 83.27
+    rare   ratio 0.01 to 0.1 : latents    193.9 (19.5% of rare), with a held-out value above the fitting maximum    59.2 (29.9%), factor above the maximum: median 2.57, 90th percentile 8.45
+    rare   ratio 0.1 to 1    : latents    612.7 (64.0% of rare), with a held-out value above the fitting maximum   161.4 (27.0%), factor above the maximum: median 1.35, 90th percentile 2.47
+    rare   ratio 1 or more   : latents    107.4 (12.7% of rare), with a held-out value above the fitting maximum    29.6 (25.8%), factor above the maximum: median 1.12, 90th percentile 1.55
+    common ratio below 0.01  : latents      0.0, with a held-out value above the fitting maximum     0.0 (0.0%), factor above the maximum: median nan, 90th percentile nan
+    common ratio 0.01 to 0.1 : latents      0.2, with a held-out value above the fitting maximum     0.1 (16.7%), factor above the maximum: median 1.61, 90th percentile 2.08
+    common ratio 0.1 to 1    : latents    454.4, with a held-out value above the fitting maximum   152.9 (33.1%), factor above the maximum: median 1.13, 90th percentile 1.50
+    common ratio 1 or more   : latents   1278.8, with a held-out value above the fitting maximum   380.5 (29.9%), factor above the maximum: median 1.04, 90th percentile 1.20
+-- layer 30
+  median R2: z -0.0220  center +0.5072  zclip +0.4691  zclip_rare +0.4673  zclip_common -0.0346
+  z arm against study15: largest |difference| 1.31e-02, difference of medians +5.0e-09
+  center arm against study15: largest |difference| 1.44e-07, difference of medians +9.7e-11
+  zclip arm against study15: largest |difference| 1.46e-07, difference of medians -3.3e-09
+  zclip_rare arm against study15: largest |difference| 1.63e-07, difference of medians +7.6e-09
+  z arm differs from study15 by more than 0.01 on KCNE1_HUMAN_Muhammad_2023_function: -0.216 against -0.203
+  recovery (arm - z):
+    centring:                      +0.5117 [+0.3373, +0.7812] assays 83/84 proteins 72/73
+    all latents clipped:           +0.4872 [+0.3259, +0.7536] assays 84/84 proteins 73/73
+    all rare latents clipped:      +0.4713 [+0.3256, +0.7489] assays 84/84 proteins 73/73
+    all common latents clipped:    -0.0009 [-0.0014, -0.0004] assays 23/84 proteins 19/73
+    rare, ratio below 0.01  :      +0.3101 [+0.2250, +0.5606] assays 83/84 proteins 72/73
+    rare, ratio 0.01 to 0.1 :      +0.0086 [-0.0013, +0.0187] assays 49/84 proteins 40/73
+    rare, ratio 0.1 to 1    :      -0.0003 [-0.0014, +0.0008] assays 38/84 proteins 34/73
+    rare, ratio 1 or more   :      -0.0003 [-0.0005, -0.0001] assays 27/84 proteins 24/73
+    common, ratio below 0.01  :    +0.0000 [+0.0000, +0.0000] assays 0/84 proteins 0/0
+    common, ratio 0.01 to 0.1 :    +0.0000 [+0.0000, +0.0000] assays 23/84 proteins 22/37
+    common, ratio 0.1 to 1    :    -0.0002 [-0.0004, +0.0000] assays 34/84 proteins 27/73
+    common, ratio 1 or more   :    -0.0007 [-0.0010, -0.0005] assays 15/84 proteins 13/73
+    rare, ratio below 0.1:         +0.4288 [+0.3034, +0.6984] assays 84/84 proteins 73/73
+    rare, ratio below 1:           +0.4701 [+0.3253, +0.7473] assays 84/84 proteins 73/73
+    share of the rare-latent recovery, rare latents with ratio below 0.1: 0.910 [0.826, 0.981]
+    share of the rare-latent recovery, rare latents with ratio below 1: 0.998 [0.984, 1.003]
+    share of the rare-latent recovery, rare latents with ratio 1 or more: -0.001 [-0.001, -0.000]
+    share of the rare-latent recovery, single cell, rare latents with ratio below 0.01: 0.658 [0.520, 0.783]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.01 to 0.1: 0.018 [-0.003, 0.044]
+    share of the rare-latent recovery, single cell, rare latents with ratio 0.1 to 1: -0.001 [-0.003, 0.002]
+    rare latents with ratio below 0.1, share of the recovery from centring: 0.838 [0.758, 0.933]
+    rare latents with ratio below 0.1, share of the recovery from clipping all latents: 0.880 [0.817, 0.973]
+    all rare clipped - rare below 1 clipped:  +0.0008 [+0.0004, +0.0012] assays 58/84 proteins 50/73
+    rare below 1 clipped - rare 1 or more clipped: +0.4539 [+0.3262, +0.7471] assays 84/84 proteins 73/73
+    largest |median change| from clipping one common cell: 0.0007
+  threshold arms (activations below tau x median nonzero activation set to zero):
+    tau 0.001: median R2 under z +0.1570, under centring +0.5072
+      thresholded - full code, z:        +0.1424 [+0.0599, +0.2159] assays 72/84 proteins 63/73
+      thresholded - full code, centring: -0.0000 [-0.0000, +0.0000] assays 37/84 proteins 31/73
+      rare clipped - thresholded, z:     +0.2389 [+0.1761, +0.2845] assays 83/84 proteins 72/73
+    tau 0.01: median R2 under z +0.3702, under centring +0.5072
+      thresholded - full code, z:        +0.3094 [+0.2233, +0.5592] assays 83/84 proteins 72/73
+      thresholded - full code, centring: +0.0000 [-0.0000, +0.0000] assays 47/84 proteins 41/73
+      rare clipped - thresholded, z:     +0.0958 [+0.0804, +0.1219] assays 83/84 proteins 72/73
+    tau 0.1: median R2 under z +0.4387, under centring +0.5071
+      thresholded - full code, z:        +0.4254 [+0.3058, +0.6918] assays 84/84 proteins 73/73
+      thresholded - full code, centring: -0.0000 [-0.0001, -0.0000] assays 30/84 proteins 28/73
+      rare clipped - thresholded, z:     +0.0314 [+0.0262, +0.0348] assays 72/84 proteins 64/73
+  median nonzero activation of the code in the fitting rows, median over assays: 0.0431
+  rare latents with ratio below 0.1: 322 per assay (median), 16.6% of the rare latents (median over assays; range 7.9% to 31.1%)
+  cells (median over assays of the per-fold mean):
+    rare   ratio below 0.01  : latents     32.7 (1.7% of rare), with a held-out value above the fitting maximum    10.1 (31.3%), factor above the maximum: median 24.41, 90th percentile 125.35
+    rare   ratio 0.01 to 0.1 : latents    292.8 (14.7% of rare), with a held-out value above the fitting maximum    90.3 (31.2%), factor above the maximum: median 3.02, 90th percentile 11.72
+    rare   ratio 0.1 to 1    : latents   1202.9 (63.0% of rare), with a held-out value above the fitting maximum   339.3 (27.4%), factor above the maximum: median 1.43, 90th percentile 2.92
+    rare   ratio 1 or more   : latents    348.7 (19.3% of rare), with a held-out value above the fitting maximum    92.5 (23.5%), factor above the maximum: median 1.20, 90th percentile 1.83
+    common ratio below 0.01  : latents      0.0, with a held-out value above the fitting maximum     0.0 (0.0%), factor above the maximum: median nan, 90th percentile nan
+    common ratio 0.01 to 0.1 : latents      0.2, with a held-out value above the fitting maximum     0.1 (14.9%), factor above the maximum: median 1.88, 90th percentile 2.31
+    common ratio 0.1 to 1    : latents    609.1, with a held-out value above the fitting maximum   211.5 (34.0%), factor above the maximum: median 1.16, 90th percentile 1.60
+    common ratio 1 or more   : latents   2778.1, with a held-out value above the fitting maximum   830.9 (30.1%), factor above the maximum: median 1.07, 90th percentile 1.31
+
+-- Predictions and decision rule of the plan
+   P1 (rare latents with ratio below 0.1 give at least half of the rare-latent recovery): layer 18 0.930 holds; layer 24 0.941 holds; layer 30 0.910 holds
+   P2 (rare latents with ratio of 1 or more give less than a quarter): layer 18 0.000 holds; layer 24 -0.000 holds; layer 30 -0.001 holds
+   P3 (clipping the common latents of any bin changes R2 by less than 0.01): layer 18 0.0002 holds; layer 24 0.0003 holds; layer 30 0.0007 holds
+   P4 (thresholding recovers less than clipping all rare latents at every tau): layer 18 holds; layer 24 holds; layer 30 holds
+   decision rule: first branch: weakly active = largest fitting activation below 0.1 x median nonzero activation
+
+== B3: fitting-size curve, random folds, assays 84
+   size is the number of rows outside the test fold that are used; 85% of them are fitting rows, 15% validation rows; 'full' is the stored design
+   full size: rows outside a test fold, median over assays 966 (ESM-2 and ESMC families pooled; range 261 to 1195)
+-- L1 code, ESM-2 layer 24
+  size   48 (assays 84): median R2  dense z +0.0204 selected +0.0165 | code z -3.3374 clipped +0.0540 centring +0.0075 selected -0.2313
+     dense - code, z:         +3.3889 [+2.2096, +5.6704] assays 84/84 proteins 73/73
+     dense - code, selected:  +0.2184 [+0.1331, +0.3446] assays 80/84 proteins 70/73
+     dense - code, centring:  +0.0058 [-0.0017, +0.0202] assays 49/84 proteins 43/73
+     code, clipped - z:       +3.4112 [+2.2322, +5.6945] assays 84/84 proteins 73/73
+     reduction of the gap from z to selected: +1.9376 [+0.9960, +3.0089] assays 82/84 proteins 71/73
+     dense - code, clipped:   -0.0257 [-0.0344, -0.0186] assays 17/84 proteins 16/73
+     code, selected - centring: -0.1974 [-0.3178, -0.1148] assays 5/84 proteins 4/73
+     convention selected, share of 1260 folds: z 15.6%, floor0.10 11.5%, floor0.25 9.6%, floor0.50 9.3%, floor0.75 15.2%, center 38.9%
+     latents, median over assays: live 1441, nonzero on one fitting row 645 (43.3% of live), nonzero in test rows only 1049; largest |z| in test 51,068
+  size   96 (assays 84): median R2  dense z +0.1024 selected +0.1038 | code z -1.0418 clipped +0.1394 centring +0.0984 selected +0.0010
+     dense - code, z:         +1.1767 [+0.8295, +2.7575] assays 84/84 proteins 73/73
+     dense - code, selected:  +0.0910 [+0.0709, +0.1278] assays 79/84 proteins 69/73
+     dense - code, centring:  +0.0178 [+0.0076, +0.0321] assays 61/84 proteins 53/73
+     code, clipped - z:       +1.1945 [+0.8787, +2.7796] assays 84/84 proteins 73/73
+     reduction of the gap from z to selected: +1.1251 [+0.6829, +2.0027] assays 81/84 proteins 70/73
+     dense - code, clipped:   -0.0102 [-0.0230, -0.0018] assays 31/84 proteins 27/73
+     code, selected - centring: -0.0733 [-0.0971, -0.0432] assays 16/84 proteins 11/73
+     convention selected, share of 1260 folds: z 11.5%, floor0.10 11.4%, floor0.25 9.9%, floor0.50 12.3%, floor0.75 16.1%, center 38.7%
+     latents, median over assays: live 1890, nonzero on one fitting row 608 (31.5% of live), nonzero in test rows only 630; largest |z| in test 63,320
+  size  192 (assays 84): median R2  dense z +0.2363 selected +0.2368 | code z -1.3387 clipped +0.2425 centring +0.2273 selected +0.1333
+     dense - code, z:         +1.6588 [+0.9457, +2.8748] assays 84/84 proteins 73/73
+     dense - code, selected:  +0.0534 [+0.0395, +0.0709] assays 79/84 proteins 69/73
+     dense - code, centring:  +0.0212 [+0.0091, +0.0287] assays 59/84 proteins 51/73
+     code, clipped - z:       +1.5814 [+0.9176, +2.8402] assays 83/84 proteins 72/73
+     reduction of the gap from z to selected: +1.2398 [+0.7758, +2.2556] assays 82/84 proteins 71/73
+     dense - code, clipped:   +0.0112 [+0.0078, +0.0233] assays 54/84 proteins 51/73
+     code, selected - centring: -0.0243 [-0.0344, -0.0143] assays 18/84 proteins 16/73
+     convention selected, share of 1260 folds: z 5.3%, floor0.10 10.3%, floor0.25 9.3%, floor0.50 12.2%, floor0.75 21.5%, center 41.3%
+     latents, median over assays: live 2307, nonzero on one fitting row 464 (20.6% of live), nonzero in test rows only 327; largest |z| in test 49,404
+  size  384 (assays 77): median R2  dense z +0.3793 selected +0.3833 | code z -0.5386 clipped +0.3535 centring +0.3501 selected +0.3366
+     dense - code, z:         +0.9279 [+0.5947, +2.4959] assays 77/77 proteins 67/67
+     dense - code, selected:  +0.0356 [+0.0309, +0.0470] assays 68/77 proteins 59/67
+     dense - code, centring:  +0.0253 [+0.0155, +0.0317] assays 62/77 proteins 54/67
+     code, clipped - z:       +0.9145 [+0.5801, +2.4059] assays 77/77 proteins 67/67
+     reduction of the gap from z to selected: +0.7022 [+0.4677, +2.0494] assays 77/77 proteins 67/67
+     dense - code, clipped:   +0.0331 [+0.0194, +0.0479] assays 61/77 proteins 54/67
+     code, selected - centring: -0.0078 [-0.0113, -0.0048] assays 18/77 proteins 12/67
+     convention selected, share of 1155 folds: z 2.9%, floor0.10 7.3%, floor0.25 9.7%, floor0.50 13.9%, floor0.75 20.7%, center 45.5%
+     latents, median over assays: live 2548, nonzero on one fitting row 356 (14.4% of live), nonzero in test rows only 174; largest |z| in test 31,568
+  size full (assays 84): median R2  dense z +0.4835 selected +0.4839 | code z +0.0568 clipped +0.4438 centring +0.4625 selected +0.4597
+     dense - code, z:         +0.3885 [+0.3177, +0.5643] assays 83/84 proteins 72/73
+     dense - code, selected:  +0.0359 [+0.0234, +0.0455] assays 72/84 proteins 64/73
+     dense - code, centring:  +0.0383 [+0.0260, +0.0442] assays 72/84 proteins 63/73
+     code, clipped - z:       +0.3190 [+0.2671, +0.5103] assays 83/84 proteins 72/73
+     reduction of the gap from z to selected: +0.3460 [+0.2813, +0.5147] assays 83/84 proteins 72/73
+     dense - code, clipped:   +0.0475 [+0.0366, +0.0625] assays 73/84 proteins 66/73
+     code, selected - centring: +0.0013 [-0.0023, +0.0050] assays 43/84 proteins 37/71
+     convention selected, share of 420 folds: z 1.4%, floor0.10 5.0%, floor0.25 10.2%, floor0.50 15.5%, floor0.75 26.7%, center 41.2%
+     latents, median over assays: live 2817, nonzero on one fitting row 254 (9.7% of live), nonzero in test rows only 66; largest |z| in test 13,282
+  against the full size, same assays:
+     size   48: gap under z minus full-size gap        +2.2858 [+1.2207, +4.7111] assays 66/84 proteins 57/73
+     size   48: gap under selected minus full-size gap +0.1818 [+0.1006, +0.3344] assays 69/84 proteins 60/73
+     size   96: gap under z minus full-size gap        +0.4930 [+0.1953, +0.9667] assays 63/84 proteins 56/73
+     size   96: gap under selected minus full-size gap +0.0436 [+0.0251, +0.0746] assays 64/84 proteins 56/73
+     size  192: gap under z minus full-size gap        +0.6988 [+0.3242, +2.2485] assays 64/84 proteins 57/73
+     size  192: gap under selected minus full-size gap +0.0267 [+0.0123, +0.0405] assays 57/84 proteins 49/73
+     size  384: gap under z minus full-size gap        +0.2268 [+0.0370, +1.2304] assays 53/77 proteins 49/67
+     size  384: gap under selected minus full-size gap +0.0043 [-0.0067, +0.0162] assays 40/77 proteins 34/67
+-- pre-Top-k code, block 60
+  size   48 (assays 84): median R2  dense z +0.0316 selected +0.0311 | code z -3.2237 clipped +0.0481 centring +0.0376 selected -0.2065
+     dense - code, z:         +3.3973 [+1.7950, +6.2747] assays 83/84 proteins 72/73
+     dense - code, selected:  +0.2225 [+0.1025, +0.4807] assays 77/84 proteins 69/73
+     dense - code, centring:  -0.0062 [-0.0122, +0.0048] assays 40/84 proteins 36/73
+     code, clipped - z:       +3.3846 [+1.8188, +6.2577] assays 83/84 proteins 72/73
+     reduction of the gap from z to selected: +1.9619 [+1.3916, +3.2311] assays 82/84 proteins 71/73
+     dense - code, clipped:   -0.0147 [-0.0198, -0.0046] assays 29/84 proteins 23/73
+     code, selected - centring: -0.2540 [-0.4699, -0.1284] assays 5/84 proteins 4/73
+     convention selected, share of 1260 folds: z 16.8%, floor0.10 12.5%, floor0.25 5.8%, floor0.50 6.7%, floor0.75 12.5%, center 45.6%
+     latents, median over assays: live 6160, nonzero on one fitting row 2017 (33.1% of live), nonzero in test rows only 2880; largest |z| in test 175,565
+  size   96 (assays 84): median R2  dense z +0.1351 selected +0.1318 | code z -1.9817 clipped +0.1463 centring +0.1576 selected -0.0021
+     dense - code, z:         +2.0762 [+1.2181, +3.6899] assays 83/84 proteins 72/73
+     dense - code, selected:  +0.0726 [+0.0514, +0.1168] assays 78/84 proteins 68/73
+     dense - code, centring:  +0.0020 [-0.0092, +0.0092] assays 44/84 proteins 39/73
+     code, clipped - z:       +2.1010 [+1.2536, +3.6624] assays 84/84 proteins 73/73
+     reduction of the gap from z to selected: +1.4348 [+0.8149, +2.1853] assays 82/84 proteins 71/73
+     dense - code, clipped:   -0.0004 [-0.0093, +0.0060] assays 41/84 proteins 33/73
+     code, selected - centring: -0.0768 [-0.1276, -0.0470] assays 6/84 proteins 4/73
+     convention selected, share of 1260 folds: z 11.3%, floor0.10 11.1%, floor0.25 7.2%, floor0.50 5.7%, floor0.75 15.6%, center 49.0%
+     latents, median over assays: live 7366, nonzero on one fitting row 1665 (23.0% of live), nonzero in test rows only 1704; largest |z| in test 144,066
+  size  192 (assays 84): median R2  dense z +0.2485 selected +0.2522 | code z -1.4181 clipped +0.2383 centring +0.2542 selected +0.2168
+     dense - code, z:         +1.7099 [+0.8065, +2.8656] assays 84/84 proteins 73/73
+     dense - code, selected:  +0.0260 [+0.0154, +0.0389] assays 66/84 proteins 58/73
+     dense - code, centring:  +0.0014 [-0.0027, +0.0072] assays 45/84 proteins 40/73
+     code, clipped - z:       +1.6553 [+0.7884, +2.8886] assays 84/84 proteins 73/73
+     reduction of the gap from z to selected: +1.5168 [+0.6992, +2.4032] assays 83/84 proteins 72/73
+     dense - code, clipped:   +0.0144 [+0.0052, +0.0333] assays 57/84 proteins 50/73
+     code, selected - centring: -0.0226 [-0.0341, -0.0171] assays 12/84 proteins 10/73
+     convention selected, share of 1260 folds: z 6.0%, floor0.10 8.6%, floor0.25 7.9%, floor0.50 8.5%, floor0.75 16.1%, center 52.9%
+     latents, median over assays: live 8490, nonzero on one fitting row 1237 (15.0% of live), nonzero in test rows only 790; largest |z| in test 104,118
+  size  384 (assays 77): median R2  dense z +0.3954 selected +0.3939 | code z -0.8346 clipped +0.3667 centring +0.3844 selected +0.3660
+     dense - code, z:         +1.1446 [+0.7273, +1.7743] assays 76/77 proteins 66/67
+     dense - code, selected:  +0.0158 [+0.0107, +0.0213] assays 63/77 proteins 56/67
+     dense - code, centring:  +0.0071 [-0.0016, +0.0126] assays 46/77 proteins 43/67
+     code, clipped - z:       +1.0912 [+0.7294, +1.7514] assays 76/77 proteins 66/67
+     reduction of the gap from z to selected: +1.1339 [+0.7161, +1.7628] assays 74/77 proteins 64/67
+     dense - code, clipped:   +0.0324 [+0.0215, +0.0467] assays 64/77 proteins 57/67
+     code, selected - centring: -0.0111 [-0.0162, -0.0053] assays 20/77 proteins 18/67
+     convention selected, share of 1155 folds: z 3.1%, floor0.10 7.3%, floor0.25 8.0%, floor0.50 7.9%, floor0.75 19.7%, center 54.0%
+     latents, median over assays: live 9379, nonzero on one fitting row 736 (9.0% of live), nonzero in test rows only 328; largest |z| in test 84,503
+  size full (assays 84): median R2  dense z +0.5075 selected +0.5136 | code z +0.1666 clipped +0.4805 centring +0.4897 selected +0.4914
+     dense - code, z:         +0.2950 [+0.2225, +0.3997] assays 83/84 proteins 72/73
+     dense - code, selected:  +0.0073 [+0.0035, +0.0152] assays 57/84 proteins 51/73
+     dense - code, centring:  +0.0034 [-0.0010, +0.0085] assays 50/84 proteins 44/73
+     code, clipped - z:       +0.2418 [+0.1688, +0.3591] assays 83/84 proteins 72/73
+     reduction of the gap from z to selected: +0.2809 [+0.2043, +0.3874] assays 83/84 proteins 72/73
+     dense - code, clipped:   +0.0441 [+0.0263, +0.0536] assays 70/84 proteins 61/73
+     code, selected - centring: +0.0000 [-0.0027, +0.0000] assays 29/84 proteins 24/61
+     convention selected, share of 420 folds: z 1.9%, floor0.10 5.5%, floor0.25 9.3%, floor0.50 11.7%, floor0.75 19.5%, center 52.1%
+     latents, median over assays: live 9664, nonzero on one fitting row 403 (4.5% of live), nonzero in test rows only 99; largest |z| in test 18,823
+  against the full size, same assays:
+     size   48: gap under z minus full-size gap        +2.4871 [+1.1484, +4.5005] assays 71/84 proteins 61/73
+     size   48: gap under selected minus full-size gap +0.2303 [+0.1150, +0.4689] assays 73/84 proteins 66/73
+     size   96: gap under z minus full-size gap        +1.2091 [+0.4834, +2.1089] assays 69/84 proteins 62/73
+     size   96: gap under selected minus full-size gap +0.0692 [+0.0389, +0.1021] assays 73/84 proteins 64/73
+     size  192: gap under z minus full-size gap        +0.9702 [+0.3275, +2.1129] assays 67/84 proteins 58/73
+     size  192: gap under selected minus full-size gap +0.0169 [+0.0090, +0.0264] assays 60/84 proteins 52/73
+     size  384: gap under z minus full-size gap        +0.4295 [+0.2498, +1.1887] assays 62/77 proteins 54/67
+     size  384: gap under selected minus full-size gap +0.0102 [+0.0043, +0.0176] assays 51/77 proteins 48/67
+-- Top-k code, block 60
+  size   48 (assays 84): median R2  dense z +0.0316 selected +0.0311 | code z +0.0372 clipped +0.0493 centring +0.0390 selected +0.0429
+     dense - code, z:         -0.0056 [-0.0152, +0.0040] assays 37/84 proteins 32/73
+     dense - code, selected:  -0.0147 [-0.0233, -0.0046] assays 28/84 proteins 25/73
+     dense - code, centring:  -0.0120 [-0.0223, +0.0013] assays 36/84 proteins 32/73
+     code, clipped - z:       +0.0112 [+0.0072, +0.0135] assays 73/84 proteins 65/73
+     reduction of the gap from z to selected: +0.0053 [-0.0001, +0.0140] assays 51/84 proteins 44/73
+     dense - code, clipped:   -0.0164 [-0.0219, -0.0057] assays 29/84 proteins 25/73
+     code, selected - centring: -0.0001 [-0.0053, +0.0017] assays 42/84 proteins 36/73
+     convention selected, share of 1260 folds: z 12.9%, floor0.10 5.0%, floor0.25 6.2%, floor0.50 8.2%, floor0.75 20.6%, center 47.1%
+     latents, median over assays: live 717, nonzero on one fitting row 298 (42.5% of live), nonzero in test rows only 456; largest |z| in test 48
+  size   96 (assays 84): median R2  dense z +0.1351 selected +0.1318 | code z +0.1176 clipped +0.1387 centring +0.1466 selected +0.1317
+     dense - code, z:         +0.0137 [+0.0052, +0.0252] assays 57/84 proteins 47/73
+     dense - code, selected:  +0.0062 [-0.0018, +0.0126] assays 50/84 proteins 45/73
+     dense - code, centring:  +0.0029 [-0.0057, +0.0070] assays 45/84 proteins 39/73
+     code, clipped - z:       +0.0087 [+0.0062, +0.0115] assays 71/84 proteins 61/73
+     reduction of the gap from z to selected: +0.0079 [+0.0024, +0.0149] assays 54/84 proteins 49/73
+     dense - code, clipped:   +0.0047 [+0.0002, +0.0149] assays 51/84 proteins 43/73
+     code, selected - centring: -0.0031 [-0.0097, +0.0008] assays 36/84 proteins 32/73
+     convention selected, share of 1260 folds: z 13.9%, floor0.10 4.1%, floor0.25 7.5%, floor0.50 9.2%, floor0.75 16.9%, center 48.4%
+     latents, median over assays: live 928, nonzero on one fitting row 274 (30.6% of live), nonzero in test rows only 276; largest |z| in test 61
+  size  192 (assays 84): median R2  dense z +0.2485 selected +0.2522 | code z +0.2110 clipped +0.2259 centring +0.2564 selected +0.2427
+     dense - code, z:         +0.0285 [+0.0141, +0.0494] assays 65/84 proteins 56/73
+     dense - code, selected:  +0.0112 [+0.0052, +0.0175] assays 58/84 proteins 49/73
+     dense - code, centring:  +0.0031 [-0.0053, +0.0099] assays 46/84 proteins 40/73
+     code, clipped - z:       +0.0064 [+0.0042, +0.0086] assays 73/84 proteins 63/73
+     reduction of the gap from z to selected: +0.0230 [+0.0153, +0.0328] assays 64/84 proteins 58/73
+     dense - code, clipped:   +0.0182 [+0.0088, +0.0406] assays 62/84 proteins 55/73
+     code, selected - centring: -0.0095 [-0.0124, -0.0066] assays 25/84 proteins 20/73
+     convention selected, share of 1260 folds: z 12.5%, floor0.10 5.2%, floor0.25 5.9%, floor0.50 8.2%, floor0.75 16.3%, center 52.0%
+     latents, median over assays: live 1085, nonzero on one fitting row 203 (18.6% of live), nonzero in test rows only 132; largest |z| in test 67
+  size  384 (assays 77): median R2  dense z +0.3954 selected +0.3939 | code z +0.3351 clipped +0.3474 centring +0.3698 selected +0.3577
+     dense - code, z:         +0.0580 [+0.0414, +0.0771] assays 71/77 proteins 63/67
+     dense - code, selected:  +0.0217 [+0.0143, +0.0310] assays 61/77 proteins 53/67
+     dense - code, centring:  +0.0167 [+0.0108, +0.0289] assays 54/77 proteins 48/67
+     code, clipped - z:       +0.0035 [+0.0024, +0.0046] assays 61/77 proteins 53/67
+     reduction of the gap from z to selected: +0.0280 [+0.0222, +0.0390] assays 68/77 proteins 60/67
+     dense - code, clipped:   +0.0533 [+0.0372, +0.0676] assays 68/77 proteins 61/67
+     code, selected - centring: -0.0045 [-0.0082, -0.0021] assays 23/77 proteins 18/67
+     convention selected, share of 1155 folds: z 8.5%, floor0.10 4.6%, floor0.25 7.7%, floor0.50 8.2%, floor0.75 16.9%, center 54.1%
+     latents, median over assays: live 1171, nonzero on one fitting row 113 (10.5% of live), nonzero in test rows only 53; largest |z| in test 56
+  size full (assays 84): median R2  dense z +0.5075 selected +0.5136 | code z +0.4470 clipped +0.4466 centring +0.4671 selected +0.4675
+     dense - code, z:         +0.0594 [+0.0484, +0.0807] assays 78/84 proteins 68/73
+     dense - code, selected:  +0.0385 [+0.0258, +0.0458] assays 67/84 proteins 60/73
+     dense - code, centring:  +0.0327 [+0.0189, +0.0458] assays 67/84 proteins 58/73
+     code, clipped - z:       +0.0012 [+0.0008, +0.0017] assays 70/84 proteins 62/73
+     reduction of the gap from z to selected: +0.0296 [+0.0200, +0.0350] assays 71/84 proteins 62/73
+     dense - code, clipped:   +0.0609 [+0.0462, +0.0794] assays 78/84 proteins 68/73
+     code, selected - centring: -0.0003 [-0.0035, +0.0000] assays 25/84 proteins 21/59
+     convention selected, share of 420 folds: z 8.1%, floor0.10 3.6%, floor0.25 4.8%, floor0.50 9.3%, floor0.75 17.6%, center 56.7%
+     latents, median over assays: live 1245, nonzero on one fitting row 67 (6.1% of live), nonzero in test rows only 16; largest |z| in test 54
+  against the full size, same assays:
+     size   48: gap under z minus full-size gap        -0.0670 [-0.0921, -0.0589] assays 7/84 proteins 6/73
+     size   48: gap under selected minus full-size gap -0.0539 [-0.0665, -0.0360] assays 14/84 proteins 13/73
+     size   96: gap under z minus full-size gap        -0.0455 [-0.0613, -0.0303] assays 15/84 proteins 10/73
+     size   96: gap under selected minus full-size gap -0.0295 [-0.0458, -0.0088] assays 27/84 proteins 21/73
+     size  192: gap under z minus full-size gap        -0.0260 [-0.0345, -0.0180] assays 21/84 proteins 20/73
+     size  192: gap under selected minus full-size gap -0.0212 [-0.0316, -0.0107] assays 22/84 proteins 20/73
+     size  384: gap under z minus full-size gap        -0.0124 [-0.0167, -0.0032] assays 26/77 proteins 22/67
+     size  384: gap under selected minus full-size gap -0.0112 [-0.0227, -0.0043] assays 25/77 proteins 21/67
+
+-- Predictions and decision rule of the plan
+   P5 (L1 code: gap under z at 96 rows larger than at full size): +1.1767 against +0.3885: holds
+   P6 (L1 code: gap under the selected convention within 0.02 of full size at every size), difference of the median gaps (the wording of the plan): 48 +0.1824; 96 +0.0551; 192 +0.0175; 384 -0.0003: fails; the paired differences are listed above under 'against the full size'
+   P7 (Top-k code: clipping changes R2 by less than 0.005 at every size), median of the paired change: 48 +0.0112; 96 +0.0087; 192 +0.0064; 384 +0.0035; full +0.0012: fails
+   P7, change of the median R2 (the wording of the plan): 48 +0.0121; 96 +0.0211; 192 +0.0149; 384 +0.0122; full -0.0004: fails
+   decision rule (L1 code, gap under z against the margin of 0.0198): 48 +3.3889 [+2.2096, +5.6704]; 96 +1.1767 [+0.8295, +2.7575]; 192 +1.6588 [+0.9457, +2.8748]; 384 +0.9279 [+0.5947, +2.4959]; full +0.3885 [+0.3177, +0.5643]; sizes below the margin: none

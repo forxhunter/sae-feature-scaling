@@ -1,0 +1,58 @@
+assays: 84; proteins: 73; codes: 10
+
+== Median R2 and rank of each released code, random folds, permutation 11
+L1 InterPLM 18       z +0.0018 (rank 9)  center +0.4689 (rank 4)  nested +0.4651 (rank 6)
+L1 InterPLM 24       z +0.0568 (rank 8)  center +0.4625 (rank 7)  nested +0.4597 (rank 8)
+L1 InterPLM 30       z -0.0220 (rank 10)  center +0.5072 (rank 1)  nested +0.5022 (rank 1)
+Topk ESMC 20         z +0.4457 (rank 4)  center +0.4650 (rank 6)  nested +0.4800 (rank 3)
+Topk ESMC 40         z +0.4410 (rank 6)  center +0.4616 (rank 8)  nested +0.4644 (rank 7)
+Topk ESMC 60         z +0.4470 (rank 1)  center +0.4671 (rank 5)  nested +0.4675 (rank 5)
+Topk ESMC 70         z +0.4428 (rank 5)  center +0.4760 (rank 3)  nested +0.4721 (rank 4)
+Topk InterProt 16    z +0.4208 (rank 7)  center +0.4530 (rank 10)  nested +0.4520 (rank 10)
+Topk InterProt 24    z +0.4465 (rank 2)  center +0.4543 (rank 9)  nested +0.4544 (rank 9)
+Topk InterProt 32    z +0.4457 (rank 3)  center +0.4982 (rank 2)  nested +0.4930 (rank 2)
+range of the ten medians under z: -0.0220 to +0.4470 (spread 0.4690)
+range of the seven Top-k medians under z: +0.4208 to +0.4470
+range of the ten medians under center: +0.4530 to +0.5072 (spread 0.0542)
+range of the seven Top-k medians under center: +0.4530 to +0.4982
+range of the ten medians under nested: +0.4520 to +0.5022 (spread 0.0502)
+range of the seven Top-k medians under nested: +0.4520 to +0.4930
+
+== Ordering under z against nested
+Kendall tau of the ten medians: +0.022 [-0.333, +0.378]
+pairs whose order differs, by medians: 22 of 45 [14, 30]
+pairs whose order differs, by majority of assays: 17 of 45 [13, 20]
+assays in which the best code differs: 53 of 84 (63.1% [52.4, 73.5])
+assays in which the best code is an L1 code under z: 1 of 84 (1.2% [0.0, 3.8])
+assays in which the best code is an L1 code under nested: 31 of 84 (36.9% [26.2, 48.1])
+loss in R2 under nested from choosing the code by z: median 0.0061 [0.0006, 0.0126], mean 0.0127 [0.0091, 0.0172], maximum 0.142
+
+== Ordering under z against center
+Kendall tau of the ten medians: -0.111 [-0.333, +0.422]
+pairs whose order differs, by medians: 25 of 45 [13, 30]
+pairs whose order differs, by majority of assays: 18 of 45 [15, 22]
+assays in which the best code differs: 58 of 84 (69.0% [59.0, 78.6])
+assays in which the best code is an L1 code under z: 1 of 84 (1.2% [0.0, 3.8])
+assays in which the best code is an L1 code under center: 37 of 84 (44.0% [32.5, 55.4])
+loss in R2 under center from choosing the code by z: median 0.0083 [0.0035, 0.0120], mean 0.0169 [0.0115, 0.0235], maximum 0.200
+
+== Ordering under center against nested
+Kendall tau of the ten medians: +0.778 [+0.378, +0.911]
+pairs whose order differs, by medians: 5 of 45 [2, 14]
+pairs whose order differs, by majority of assays: 1 of 45 [1, 6]
+assays in which the best code differs: 25 of 84 (29.8% [20.6, 39.1])
+assays in which the best code is an L1 code under center: 37 of 84 (44.0% [32.5, 55.4])
+assays in which the best code is an L1 code under nested: 31 of 84 (36.9% [26.2, 48.1])
+loss in R2 under nested from choosing the code by center: median 0.0000 [0.0000, 0.0000], mean 0.0246 [0.0024, 0.0662], maximum 1.587
+
+Kendall tau of the seven Top-k medians, z against nested: +0.333
+
+Kendall tau of the seven Top-k medians, center against nested: +0.810
+
+== Fold permutations 11, 12, 13: median R2 of the four codes that have them
+z      permutation 11: L1 InterPLM 18 +0.0018  L1 InterPLM 24 +0.0568  L1 InterPLM 30 -0.0220  Topk ESMC 60 +0.4470  | Topk ESMC 60 is rank 1 of 4
+z      permutation 12: L1 InterPLM 18 +0.0164  L1 InterPLM 24 +0.0849  L1 InterPLM 30 +0.0022  Topk ESMC 60 +0.4418  | Topk ESMC 60 is rank 1 of 4
+z      permutation 13: L1 InterPLM 18 +0.0613  L1 InterPLM 24 +0.0164  L1 InterPLM 30 -0.0073  Topk ESMC 60 +0.4417  | Topk ESMC 60 is rank 1 of 4
+nested permutation 11: L1 InterPLM 18 +0.4651  L1 InterPLM 24 +0.4597  L1 InterPLM 30 +0.5022  Topk ESMC 60 +0.4675  | Topk ESMC 60 is rank 2 of 4
+nested permutation 12: L1 InterPLM 18 +0.4733  L1 InterPLM 24 +0.4802  L1 InterPLM 30 +0.5045  Topk ESMC 60 +0.4713  | Topk ESMC 60 is rank 4 of 4
+nested permutation 13: L1 InterPLM 18 +0.4741  L1 InterPLM 24 +0.4455  L1 InterPLM 30 +0.5034  Topk ESMC 60 +0.4671  | Topk ESMC 60 is rank 3 of 4

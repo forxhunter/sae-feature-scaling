@@ -191,7 +191,7 @@ def table_tests_round4(paper):
         print("tests4", r.test, r.p, r.p_holm)
         lines.append(f"{name} & {fp(r.p)} & {fp(r.p_holm)} \\\\")
     write(paper, "multiplicity_round4",
-          "Tests of Section~\\ref{app:further}: exact two-sided sign tests over 73 proteins, "
+          "Tests of Sections~\\ref{app:l1_cut} and~\\ref{app:position_clipping}: exact two-sided sign tests over 73 proteins, "
           "with Holm correction within this family.",
           "tab:multiplicity_round4", "lrr",
           r"Test & $p$ & Holm $p$ \\", lines,

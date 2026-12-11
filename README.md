@@ -42,15 +42,26 @@ measure interpolation within a measured library; results with positions held out
 
 The effect also appears in per-residue classification. For three-state secondary
 structure on CB513 from layer 24 of ESM-2 650M, z-scoring lowers the accuracy of the
-released L1 code by 0.21 to 0.29 when the probe is trained on 10 proteins and by 0.005
-to 0.07 with 1,000 proteins, depending on how the penalty is chosen
-(`outputs/study26_numbers.txt`, `outputs/study26_wide_numbers.txt`).
+released L1 code by 0.21 when the probe is trained on 10 proteins and by 0.03 with 1,000
+proteins, with the penalty selected from the grid of the written plan
+(`outputs/study26_numbers.txt`). With a wider grid, chosen after those results had been
+seen, the values are 0.29 and 0.005 (`outputs/study26_wide_numbers.txt`).
 
-The later runs were specified before they were started. `outputs/prereg_round3.md` and
-`outputs/prereg_round4.md` hold the predictions and decision rules with their
-timestamps, and `outputs/prereg_round3_outcomes.md` and
-`outputs/prereg_round4_outcomes.md` list the outcomes, including the predictions that did
-not hold and the departures from the plans. The plans were not registered externally.
+Three further analyses are in `outputs/round5_ordering.txt` and
+`outputs/round5_numbers.txt`. The ordering of the ten released codes changes with the
+scaling: an L1 code is the best code of an assay in 1 of 84 assays under z-scoring and in
+31 under the selected convention, while choosing a code by its z-scored R2 costs a median
+of 0.006. Rare latents whose largest fitting activation is below one tenth of the median
+nonzero activation of the code, 17% to 24% of the rare latents, give 91% to 94% of the
+recovery from clipping. With 96 rows for fitting and validation the gap of the layer-24
+L1 code under z-scoring is 1.18, against 0.39 with all rows; at 48 and 96 rows the
+convention selected on validation is less reliable than centring.
+
+The later runs were specified before they were started. `outputs/prereg_round3.md`,
+`outputs/prereg_round4.md` and `outputs/prereg_round5.md` hold the predictions and
+decision rules with their timestamps, and the three `outputs/prereg_round*_outcomes.md`
+files list the outcomes, including the predictions that did not hold and the departures
+from the plans. The plans were not registered externally.
 
 ## Layout
 
@@ -60,8 +71,8 @@ The repository mirrors the working tree of the analysis, so the scripts run from
 | Directory | Files | Size | Content |
 |---|---|---|---|
 | `./` | 1 | 0.0 MB | The reference module of the exploratory two-objective analysis. |
-| `analysis/` | 92 | 0.7 MB | Extraction, analysis, summary, table and figure scripts, and tests. |
-| `analysis/outputs/` | 101 | 7.1 MB | Statistical outputs: wide tables of per-assay results, the summary files from which every reported number is taken, and the outputs of the exploratory analysis. |
+| `analysis/` | 99 | 0.7 MB | Extraction, analysis, summary, table and figure scripts, and tests. |
+| `analysis/outputs/` | 109 | 7.6 MB | Statistical outputs: wide tables of per-assay results, the summary files from which every reported number is taken, and the outputs of the exploratory analysis. |
 | `analysis/outputs/lownsae/` | 6 | 0.2 MB | Per-assay results of the re-run of a published low-N pipeline. |
 | `analysis/outputs/ss_store/` | 2 | 0.1 MB | Proteins of the secondary-structure data used by the classification probes, and the three draws. |
 | `analysis/outputs/study10/` | 84 | 0.6 MB | Per-assay probe results, one file per assay. |
@@ -99,6 +110,8 @@ The repository mirrors the working tree of the analysis, so the scripts run from
 | `analysis/outputs/study25/` | 84 | 0.4 MB | Per-assay probe results, one file per assay. |
 | `analysis/outputs/study26/` | 30 | 15.9 MB | Classification probes, grid of the plan: one file of fits and one of per-protein counts for each draw and training size. |
 | `analysis/outputs/study26_wide/` | 30 | 16.0 MB | The same with the grid of C extended to 1e-8. |
+| `analysis/outputs/study27/` | 168 | 1.6 MB | Clipping by frequency and magnitude of the latents, released L1 codes: probe results and, in `*__cells.csv`, the latents of each cell. |
+| `analysis/outputs/study28/` | 84 | 5.4 MB | Probes with 48 to 384 rows and with all rows. |
 | `analysis/outputs_s9_center/` | 15 | 1.3 MB | Statistical outputs of the exploratory two-objective analysis re-run under one scaling convention. |
 | `analysis/outputs_s9_floor025/` | 15 | 1.3 MB | Statistical outputs of the exploratory two-objective analysis re-run under one scaling convention. |
 | `analysis/outputs_s9_z/` | 15 | 1.3 MB | Statistical outputs of the exploratory two-objective analysis re-run under one scaling convention. |
@@ -119,14 +132,18 @@ python summarize_round3.py         # runs specified in outputs/prereg_round3.md
 python summarize_round4.py         # cut L1 code; clipping with positions held out
 python summarize_study26.py study26        # classification probes, grid of the plan
 python summarize_study26.py study26_wide   # classification probes, extended grid
+python analyze_code_ordering.py    # ordering of the ten released codes
+python summarize_round5.py         # magnitude cells; fitting-size curve
 python make_tables_r3.py           # tables of the 84-assay analysis -> outputs/tables/
 python make_tables_round3.py       # tables of the round-3 runs -> outputs/tables/
 python make_tables_round4.py       # tables of the round-4 runs -> outputs/tables/
+python make_tables_round5.py       # tables of the round-5 analyses -> outputs/tables/
 python make_figures_r3.py          # figures -> outputs/
 python make_figure_released.py     # figure of the ten released codes
 python make_figure_residue.py      # figure of the classification probes
 python test_scaling_primitives.py  # scaling conventions against direct computation
 python test_round3.py              # helpers of the round-3 runs, each with a control
+python test_round5.py              # helpers of the round-5 runs, each with a control
 python synthetic_demo.py           # the effect in a design with no protein model
 ```
 
@@ -149,7 +166,10 @@ InterProt Top-k SAEs. `study25_position_clipping.py` repeats the clipping tests 
 positions held out for the seven Top-k SAEs, and `study26_residue_probes.py` fits the
 per-residue classification probes on the store written by `extract_esm2_ss.py`
 (`outputs/ss_store/proteins.csv` and `draws.json` record the proteins of each draw).
-`run_round3_*.sh` and `run_round4_*.sh` are the job chains as they were run; they call a
+`study27_magnitude.py` clips the standardized values of the L1 codes by frequency and
+magnitude of the latents, and `study28_size_curve.py` repeats the probes with 48 to 384
+rows.
+`run_round3_*.sh`, `run_round4_*.sh` and `run_round5_cpu.sh` are the job chains as they were run; they call a
 local job queue (`gpuq`) and are kept as a record. These scripts, the
 `extract_*.py` scripts and `revision_numbers.py` read representation stores, which are
 not in this repository because of their size (about 8 GB). The stores are regenerated by
