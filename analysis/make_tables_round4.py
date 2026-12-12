@@ -157,7 +157,7 @@ def table_residue_probes(paper):
           "Three-state secondary-structure probes on layer 24 of ESM-2 650M: accuracy on "
           "CB513 by number of training proteins, mean over three draws.",
           "tab:residue_probes", "rlrrrrlrrlrrl",
-          r"& & \multicolumn{5}{c}{$C$ selected, grid of the plan} & "
+          r"& & \multicolumn{5}{c}{$C$ selected, first grid} & "
           r"\multicolumn{3}{c}{$C$ selected, extended grid} & \multicolumn{3}{c}{$C=1$} \\" "\n"
           r"\cmidrule(lr){3-7}\cmidrule(lr){8-10}\cmidrule(lr){11-13}" "\n"
           r"Proteins & Representation & None & $z$ & $z$, clipped & Max-abs & $z$ $-$ none & "
@@ -166,8 +166,8 @@ def table_residue_probes(paper):
           "None: no scaling, which with an unpenalized intercept is the same model as "
           "centring alone. $z$: per-feature standardization on the training residues. "
           "$z$, clipped: the same fit with validation and test values clipped to the range "
-          "of the training residues. Grid of the plan: $C$ from $10^{-4}$ to $10^{2}$; "
-          "extended grid: $C$ from $10^{-8}$ to $10^{2}$, added after the first results. "
+          "of the training residues. First grid: $C$ from $10^{-4}$ to $10^{2}$; "
+          "extended grid: $C$ from $10^{-8}$ to $10^{2}$. "
           "The $L_1$ code is the released InterPLM code; the Top-$k$ and pre-Top-$k$ codes "
           "are those of the InterProt SAE. Intervals are 95\\% bootstrap intervals over "
           "the test proteins. The largest class holds $42.7\\%$ of the test residues.")

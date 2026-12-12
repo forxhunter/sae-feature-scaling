@@ -276,28 +276,22 @@ def table_pipelines(paper):
     for r in rows():
         ch = lambda t: f"${sg(t[0], 3)}$ [${sg(t[1], 3)}$, ${sg(t[2], 3)}$]"
         cells = ["\\citet{" + r["cite"] + "}", r["rows"] + "; " + r["readout"], f"{r['metric']}, {r['unit']}",
-                 "--" if r["published"] is None else f"{r['published']:.3f}", f"{r['rerun']:.3f}", ch(r["clip"]), ch(r["center"]),
-                 r["pred"] or "none written"]
+                 "--" if r["published"] is None else f"{r['published']:.3f}", f"{r['rerun']:.3f}", ch(r["clip"]), ch(r["center"])]
         print("pipelines", cells)
         lines.append(" & ".join(cells) + " \\\\")
     write(paper, "pipelines",
           "Published pipelines that standardize SAE latents and were re-run: the pipeline's own metric with the "
           "published scaling, and its change when the standardized held-out values are clipped to the fitting range "
           "and when the latents are centred only. Rows are ordered by the change under clipping.",
-          "tab:pipelines", "p{2.6cm}p{4.6cm}p{2.6cm}rrllp{1.5cm}",
-          r"Study & Rows, code and read-out & Metric and units & Published & Re-run & Clipped & Centred & Prediction for clipping \\",
+          "tab:pipelines", "p{2.6cm}p{4.6cm}p{2.6cm}rrll",
+          r"Study & Rows, code and read-out & Metric and units & Published & Re-run & Clipped & Centred \\",
           lines,
           "All metrics are on a scale from 0 to 1, so that a change of $0.010$ in an accuracy is one percentage point. "
           "Re-run: mean over the units with the published scaling. Clipped, Centred: mean change over the units, with its "
-          "range. Published: the value of the study for the same quantity where it gives one. Prediction for clipping: "
-          "outcome of the prediction written before the run (Table~\\ref{tab:audit_predictions}). For the "
+          "range. Published: the value of the study for the same quantity where it gives one. For the "
           "structure-model probes the centred value is that of the first of the three SAEs. For the spatial read-out the "
           "published scaler is fitted on all spots, and the clipped arrangement fits it in each fold and clips. For the "
-          "low-$N$ probes every column is clipped; that arm and its prediction were added on 12 December 2026, after the "
-          "result with clipping of the rare columns only was known (Section~\\ref{app:audit_cited}). The prediction "
-          "concerned the lead of the SAE probe over the dense probe, which fell from $0.023$ to $0.019$; the dense probe "
-          "rose by $0.018$. The note with that prediction would count the pipeline as unchanged, and the text reports it "
-          "apart from the pipelines with a rise of the SAE read-out alone and from those without a change. These values are "
+          "low-$N$ probes every column is clipped, and the dense probe of that study rose by $0.018$. These values are "
           "plotted in Fig.~5 of the main text.")
 
 

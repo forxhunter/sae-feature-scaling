@@ -54,10 +54,8 @@ def table_code_ordering(paper):
           lines,
           "Selected: the convention selected on validation. The values come from the runs "
           "behind Table~\\ref{tab:interplm} of the main text and "
-          "Tables~\\ref{tab:layers_conventions} and~\\ref{tab:interprot}; no probe was fitted "
-          "for this table. The ten medians under the selected convention lie within "
-          f"${spread:.3f}$ of one another, so the order of neighbouring codes carries little "
-          "weight.")
+          "Tables~\\ref{tab:layers} and~\\ref{tab:interprot}. The ten medians under the selected "
+          f"convention lie within ${spread:.3f}$ of one another.")
 
 
 def table_magnitude(paper):

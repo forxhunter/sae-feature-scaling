@@ -300,7 +300,8 @@ not in this repository because of their size (about 8 GB). The stores are regene
 
 The earlier scripts (`study1` to `study12`, `scaleup_*.py`, `analyze_*.py`,
 `run_single_pass_evaluation.py`) hold the exploratory two-objective analysis and the
-protocol of the first version of the study, both of which are reported in the ESI.
+protocol of the first version of the study. Neither is part of the revised paper; their
+outputs are kept here as a record.
 Several of them set a `ROOT` path at the top that has to be changed to the location of
 the data.
 

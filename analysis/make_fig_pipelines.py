@@ -155,7 +155,7 @@ def main() -> None:
     n = len(R)
     height = 0.32 * n + 0.95
     fig, ax = plt.subplots(figsize=(6.9, height))
-    fig.subplots_adjust(left=0.415, right=0.885, top=1 - 0.42 / height, bottom=0.42 / height)
+    fig.subplots_adjust(left=0.415, right=0.975, top=1 - 0.42 / height, bottom=0.42 / height)
     style(ax)
     ax.grid(axis="y", visible=False)
     ys = np.arange(n)[::-1]
@@ -168,10 +168,6 @@ def main() -> None:
                 color=INK)
         ax.text(-0.02, y - 0.20, r["detail"], transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=7,
                 color=INK2)
-        ax.text(1.03, y, r["pred"] or "none", transform=ax.get_yaxis_transform(), ha="left", va="center", fontsize=7.5,
-                color=INK if r["pred"] else MUTED)
-    ax.text(1.03, n - 0.45, "prediction for\nclipping", transform=ax.get_yaxis_transform(), ha="left", va="bottom",
-            fontsize=7, color=INK2)
     ax.axvline(0, color=INK2, lw=0.6, zorder=1)
     ax.set_yticks([])
     ax.set_ylim(-0.6, n - 0.4)

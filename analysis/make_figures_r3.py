@@ -35,18 +35,17 @@ def fig1(o: Path, fig_dir: Path) -> None:
 
     ax = axes[0]
     style(ax)
-    for pre, col in (("R", AQUA), ("P", ORANGE), ("T", BLUE)):
+    for pre, col, lab in (("R", AQUA, "random projection"), ("P", ORANGE, "pre-Top-$k$ code"),
+                          ("T", BLUE, "Top-$k$ code")):
         ax.scatter(sf[f"{pre}_min_sd"], sf[f"{pre}_live"], s=7, color=col, alpha=0.55,
                    linewidths=0, zorder=3)
+        ax.scatter([], [], s=12, color=col, linewidths=0, label=lab)
     ax.set_xscale("log")
     top = float(sf.R_live.max())
-    ax.set_ylim(-600, top * 1.16)
-    ax.text(float(np.median(sf.R_min_sd)), top * 1.08, "random projection", fontsize=6.2,
-            color=AQUA, ha="center", va="center")
-    ax.text(float(sf.P_min_sd.min()), 600, "pre-Top-$k$ code", fontsize=6.2, color=ORANGE,
-            ha="left", va="center")
-    ax.text(float(np.median(sf.T_min_sd)), float(sf.T_live.max()) + 1800, "Top-$k$ code",
-            fontsize=6.2, color=BLUE, ha="center", va="center")
+    ax.set_ylim(-600, top * 1.42)        # room for the legend above the points
+    ax.set_yticks(np.arange(0, 17501, 2500))
+    ax.legend(loc="upper right", fontsize=6.2, frameon=False, handletextpad=0.1,
+              borderaxespad=0.1, labelspacing=0.35)
     ax.set_xlabel("smallest live standard deviation", fontsize=8, color=INK2)
     ax.set_ylabel("live latents", fontsize=8, color=INK2)
     ax.set_title("(A) live latents", fontsize=8.5, color=INK, pad=4)
@@ -57,16 +56,18 @@ def fig1(o: Path, fig_dir: Path) -> None:
              ("dense $-$ Top-$k$", "dense", "topk")]
     y = np.arange(len(steps))
     ax.axvline(0, color=INK2, lw=0.7, zorder=1)
-    for off, c, col in ((-0.17, "z", ORANGE), (0.17, "nested", BLUE)):
+    for off, c, col, lab in ((-0.17, "z", ORANGE, "per-feature $z$-scoring"),
+                             (0.17, "nested", BLUE, "selected on validation")):
         vals = [np.median(w[k(a, c)] - w[k(b, c)]) for _, a, b in steps]
-        ax.scatter(vals, y + off, s=26, color=col, zorder=4, linewidths=0)
+        ax.scatter(vals, y + off, s=26, color=col, zorder=4, linewidths=0, label=lab)
     ax.set_yticks(y)
     ax.set_yticklabels([s[0] for s in steps], fontsize=7.5)
     ax.invert_yaxis()
     ax.set_xlabel("median cost in held-out $R^2$", fontsize=8, color=INK2)
     ax.set_title("(B) stage costs", fontsize=8.5, color=INK, pad=4)
-    ax.text(0.28, 0.33, "per-feature $z$", fontsize=6.2, color=ORANGE, ha="right", va="center")
-    ax.text(0.06, 1.42, "selected on\nvalidation", fontsize=6.2, color=BLUE, ha="left", va="center")
+    ax.set_ylim(3.3, -0.45)              # room for the legend below the last row
+    ax.legend(loc="lower right", fontsize=6.2, frameon=False, handletextpad=0.1,
+              borderaxespad=0.1, labelspacing=0.35)
 
     ax = axes[2]
     style(ax)

@@ -32,6 +32,10 @@ from summarize_study13 import contrast
 HERE = Path(__file__).resolve().parent
 O = HERE / "outputs"
 MARGIN = 0.0198
+# Group names as they are set beside the y axis (the numbers file keeps the full names).
+HEAD = {"InterPLM $L_1$ codes (ESM-2 650M)": "InterPLM $L_1$ (ESM-2 650M)",
+        "ESMC-6B Top-$k$ codes": "ESMC-6B Top-$k$",
+        "InterProt Top-$k$ codes (ESM-2 650M)": "InterProt Top-$k$ (ESM-2 650M)"}
 S = "position_strict"
 
 
@@ -102,7 +106,7 @@ def main() -> None:
 
     fig, axes = plt.subplots(1, 2, figsize=(6.9, 3.9), sharey=True,
                              gridspec_kw=dict(width_ratios=[1.0, 1.0]))
-    fig.subplots_adjust(left=0.185, right=0.985, top=0.86, bottom=0.17, wspace=0.07)
+    fig.subplots_adjust(left=0.235, right=0.985, top=0.86, bottom=0.17, wspace=0.07)
 
     ax = axes[0]
     style(ax)
@@ -117,15 +121,15 @@ def main() -> None:
     ax.axvline(0, color=INK2, lw=0.6, zorder=0)
     ax.set_xlim(-0.03, 0.82)
     ax.set_xlabel("dense input $-$ code, median held-out $R^2$", fontsize=7.5, color=INK2)
-    ax.set_yticks(ys)
-    ax.set_yticklabels(ticks, fontsize=7, color=INK)
+    # the group names are tick labels of their own, set in italics above each group
+    ax.set_yticks(ys + [yy for yy, _ in heads])
+    ax.set_yticklabels(ticks + [HEAD[grp] for _, grp in heads], fontsize=7, color=INK)
+    for lab in ax.get_yticklabels()[len(ys):]:
+        lab.set_style("italic")
     ax.tick_params(axis="y", length=0)
-    for yy, grp in heads:
-        ax.text(-0.03, yy, grp, fontsize=7, color=INK, ha="left", va="center", style="italic",
-                transform=ax.get_yaxis_transform(), clip_on=False)
-    ax.text(-0.36, 1.07, "A", transform=ax.transAxes, fontsize=9, color=INK, fontweight="bold")
+    fig.text(0.012, 0.908, "A", fontsize=9, color=INK, fontweight="bold")
     ax.scatter([], [], s=17, color=ORANGE, label="per-feature $z$-scoring")
-    ax.scatter([], [], s=17, color=BLUE, label="scaling selected on validation")
+    ax.scatter([], [], s=17, color=BLUE, label="selected on validation")
     ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, fontsize=6.5,
               frameon=False, handletextpad=0.2, columnspacing=1.0, borderaxespad=0.1)
 
@@ -142,8 +146,6 @@ def main() -> None:
                        zorder=3, linewidths=0.9)
     ax.axvline(MARGIN, color=GRID, lw=0.0)
     ax.axvline(MARGIN, color=INK2, lw=0.6, ls=(0, (3, 2)), zorder=0)
-    ax.text(MARGIN * 1.15, min(ys) - 0.55, "margin\n0.0198", fontsize=6.0, color=INK2, ha="left",
-            va="center")
     ax.axvline(0, color=INK2, lw=0.6, zorder=0)
     ax.set_xlim(-0.0015, 1.0)
     ax.set_xticks([0, 0.001, 0.01, 0.1, 1.0])
@@ -155,9 +157,14 @@ def main() -> None:
     ax.scatter([], [], s=17, color=INK2, label="random folds")
     ax.scatter([], [], s=17, facecolors="white", edgecolors=INK2, linewidths=0.9,
                label="positions held out")
-    ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, fontsize=6.5,
-              frameon=False, handletextpad=0.2, columnspacing=1.0, borderaxespad=0.1)
-    ax.set_ylim(min(ys) - 0.9, max(ys) + 1.3)
+    first = ax.legend(loc="lower left", bbox_to_anchor=(0.0, 1.0), ncol=2, fontsize=6.5,
+                      frameon=False, handletextpad=0.2, columnspacing=1.0, borderaxespad=0.1)
+    ax.add_artist(first)
+    line = plt.Line2D([], [], color=INK2, lw=0.6, ls=(0, (3, 2)),
+                      label=f"margin, {MARGIN}")
+    ax.legend(handles=[line], loc="lower right", fontsize=6.5, frameon=False, handlelength=1.6,
+              handletextpad=0.4, borderaxespad=0.2)
+    ax.set_ylim(min(ys) - 1.75, max(ys) + 1.3)
 
     fig.savefig(args.fig_dir / "figure_released_v20.pdf")
     fig.savefig(args.fig_dir / "figure_released_v20.png", dpi=200)

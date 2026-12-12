@@ -38,7 +38,8 @@ Prediction: the block-60 medians change by less than 0.01. Outcome: four of the 
 medians changed by more than 0.01 (largest 0.060), and all twelve arms were identical in only
 4 of 84 assays. The medians of the paired differences changed less (apparent encoding loss
 under z-scoring 0.223 before, 0.201 after). The prediction failed. All position-held-out
-results in the paper use the site-disjoint block, and the ESI gives both versions.
+results in the paper use the site-disjoint block, and the earlier values are in
+`round3_numbers.txt`.
 
 ## E3. float32 repeat at blocks 20, 40, 70
 
@@ -51,9 +52,10 @@ results in the paper use the site-disjoint block, and the ESI gives both version
 Block 40 failed two criteria. The median R2 of its pre-Top-k code under the selected
 convention is 0.479 in float16 and 0.495 in float32; the paired change per assay has a median
 absolute value of 0.0003, 9 of 84 assays change by more than 0.01, and the three median paired
-differences agree within 0.0021. By the decision rule the precision section reports the
-failure, and the main text says that rare latents are not a float16 product for blocks 20,
-60 and 70 only.
+differences agree within 0.0021. The decision rule asked for the failure to be reported in
+the precision section of the paper. The paper as revised for length makes its float32
+statements for block 60 only, so the failure is reported here and in `study19_numbers.txt`;
+this is a departure from the rule.
 
 ## E4. k selected inside the folds (block 60)
 
@@ -112,7 +114,7 @@ pre-Top-k code (16 of 84 assays differ by more than 1e-6, two by more than 1e-3)
 tolerance is 1e-3 on the scaled duality gap. The reported
 tables keep the runs with the limit of 2,000 and 20 penalties. Numbers: outputs/study20_numbers.txt.
 
-## E6. Ranking analysis of ESI Section S9
+## E6. Two-objective ranking analysis (removed from the paper in the revision)
 
 | Prediction | Outcome | Held? |
 |---|---|---|
@@ -150,4 +152,4 @@ the released code trails the dense input under z-scoring by 0.011, 0.000, 0.099 
 centring by -0.002, -0.006, 0.005. At layer 32 the gap moves by 0.094 between z-scoring and centring
 and from 0.099 to 0.015 between z-scoring and the selected convention. Both are below the 0.1
 of the decision rule, which did not name a fold design; this is the case closest to the
-threshold, and it is reported in the Results and in the ESI.
+threshold; the Results give the gap under z-scoring.

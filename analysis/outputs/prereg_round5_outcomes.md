@@ -103,8 +103,8 @@ L1 code of ESM-2 layer 24, dense input minus code (median, 95% interval):
   +0.001 at the full size. Difference of the medians: +0.012, +0.021, +0.015, +0.012 and
   -0.000. Every paired value and interval is below the margin of 0.0198.
 - Decision rule: the z-scored gap of the L1 code exceeds the margin of 0.0198 at every
-  size, with every interval above it. The abstract and the Conclusions give the gap at 96
-  rows (1.18) and at the full size (0.39). No size is below the margin, so the
+  size, with every interval above it. The Results give the gap at every reduced size and
+  at the full size (0.39). No size is below the margin, so the
   recommendation is not limited by size. The gap is larger at every reduced size than at
   the full size (paired +2.286, +0.493, +0.699, +0.227 at 48 to 384 rows) and is not
   monotone in the size (1.659 at 192 rows, 1.177 at 96). Because P6 failed, the text adds
@@ -131,7 +131,7 @@ at 48 to 384 rows and 0.295 at the full size; under the selected convention 0.22
    less at every layer. The plan exempts z-scored arms from the 1e-5 criterion.
 4. P6 and P7 are worded as statements about a median (a difference of medians) and can
    also be read as medians of paired differences, the statistic of the rest of the paper.
-   Both readings are given above, and the manuscript gives both. Both predictions fail
+   Both readings are given above. Both predictions fail
    under either reading; the sizes differ. P6: 48 and 96 rows by the wording of the plan,
    and also 192 rows in the paired reading. P7: the four reduced sizes by the wording of
    the plan (0.021 at 96 rows is above the margin of 0.0198), and 48 to 192 rows in the

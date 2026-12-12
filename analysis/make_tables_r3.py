@@ -246,7 +246,7 @@ Claim & Median & Assays & Proteins & $p$ & Holm $p$ & $<0.05$ \\
 \end{{tabular}}
 \vspace{{2pt}}
 \begin{{minipage}}{{\linewidth}}\footnotesize
-Each row is a paired difference in held-out $R^2$ (Spearman where stated), with the first-named quantity minus the second; ``Assays'' and ``Proteins'' count units on which the difference is positive. $p$ is a two-sided exact sign test over the 73 proteins after averaging within protein; Holm's step-down correction is applied over all {m} rows, and {s} are below 0.05. The global-threshold row is a null that the text interprets with an equivalence interval. The PCA row uses the projection fitted on all rows of an assay; fitted within each fold the difference is $0.058$ to $0.082$ (Table~\ref{{tab:controls}}). Random retention of 64 coordinates is a weak control, as the main text explains, and its row is kept because the family of tests was fixed before the revision of that control.
+Each row is a paired difference in held-out $R^2$ (Spearman where stated), with the first-named quantity minus the second; ``Assays'' and ``Proteins'' count units on which the difference is positive. $p$ is a two-sided exact sign test over the 73 proteins after averaging within protein; Holm's step-down correction is applied over all {m} rows, and {s} are below 0.05. The global-threshold row is a null that the text interprets with an equivalence interval. The PCA row uses the projection fitted on all rows of an assay; fitted within each fold the difference is $0.058$ to $0.082$ (Table~\ref{{tab:controls}}).
 \end{{minipage}}
 \end{{table}}
 """

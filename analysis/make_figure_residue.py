@@ -29,6 +29,7 @@ REPS = (("dense", "dense input", GREEN), ("l1", "$L_1$ code (InterPLM)", ORANGE)
         ("topk", "Top-$k$ code (InterProt)", BLUE))
 CONVS = (("none", "-", "no scaling"), ("z", "--", "per-feature $z$-scoring"),
          ("zclip", ":", "$z$-scoring, held-out values clipped"))
+BASE_LS = (0, (6, 2, 1, 2))      # dash-dot: the share of the largest class
 
 
 def main() -> None:
@@ -59,14 +60,14 @@ def main() -> None:
         ax.set_xlabel("training proteins", fontsize=7.5, color=INK2)
         ax.set_title(title, loc="left", fontsize=7.5, color=INK)
         ax.tick_params(axis="x", labelsize=6.5)
-        ax.axhline(0.427, color=INK2, lw=0.6, ls=(0, (1, 2)), zorder=0)
-    axes[2].text(1000, 0.431, "largest class", fontsize=6, color=INK2, ha="right", va="bottom")
+        ax.axhline(0.427, color=INK2, lw=0.7, ls=BASE_LS, zorder=0)
     axes[0].set_ylabel("accuracy on CB513", fontsize=7.5, color=INK2)
     axes[0].set_ylim(0.38, 0.81)
     h = [plt.Line2D([], [], color=c, lw=1.6, label=l) for _, l, c in REPS]
     h += [plt.Line2D([], [], color=INK2, lw=1.2, ls=ls, label=l) for _, ls, l in CONVS]
-    fig.legend(handles=h, loc="upper center", ncol=3, fontsize=6.5, frameon=False,
-               columnspacing=1.4, handlelength=2.4, bbox_to_anchor=(0.53, 1.0))
+    h += [plt.Line2D([], [], color=INK2, lw=0.7, ls=BASE_LS, label="share of the largest class")]
+    fig.legend(handles=h, loc="upper center", ncol=4, fontsize=6.5, frameon=False,
+               columnspacing=1.3, handlelength=2.4, bbox_to_anchor=(0.53, 1.0))
     fig.savefig(args.fig_dir / "figure_residue_v20.pdf")
     fig.savefig(args.fig_dir / "figure_residue_v20.png", dpi=200)
     print("wrote", args.fig_dir / "figure_residue_v20.pdf")

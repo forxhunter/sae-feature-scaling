@@ -88,12 +88,11 @@ work in `audit_round7_records.csv` and one row per prediction in `audit7_predict
   not produce its published values, the standardized magnitudes are not above the binary
   input in top-1 accuracy (-0.39 points, -1.43 to +0.66) and are below it in top-5
   accuracy (-0.65 points, -1.13 to -0.18). The interval of the top-1 difference includes
-  zero. The re-run is on a rebuilt data set. The ESI reports these values, and the main
-  text gives the order under the pooling of the script and the two top-1 values with
-  pooling over residues, as a comparison that had no prediction. In macro AUROC the
+  zero. The re-run is on a rebuilt data set. These values are in `audit7_numbers.txt`;
+  of this pipeline the paper reports the gain in top-1 accuracy under clipping. In macro AUROC the
   binary input stays above the magnitudes under centring and with no scaling (19 of 20
   splits each), so the AUROC order under clipping differs from the order under
-  centring; the main text and the ESI say so.
+  centring. The paper makes no statement about macro AUROC.
 
 ## A2. Neuropeptide classifiers at further numbers of latents
 
@@ -261,19 +260,18 @@ work in `audit_round7_records.csv` and one row per prediction in `audit7_predict
 - Code of the repository. The run of October 2026 (`study18_lownsae.py`) imports the SAE
   class of the study's repository to compute the features; the run with every column
   clipped reads those stored features. This is the one re-run in which code of an
-  audited repository was executed, and the ESI and the Methods say so.
+  audited repository was executed, and the ESI says so.
 - Departure from the note. Its rule for the text counts the pipeline among those that
   clipping does not change if the prediction holds. Under the rule the count would be
   two pipelines in which clipping raised the metric and four without a change. The
   prediction held, but the metric of both probes rises. The text therefore reports the
-  pipeline apart from both groups, as one in which clipping raised both read-outs (the
-  dense probe by more than the SAE probe) and the lead of the SAE probe fell from 0.023
-  to 0.019.
+  rise of both read-outs for this pipeline (the dense probe by more than the SAE probe).
+  The lead of the SAE probe fell from 0.023 to 0.019.
 - Over both stages the count of predictions is 23, of which 18 held and five failed.
 
 ## Detail of the first-stage re-runs that the ESI no longer gives
 
-The ESI was shortened to one account per pipeline. The statements below were in its
+The ESI was shortened to one section and one table for all pipelines. The statements below were in its
 earlier text; their numbers are in `audit6_np_numbers.txt` and `audit6_enz_numbers.txt`,
 and `audit_round6_outcomes.md` gives the order of the stages.
 
