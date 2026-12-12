@@ -1,0 +1,122 @@
+#### Enzyme-function classifier on mean-pooled ESMC-6B layer-60 codes (audit6_enz_probe.py)
+fetched (UTC): 2026-12-11T19:05:20Z
+EC1: available 24302, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC2: available 73998, fetched 2500 (cap 2500); UniProt release 2026_04 04-November-2026
+EC3: available 41899, fetched 2500 (cap 2500); UniProt release 2026_04 04-November-2026
+EC4: available 22146, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC5: available 14007, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC6: available 25727, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC7: available 10490, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+cleaning: total 12500, kept 11368, x_or_u 27, short_ec 343, short_row 19, duplicate 743
+after the length filter: 10237; EC subclasses: 239; selected: 5013 (published: 4,868 proteins in 161 subclasses with at least five proteins)
+published top-1 accuracy: binary 0.7885, standardized magnitudes 0.8337, both concatenated 0.8563 (4,868 proteins, 161 classes, 3,894 training and 974 test proteins)
+pooling padded, split seed 42: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 217 (1.3%), in at most ten 4, in one 0, in none 0; held-out values outside the fitting range 4054 (0.025%); largest |standardized held-out value| 15690.6, after clipping 62.3
+  binary: top-1 0.8045, top-5 0.8920, AUROC 0.9732, training top-1 0.9864, iterations 80
+  published scaling: top-1 0.8395, top-5 0.9115, AUROC 0.9492, training top-1 1.0000, iterations 73
+  clipped: top-1 0.8549, top-5 0.9136, AUROC 0.9752, training top-1 1.0000, iterations 73; top-1 minus published scaling +1.54 points (+15 proteins)
+  centred: top-1 0.8426, top-5 0.9146, AUROC 0.9695, training top-1 0.9812, iterations 206; top-1 minus published scaling +0.31 points (+3 proteins)
+  unscaled: top-1 0.8426, top-5 0.9136, AUROC 0.9683, training top-1 0.9810, iterations 485; top-1 minus published scaling +0.31 points (+3 proteins)
+  standardized magnitudes minus binary, top-1: +3.50 points; clipped minus binary +5.04; centred minus binary +3.81; unscaled minus binary +3.81
+pooling padded, split seed 0: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 211 (1.3%), in at most ten 5, in one 0, in none 0; held-out values outside the fitting range 3826 (0.024%); largest |standardized held-out value| 16141.1, after clipping 62.3
+  binary: top-1 0.8179, top-5 0.8961, AUROC 0.9686, training top-1 0.9853, iterations 73
+  published scaling: top-1 0.8374, top-5 0.9156, AUROC 0.9501, training top-1 1.0000, iterations 63
+  clipped: top-1 0.8549, top-5 0.9198, AUROC 0.9794, training top-1 1.0000, iterations 63; top-1 minus published scaling +1.75 points (+17 proteins)
+  centred: top-1 0.8364, top-5 0.9177, AUROC 0.9694, training top-1 0.9822, iterations 210; top-1 minus published scaling -0.10 points (-1 proteins)
+  unscaled: top-1 0.8385, top-5 0.9167, AUROC 0.9694, training top-1 0.9820, iterations 500; top-1 minus published scaling +0.10 points (+1 proteins)
+  standardized magnitudes minus binary, top-1: +1.95 points; clipped minus binary +3.70; centred minus binary +1.85; unscaled minus binary +2.06
+pooling padded, split seed 1: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 216 (1.3%), in at most ten 5, in one 0, in none 0; held-out values outside the fitting range 3997 (0.025%); largest |standardized held-out value| 2826.6, after clipping 62.3
+  binary: top-1 0.7747, top-5 0.8776, AUROC 0.9627, training top-1 0.9861, iterations 76
+  published scaling: top-1 0.8148, top-5 0.8961, AUROC 0.9516, training top-1 1.0000, iterations 69
+  clipped: top-1 0.8210, top-5 0.9023, AUROC 0.9715, training top-1 1.0000, iterations 69; top-1 minus published scaling +0.62 points (+6 proteins)
+  centred: top-1 0.8200, top-5 0.9064, AUROC 0.9624, training top-1 0.9828, iterations 216; top-1 minus published scaling +0.51 points (+5 proteins)
+  unscaled: top-1 0.8200, top-5 0.9064, AUROC 0.9621, training top-1 0.9828, iterations 500; top-1 minus published scaling +0.51 points (+5 proteins)
+  standardized magnitudes minus binary, top-1: +4.01 points; clipped minus binary +4.63; centred minus binary +4.53; unscaled minus binary +4.53
+pooling padded, split seed 2: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 211 (1.3%), in at most ten 5, in one 0, in none 0; held-out values outside the fitting range 3687 (0.023%); largest |standardized held-out value| 3775.5, after clipping 62.3
+  binary: top-1 0.7994, top-5 0.8889, AUROC 0.9622, training top-1 0.9861, iterations 71
+  published scaling: top-1 0.8354, top-5 0.9012, AUROC 0.9461, training top-1 1.0000, iterations 72
+  clipped: top-1 0.8457, top-5 0.9033, AUROC 0.9672, training top-1 1.0000, iterations 72; top-1 minus published scaling +1.03 points (+10 proteins)
+  centred: top-1 0.8364, top-5 0.9053, AUROC 0.9570, training top-1 0.9817, iterations 189; top-1 minus published scaling +0.10 points (+1 proteins)
+  unscaled: top-1 0.8374, top-5 0.9023, AUROC 0.9574, training top-1 0.9815, iterations 500; top-1 minus published scaling +0.21 points (+2 proteins)
+  standardized magnitudes minus binary, top-1: +3.60 points; clipped minus binary +4.63; centred minus binary +3.70; unscaled minus binary +3.81
+pooling padded, split seed 3: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 213 (1.3%), in at most ten 5, in one 0, in none 0; held-out values outside the fitting range 3990 (0.025%); largest |standardized held-out value| 22310.0, after clipping 62.3
+  binary: top-1 0.8014, top-5 0.8951, AUROC 0.9584, training top-1 0.9853, iterations 77
+  published scaling: top-1 0.8405, top-5 0.9064, AUROC 0.9562, training top-1 1.0000, iterations 62
+  clipped: top-1 0.8498, top-5 0.9126, AUROC 0.9693, training top-1 1.0000, iterations 62; top-1 minus published scaling +0.93 points (+9 proteins)
+  centred: top-1 0.8395, top-5 0.9177, AUROC 0.9564, training top-1 0.9830, iterations 227; top-1 minus published scaling -0.10 points (-1 proteins)
+  unscaled: top-1 0.8395, top-5 0.9126, AUROC 0.9561, training top-1 0.9835, iterations 500; top-1 minus published scaling -0.10 points (-1 proteins)
+  standardized magnitudes minus binary, top-1: +3.91 points; clipped minus binary +4.84; centred minus binary +3.81; unscaled minus binary +3.81
+pooling residues, split seed 42: proteins 4858, classes 164, training 3886, test 972; of 16,384 latents nonzero in fewer than 1% of the training proteins 233 (1.4%), in at most ten 5, in one 0, in none 0; held-out values outside the fitting range 3783 (0.024%); largest |standardized held-out value| 12793.4, after clipping 62.2
+  binary: top-1 0.8333, top-5 0.9146, AUROC 0.9797, training top-1 0.9977, iterations 41
+  published scaling: top-1 0.8344, top-5 0.9126, AUROC 0.9535, training top-1 1.0000, iterations 61
+  clipped: top-1 0.8570, top-5 0.9146, AUROC 0.9796, training top-1 1.0000, iterations 61; top-1 minus published scaling +2.26 points (+22 proteins)
+  centred: top-1 0.8508, top-5 0.9198, AUROC 0.9738, training top-1 0.9889, iterations 106; top-1 minus published scaling +1.65 points (+16 proteins)
+  unscaled: top-1 0.8477, top-5 0.9208, AUROC 0.9725, training top-1 0.9889, iterations 271; top-1 minus published scaling +1.34 points (+13 proteins)
+  standardized magnitudes minus binary, top-1: +0.10 points; clipped minus binary +2.37; centred minus binary +1.75; unscaled minus binary +1.44
+mean over the 5 splits of the padded pooling:
+  binary: top-1 79.96% (range 77.47 to 81.79), AUROC 0.9650; top-1 minus published scaling -3.40 points (range -4.01 to -1.95; higher in 0, lower in 5 of 5 splits); AUROC minus published scaling +0.0144 (range +0.0022 to +0.0240)
+  published scaling: top-1 83.35% (range 81.48 to 84.05), AUROC 0.9507
+  clipped: top-1 84.53% (range 82.10 to 85.49), AUROC 0.9725; top-1 minus published scaling +1.17 points (range +0.62 to +1.75; higher in 5, lower in 0 of 5 splits); AUROC minus published scaling +0.0219 (range +0.0130 to +0.0293)
+  centred: top-1 83.50% (range 82.00 to 84.26), AUROC 0.9629; top-1 minus published scaling +0.14 points (range -0.10 to +0.51; higher in 3, lower in 2 of 5 splits); AUROC minus published scaling +0.0123 (range +0.0002 to +0.0203)
+  unscaled: top-1 83.56% (range 82.00 to 84.26), AUROC 0.9627; top-1 minus published scaling +0.21 points (range -0.10 to +0.51; higher in 4, lower in 1 of 5 splits); AUROC minus published scaling +0.0120 (range -0.0001 to +0.0193)
+  published scaling minus binary, top-1: mean +3.40 points (range +1.95 to +4.01; higher in 5 of 5 splits)
+  clipped minus binary, top-1: mean +4.57 points (range +3.70 to +5.04; higher in 5 of 5 splits)
+  centred minus binary, top-1: mean +3.54 points (range +1.85 to +4.53; higher in 5 of 5 splits)
+  unscaled minus binary, top-1: mean +3.60 points (range +2.06 to +4.53; higher in 5 of 5 splits)
+
+#### Post hoc: clipping restricted by the frequency of the latent (audit6_enz_probe.py --posthoc)
+mean over the 5 splits of the padded pooling:
+  published scaling: top-1 83.35% (range 81.48 to 84.05), AUROC 0.9507
+  clipped: top-1 84.53% (range 82.10 to 85.49), AUROC 0.9725; top-1 minus published scaling +1.17 points (range +0.62 to +1.75; higher in 5, lower in 0 of 5 splits); AUROC minus published scaling +0.0219 (range +0.0130 to +0.0293)
+  clipped, latents below 1% only: top-1 83.48% (range 81.58 to 84.16), AUROC 0.9527; top-1 minus published scaling +0.12 points (range +0.00 to +0.21; higher in 4, lower in 0 of 5 splits); AUROC minus published scaling +0.0021 (range -0.0000 to +0.0040)
+  clipped, latents at or above 1% only: top-1 84.20% (range 81.69 to 85.19), AUROC 0.9705; top-1 minus published scaling +0.84 points (range +0.21 to +1.44; higher in 5, lower in 0 of 5 splits); AUROC minus published scaling +0.0199 (range +0.0130 to +0.0264)
+  split seed 42: held-out values outside the fitting range 4054, of which in latents below 1% 64; standardized held-out values above 62.3 in absolute value 611, of which in latents below 1% 26; latents with such a value 530, of which below 1% 24; largest |standardized held-out value| in latents below 1% 1036, in the others 15691
+  split seed 0: held-out values outside the fitting range 3826, of which in latents below 1% 55; standardized held-out values above 62.3 in absolute value 682, of which in latents below 1% 29; latents with such a value 587, of which below 1% 21; largest |standardized held-out value| in latents below 1% 2502, in the others 16141
+  split seed 1: held-out values outside the fitting range 3997, of which in latents below 1% 60; standardized held-out values above 62.3 in absolute value 765, of which in latents below 1% 29; latents with such a value 631, of which below 1% 24; largest |standardized held-out value| in latents below 1% 1777, in the others 2827
+  split seed 2: held-out values outside the fitting range 3687, of which in latents below 1% 50; standardized held-out values above 62.3 in absolute value 527, of which in latents below 1% 26; latents with such a value 486, of which below 1% 24; largest |standardized held-out value| in latents below 1% 1096, in the others 3776
+  split seed 3: held-out values outside the fitting range 3990, of which in latents below 1% 51; standardized held-out values above 62.3 in absolute value 566, of which in latents below 1% 19; latents with such a value 509, of which below 1% 17; largest |standardized held-out value| in latents below 1% 312, in the others 22310
+  share of the held-out values outside the fitting range whose standardized value exceeds 62.3: 14 to 19% over the splits
+  share of the top-1 gain of full clipping reached by 'clipped, latents below 1% only': 11%
+  share of the top-1 gain of full clipping reached by 'clipped, latents at or above 1% only': 72%
+  the two restricted arms add up to 0.97 of 1.17 points; 0.21 points (18%) appear only when both sets are clipped
+  split seed 0: held-out proteins gained by clipping the latents below 1% only +1, the others only +14, all +17
+  split seed 1: held-out proteins gained by clipping the latents below 1% only +1, the others only +2, all +6
+  split seed 2: held-out proteins gained by clipping the latents below 1% only +2, the others only +6, all +10
+  split seed 3: held-out proteins gained by clipping the latents below 1% only +0, the others only +9, all +9
+  split seed 42: held-out proteins gained by clipping the latents below 1% only +2, the others only +10, all +15
+
+#### Second post hoc note: the concatenated input and the latents with extreme held-out values (audit6_enz_probe.py --combined)
+published values of the study: top-1 0.7885 (binary), 0.8337 (magnitudes), 0.8563 (concatenated); AUROC 0.9740, 0.9442, 0.9694 (paper/benchmark_microbial_final.json at commit 3438608)
+in the published code the scaler of the concatenated input is fitted on all proteins before the split (poc/benchmark_microbial.py, lines 184 to 186) and the scaler of the magnitudes alone on the training proteins (lines 147 to 150)
+  split seed 42, concatenated, scaler fitted on all proteins (published): top-1 0.8508, top-5 0.9146, AUROC 0.9761, training top-1 1.0000, iterations 68, held-out values outside the range of the training values 4054, largest |standardized held-out value| 69.7
+  split seed 42, concatenated, scaler fitted on the training proteins: top-1 0.8405, top-5 0.9095, AUROC 0.9481, training top-1 1.0000, iterations 77, held-out values outside the range of the training values 4054, largest |standardized held-out value| 15690.6
+  split seed 42, concatenated, scaler fitted on the training proteins, clipped: top-1 0.8601, top-5 0.9146, AUROC 0.9754, training top-1 1.0000, iterations 77, held-out values outside the range of the training values 0, largest |standardized held-out value| 62.3
+mean over the 5 splits of the padded pooling:
+  concatenated, scaler fitted on all proteins (published): top-1 84.32% (range 82.10 to 85.08), AUROC 0.9727
+  concatenated, scaler fitted on the training proteins: top-1 83.40% (range 81.48 to 84.05), AUROC 0.9519; top-1 minus the published arrangement -0.93 points (range -1.13 to -0.62; higher in 0, lower in 5 of 5 splits); AUROC -0.0208 (range -0.0282 to -0.0138)
+  concatenated, scaler fitted on the training proteins, clipped: top-1 84.53% (range 82.20 to 86.01), AUROC 0.9733; top-1 minus the published arrangement +0.21 points (range -0.21 to +0.93; higher in 4, lower in 1 of 5 splits); AUROC +0.0006 (range -0.0007 to +0.0026)
+differences in top-1 accuracy, points (published: concatenated minus magnitudes +2.26, concatenated minus binary +6.78):
+  concatenated as published minus magnitudes as published: split seed 42 +1.13; mean +0.97 (range +0.62 to +1.34; higher in 5, lower in 0 of 5 splits)
+  concatenated minus magnitudes, both with the scaler fitted on the training proteins: split seed 42 +0.10; mean +0.04 (range -0.41 to +0.31; higher in 3, lower in 1 of 5 splits)
+  concatenated minus magnitudes, both clipped: split seed 42 +0.51; mean +0.00 (range -0.41 to +0.51; higher in 3, lower in 2 of 5 splits)
+  concatenated as published minus clipped magnitudes: split seed 42 -0.41; mean -0.21 (range -0.41 to +0.00; higher in 0, lower in 3 of 5 splits)
+  concatenated as published minus binary: split seed 42 +4.63; mean +4.36 (range +3.29 to +4.63; higher in 5, lower in 0 of 5 splits)
+  concatenated with the scaler fitted on the training proteins minus binary: split seed 42 +3.60; mean +3.44 (range +2.16 to +4.01; higher in 5, lower in 0 of 5 splits)
+  concatenated with the scaler fitted on the training proteins and clipped minus binary: split seed 42 +5.56; mean +4.57 (range +3.40 to +5.56; higher in 5, lower in 0 of 5 splits)
+order of the inputs in macro AUROC (published: binary 0.9740 above magnitudes 0.9442):
+  binary minus magnitudes with the published scaling: split seed 42 +0.0240; mean +0.0144 (range +0.0022 to +0.0240; binary higher in 5 of 5 splits)
+  binary minus clipped magnitudes: split seed 42 -0.0020; mean -0.0075 (range -0.0108 to -0.0020; binary higher in 0 of 5 splits)
+  binary minus centred magnitudes: split seed 42 +0.0037; mean +0.0021 (range -0.0008 to +0.0052; binary higher in 4 of 5 splits)
+  binary minus concatenated as published: split seed 42 -0.0029; mean -0.0076 (range -0.0114 to -0.0029; binary higher in 0 of 5 splits)
+  binary minus concatenated with the scaler fitted on the training proteins: split seed 42 +0.0250; mean +0.0131 (range +0.0025 to +0.0250; binary higher in 5 of 5 splits)
+order of the inputs in top-5 accuracy:
+  magnitudes with the published scaling minus binary: mean +1.63 points (range +1.13 to +1.95; higher in 5 of 5 splits)
+  clipped magnitudes minus binary: mean +2.04 points (range +1.44 to +2.47; higher in 5 of 5 splits)
+  centred magnitudes minus binary: mean +2.24 points (range +1.65 to +2.88; higher in 5 of 5 splits)
+  unscaled magnitudes minus binary: mean +2.04 points (range +1.34 to +2.88; higher in 5 of 5 splits)
+latents at or above 1% of the training proteins with a standardized held-out value above sqrt(n_train):
+  split seed 42: 506 of 16167 latents (3.1%); below 1%: 24 of 217 (11.1%); median share of training proteins in which the former are nonzero 2.9%; of them below 5% 78%, below 10% 97% (all latents at or above 1%: 43% and 67%); ratio of the held-out value to the largest fitting value, median 2.7 (quartiles 1.9 and 4.6)
+  split seed 0: 566 of 16173 latents (3.5%); below 1%: 21 of 211 (10.0%); median share of training proteins in which the former are nonzero 2.8%; of them below 5% 85%, below 10% 98% (all latents at or above 1%: 43% and 67%); ratio of the held-out value to the largest fitting value, median 2.8 (quartiles 1.9 and 4.8)
+  split seed 1: 607 of 16168 latents (3.8%); below 1%: 24 of 216 (11.1%); median share of training proteins in which the former are nonzero 2.9%; of them below 5% 83%, below 10% 98% (all latents at or above 1%: 43% and 67%); ratio of the held-out value to the largest fitting value, median 2.7 (quartiles 1.8 and 4.7)
+  split seed 2: 462 of 16173 latents (2.9%); below 1%: 24 of 211 (11.4%); median share of training proteins in which the former are nonzero 2.7%; of them below 5% 86%, below 10% 98% (all latents at or above 1%: 43% and 67%); ratio of the held-out value to the largest fitting value, median 2.9 (quartiles 1.8 and 4.9)
+  split seed 3: 492 of 16171 latents (3.0%); below 1%: 17 of 213 (8.0%); median share of training proteins in which the former are nonzero 2.9%; of them below 5% 79%, below 10% 96% (all latents at or above 1%: 43% and 67%); ratio of the held-out value to the largest fitting value, median 2.5 (quartiles 1.7 and 4.2)
+  over the splits: median share 2.7 to 2.9%; below 5% 78 to 86%; below 10% 96 to 98%; median ratio 2.5 to 2.9

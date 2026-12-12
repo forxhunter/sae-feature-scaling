@@ -1,0 +1,331 @@
+s2_id,year,title,doi,arxiv,cites,keyword_screen
+b51cfb9db9621124bcea7dbcc75831298ddda3fc,2024,Can sparse autoencoders make sense of gene expression latent variable models?,,2410.11468,interplm+interprot,SAE term in title or abstract
+c6652d7ae7ad517ff2282e26df6034dc0e10a30e,2025,A Unified Theory of Sparse Dictionary Learning in Mechanistic Interpretability: Piecewise Biconvexity and Spurious Minima,,2512.05534,interplm,SAE term in title or abstract
+f2853eaee66f7b5eb043a0246fbb52cf60468008,2025,AbsTopK: Rethinking Sparse Autoencoders For Bidirectional Features,10.48550/arXiv.2510.00404,2510.00404,interplm+interprot,SAE term in title or abstract
+471652ce71d90dad69d45c9228cc1a84e857065b,2025,Automated Neuron Labelling Enables Generative Steering and Interpretability in Protein Language Models,10.48550/arXiv.2507.06458,2507.06458,interplm+interprot,SAE term in title or abstract
+04df3b7cd165199d42eaf55e5201ddbcb5cf8305,2025,Beyond Black Boxes: Enhancing Interpretability of Transformers Trained on Neural Data,,2506.14014,interprot,SAE term in title or abstract
+789b0feddac1bda04ad3e824d705e2d8c15c9096,2025,CXR-LanIC: Language-Grounded Interpretable Classifier for Chest X-Ray Diagnosis,10.48550/arXiv.2510.21464,2510.21464,interplm,SAE term in title or abstract
+9790eb77f0fbedc5188aca003386c937204e8d8a,2025,"Circuits, Features, and Heuristics in Molecular Transformers",10.48550/arXiv.2512.09757,2512.09757,interplm+interprot,SAE term in title or abstract
+01642c96727799f1641aaa0e4a18eef2179877cb,2025,Discovering Interpretable Biological Concepts in Single-cell RNA-seq Foundation Models,10.48550/arXiv.2510.25807,2510.25807,interplm+interprot,SAE term in title or abstract
+c41e29fa41762f8b9cd6647d7d02b4e1cabac11b,2025,Discovering and Steering Interpretable Concepts in Large Generative Music Models,,2505.18186,interplm,SAE term in title or abstract
+3647ebfd05ddba07b59d2f313dbf24a00b3d8a13,2025,Equivariant Sparse Autoencoders: Mechanistic Interpretability of Neural Networks on Symmetric Data,,2511.09432,interplm,SAE term in title or abstract
+b0acc8ded9db6424ae27c14834b3846386028a49,2025,Evaluating SAE interpretability without explanations,10.48550/arXiv.2507.08473,2507.08473,interprot,SAE term in title or abstract
+d3eb6c3a210dd34dcdc76b45830c6ca2fd84759c,2025,FoldSAE: Learning to Steer Protein Folding Through Sparse Representations,,2511.22519,interplm+interprot,SAE term in title or abstract
+2ac42be0b5fb0b61f4be220bbd65322bed59ecbf,2025,"From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",10.1101/2025.02.06.636901,,interplm,SAE term in title or abstract
+fe626a26d6c1e230c8e9292aac34b1ef34117358,2025,From superposition to sparse codes: interpretable representations in neural networks,10.48550/arXiv.2503.01824,2503.01824,interplm,SAE term in title or abstract
+2ea70e3f94b8ec148a280e9e5eee6d5cf1e347f2,2025,GOLF: A Generative AI Framework for Pathogenicity Prediction of Myocilin OLF Variants,10.1101/2025.06.17.660210,,interplm+interprot,SAE term in title or abstract
+6daad254195fe31be54a42fc714be3349bf79dcc,2025,GPT and Prejudice: A Sparse Approach to Understanding Learned Representations in Large Language Models,10.48550/arXiv.2510.01252,2510.01252,interplm,SAE term in title or abstract
+d400508bbba6140b260761024ac63180499f9582,2025,Insights into a radiology-specialised multimodal large language model with sparse autoencoders,10.48550/arXiv.2507.12950,2507.12950,interplm+interprot,SAE term in title or abstract
+e106efac9989c652457097d63339d7f53f488b23,2025,Mechanistic Interpretability of Antibody Language Models Using SAEs,10.48550/arXiv.2512.05794,2512.05794,interplm+interprot,SAE term in title or abstract
+acb1a85efa3cae0daadca2a72c03de5ef0176bec,2025,Mechanistic evidence that motif-gated domain recognition drives contact prediction in protein language models,10.1101/2025.08.22.671739,,interplm+interprot,SAE term in title or abstract
+0544168cf2012e31794a69547a7537994417b47d,2025,Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction,10.64898/2025.12.22.695878,,interplm+interprot,SAE term in title or abstract
+b836b8f0fb338c51424f03ad186deec768a35236,2025,MotifAE Reveals Functional Sequence Patterns from Protein Language Model: Unsupervised Discovery and Interpretability Analysis,10.1101/2025.11.04.686576,,interplm+interprot,SAE term in title or abstract
+a83e67e5eb1dddfd01077ca996a879095d6dc25e,2025,Patch-level phenotype identification via weakly supervised neuron selection in sparse autoencoders for CLIP-derived pathology embeddings.,10.1142/9789819824755_0051,,interplm,SAE term in title or abstract
+c58e1bba9ec91b908c57390230fc9432bf23796e,2025,Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry,10.48550/arXiv.2503.01822,2503.01822,interplm+interprot,SAE term in title or abstract
+a1dc2a0ee413b2e0b8b14d47ba41009f40b19e5b,2025,ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders,10.48550/arXiv.2509.05309,2509.05309,interplm,SAE term in title or abstract
+248d644862529293c629c9f43913b3806ba0906c,2025,Proteins need extra attention: improving the predictive power of protein language models on mutational datasets with hint tokens,10.1093/nargab/lqaf128,,interplm,SAE term in title or abstract
+a8c2f4246a909510d7ea182e77ec7834a5884186,2025,Resurrecting the Salmon: Rethinking Mechanistic Interpretability with Domain-Specific Sparse Autoencoders,10.48550/arXiv.2508.09363,2508.09363,interplm,SAE term in title or abstract
+874f2b6c464def4848eb1c3f9dbb937f94055482,2025,SAE-RNA: A Sparse Autoencoder Model for Interpreting RNA Language Model Representations,10.48550/arXiv.2510.02734,2510.02734,interplm,SAE term in title or abstract
+58ed0d54817f3244753782feccd57b99bb9f3d6f,2025,Sparse Autoencoders Reveal Interpretable Structure in Small Gene Language Models,,2507.07486,interplm,SAE term in title or abstract
+abcfbd83ef28d0f9a0f54a48f101b64ff4f8b89e,2025,Sparse Autoencoders for Low-N Protein Function Prediction and Design,10.48550/arXiv.2508.18567,2508.18567,interplm+interprot,SAE term in title or abstract
+43a780df21151671309326ee8deb06a57657ad28,2025,Towards Interpretable Protein Structure Prediction with Sparse Autoencoders,10.48550/arXiv.2503.08764,2503.08764,interplm+interprot,SAE term in title or abstract
+bbd7642c8a537471fa75358a0bfcfa7898f0fec7,2025,Towards functional annotation with latent protein language model features,10.1101/2025.10.02.680154,,interplm+interprot,SAE term in title or abstract
+cbfacb582ab329b02a73f804a51f2fac3e273f01,2025,Towards mechanistic understanding in a data-driven weather model: internal activations reveal interpretable physical features,10.48550/arXiv.2512.24440,2512.24440,interplm+interprot,SAE term in title or abstract
+8e6b3a504843858cb4a00b70098fad9bccc06ffd,2025,Understanding the Repeat Curse in Large Language Models from a Feature Perspective,10.18653/v1/2025.findings-acl.406,2504.14218,interplm,SAE term in title or abstract
+a7bfe68f2e26d481905c4449ff1bd5a8e0c704fd,2025,Unveiling Latent Knowledge in Chemistry Language Models through Sparse Autoencoders,10.48550/arXiv.2512.08077,2512.08077,interplm,SAE term in title or abstract
+c9b4f7d2d4cc7948a7c98dff4759e1781958d216,2025,"Use Sparse Autoencoders to Discover Unknown Concepts, Not to Act on Known Concepts",10.48550/arXiv.2506.23845,2506.23845,interplm+interprot,SAE term in title or abstract
+250dbcb43628b3d50599e222dc9cf6b90b6bd1ab,2026,A Geometric View for Understanding Concept Learning and Neuron Interpretation in Sparse Autoencoders,10.48550/arXiv.2606.07007,2606.07007,interplm,SAE term in title or abstract
+4e9d65afd98848e7103ec09dc919bf4d4380433e,2026,"A survey detection channel overrides the pixels in an astronomical foundation model, and biases tomographic mean redshifts",10.48550/arXiv.2608.23626,2608.23626,interplm,SAE term in title or abstract
+f227b9a2ce58d118a082d3d94fba0f8346c998fa,2026,A unifying framework from neural superposition to sparse interpretable codes,10.1038/s42256-026-01259-z,,interplm,SAE term in title or abstract
+ddaf93f7c3ef7f6d9c418687811910b4134aedc0,2026,AudioSAE: Towards Understanding of Audio-Processing Models with Sparse AutoEncoders,10.18653/v1/2026.eacl-long.149,2602.05027,interplm,SAE term in title or abstract
+b78f2b1b4820acc96af1bedf80c128c92f84443b,2026,Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints,10.64898/2026.09.27.754758,,esmc6b+interplm,SAE term in title or abstract
+89445d5376367bafb745ee46be7191b7b1990077,2026,CADENCE: A Cardiac Atom Dictionary for Interpretable Neural Concept Extraction from ECG Foundation Models,10.48550/arXiv.2607.25244,2607.25244,interplm+interprot,SAE term in title or abstract
+ff255c0a76086d80870eb62922e6e7445ab9452d,2026,Can neurons speak? Semantic narration of vision at single-cell resolution,,2606.18667,interplm,SAE term in title or abstract
+ab24d699a4b48900157b12f304500c4e5cf979ec,2026,Capsid-specialized protein language models reveal higher-order viral architecture from sequence,10.64898/2026.09.06.749605,,esmc6b+interplm,SAE term in title or abstract
+1e65a8b92cd13c728dbd6155312a910ce5fd2729,2026,Circuit Tracing in Autoregressive Protein Language Models,10.48550/arXiv.2606.16044,2606.16044,interplm+interprot,SAE term in title or abstract
+eaf2ff4b054cb008f519d50f93dcf7ce0bd0f3a3,2026,Complete or Sparse: A Tale of Two Identifiabilities,10.48550/arXiv.2610.20851,2610.20851,interplm,SAE term in title or abstract
+659187819c1ca1aa61816d3b73926bc0a50e38a7,2026,Curated annotations locate biological concepts in protein language models from layers to neurons,10.64898/2026.11.19.767884,,esmc6b+interplm,SAE term in title or abstract
+0334b7e5e0d67d5dce0471dbd84bde41b501573c,2026,"Decode-gLM: Tools to Interpret, Audit, and Steer Genomic Language Models",10.1101/2025.10.31.685860,,interplm,SAE term in title or abstract
+634445e9dcc9015ec4ee0c34f6bfd7043325eae9,2026,ECG-InterpBench: Benchmarking the Interpretability of ECG Foundation Models with Matched-Scale Sparse Autoencoders,10.48550/arXiv.2607.27404,2607.27404,interplm,SAE term in title or abstract
+a8ef125d2e37e3ecd8149cdd09f3f5b49197972b,2026,Evaluating the ability of spatial transcriptomics foundation models to learn multi-scale spatial variation,10.64898/2026.08.01.742217,,interplm+interprot,SAE term in title or abstract
+92b62ecbd7f0dc6ecb7758892dcc23cb775214a6,2026,Generative Latent Priors for Interpreting and Steering Protein Language Models,,2611.09818,interplm+interprot,SAE term in title or abstract
+ca635ab0128964d37565de3ac2591e2e6e337ec0,2026,"Ground-truth evaluation of sparse autoencoder features on spatial, single-cell and language-model embeddings",10.64898/2026.10.27.762296,,interplm,SAE term in title or abstract
+c9a5664fca55f44580ae36d6307d3c91674ce004,2026,Hidden State Genomics: Graph-Based Analysis of Sparse Auto-Encoder Feature Activity in Genomic Language Models,10.64898/2026.05.13.725007,,interplm+interprot,SAE term in title or abstract
+de72a4621dfc5aa566545605a7293af705933796,2026,Improving Variant Effect Prediction by Steering Sparse Mechanistic Features in Protein Language Models,10.64898/2026.05.12.724472,,interplm,SAE term in title or abstract
+5cac41566eb4d0d6112f7d0048c86978d6e17332,2026,Interference Beyond Geometry in Concept Extraction,10.48550/arXiv.2609.35351,2609.35351,interplm+interprot,SAE term in title or abstract
+2dcdde5ffb03576576d7b9e0f584d27414340480,2026,Interpretable enzyme function prediction via sparse autoencoder features of ESMC across the microbial protein universe,,2606.12209,esmc6b+interplm+interprot,SAE term in title or abstract
+f3897bfaa49d76460f21d958e3d9f158bb37d0a5,2026,Interpreting Latent Protein Language Model Features with Geometric Annotations,10.48550/arXiv.2608.26419,2608.26419,interplm+interprot,SAE term in title or abstract
+4e4606cfeb30a96973a6638041199ffa5bc28588,2026,Mechanistic Interpretability and Causal Feature Steering of Neural Quantum States via Sparse Autoencoders,10.48550/arXiv.2607.01336,2607.01336,interplm+interprot,SAE term in title or abstract
+20471ce3fe0ffc7ce94db7d31bdcddfc4b701ed6,2026,Mechanistic Interpretability for Protein Language Models: A Validation Framework,10.64898/2026.05.29.727021,,interplm,SAE term in title or abstract
+a7c6fe6e5b8be211dee5647e5c1c3bdc7b1d32fa,2026,Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders,10.48550/arXiv.2605.13930,2605.13930,interplm,SAE term in title or abstract
+854912e5e79f2874e510641397347ab75b503bcb,2026,MolX: A Geometric Foundation Model for Protein-Ligand Modelling,10.64898/2026.02.26.708362,,interplm,SAE term in title or abstract
+5018c31c084a2f37a74e353b55df8a70999dfdf7,2026,On the Relationship Between Activation Outliers and Feature Death in Sparse Autoencoders,10.48550/arXiv.2605.31518,2605.31518,interplm+interprot,SAE term in title or abstract
+a0caa88b21cb2a8798972c38416851dc85860d0a,2026,Opening the Black Box of Neural Auction Mechanisms,,2611.01981,interplm,SAE term in title or abstract
+0faa3fe0ded3ccf8efb86bf54778c17dfc8cc03e,2026,PairSAE: Mechanistic Interpretability from Pair Representations in Protein Co-Folding,10.48550/arXiv.2606.27440,2606.27440,interplm+interprot,SAE term in title or abstract
+867845f3a1c28953bae2ca9f1eaee7a97f8a2e2e,2026,Probing and steering biology across Boltz-1s trunk-diffusion boundary,10.48550/arXiv.2608.11475,2608.11475,interplm,SAE term in title or abstract
+cd2f35cff5cb0f07e6ef700bd1a476e9755bb2c8,2026,Protein Circuit Tracing via Cross-layer Transcoders,10.48550/arXiv.2602.12026,2602.12026,interplm+interprot,SAE term in title or abstract
+5ce098054508b3b44bde1afff6df4ef63ed6ac33,2026,SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence,,2611.29368,interplm,SAE term in title or abstract
+6b491ce8c94ea265381fd3b400fac9c68a467124,2026,Sparse Autoencoder Features Causally Influence Active-Site Token Predictions,,2612.07896,interplm+interprot,SAE term in title or abstract
+d16ed171b95105fb47be9b69ec568e23205aca04,2026,Sparse Autoencoders Reveal Interpretable Features in Single-Cell Foundation Models,10.1101/2025.10.22.681631,,interplm+interprot,SAE term in title or abstract
+9031e7a383641095f1cd93ab9fe05de121255c2f,2026,Sparse Autoencoders Reveal Structural and Family-level Features in BiRNA-BERT,10.64898/2026.08.11.744228,,interplm,SAE term in title or abstract
+65458052e64e3ed267c1e667c81ca7c971543c4e,2026,Sparse autoencoder features from InterPLM predict neuropeptide precursors among secreted proteins,10.64898/2026.08.20.746077,,interplm+interprot,SAE term in title or abstract
+3b1387a5c79dd0cdfa8062c825ed260c8c430c60,2026,Structure tokens sharpen the feature vocabulary of protein language models,10.64898/2026.05.12.724593,,interplm,SAE term in title or abstract
+cbc371395fff3e363ee640b52b82b2c92a82e5cf,2026,"Structure, Not Sequence: Tracking and Validating Folding Mechanisms in ESMFold's Trunk with Sparse Autoencoders",10.48550/arXiv.2610.36226,2610.36226,interplm,SAE term in title or abstract
+5b8e3fa2a1863edb2a782677c6047be20e9e5e6f,2026,Towards Efficient Auto-Interpretability of Boltz-1 Sparse Autoencoders,,2608.27754,interplm,SAE term in title or abstract
+5b013f2b6c072c3d9d8fe28ef727e571c99f0706,2026,Towards Sparse Causal Features for Zero-shot Mutation Effect Prediction in a Protein Language Model,10.64898/2026.08.28.747907,,interplm,SAE term in title or abstract
+bda28619c4d535f29c7539e21fc5010ec18a5bcb,2026,Uncovering Features of ProteinMPNN with Sparse Autoencoders,10.64898/2026.11.09.765161,,interplm,SAE term in title or abstract
+2440db6aa2b9f6c5297d0ceb9dba743616e928da,2026,Unsupervised discovery of functional sequence patterns from protein language model with MotifAE,10.1038/s41467-026-77333-2,,interplm+interprot,SAE term in title or abstract
+02e080cc26621911ffc771a07e93fad9f7cca653,2026,VFUSE: Virulent Feature Understanding with Sparse autoEncoders,10.64898/2026.06.08.730928,2606.10080,interplm+interprot,SAE term in title or abstract
+039287d7cb15dac238786cbcdf9c4b10974c5d93,2026,What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability,10.64898/2026.03.04.709491,,esmc6b+interplm+interprot,SAE term in title or abstract
+386c823629abe0e982a17fc4c907d74aed6219aa,2026,What Does a Chemical Language Model Know About Molecules?,10.48550/arXiv.2606.23443,2606.23443,interplm+interprot,SAE term in title or abstract
+14960a436dcd20a5dd6d98313b485627b4b5606c,2026,interpreTFM: an interpretable framework for decoding transcriptomic foundation models,10.64898/2026.11.16.767062,,interplm,SAE term in title or abstract
+0c580c0146688ef0d20aff9bc00c77bfd2ab1d0d,2024,Aggregating residue-level protein language model embeddings with optimal transport,10.1093/bioadv/vbaf060,,interplm+interprot,no SAE term
+1ff54bbd8180ae7fcecf673a206bba3a8c8b8f1d,2024,Generative AI for controllable protein sequence design: A survey,10.1038/s44386-026-00054-5,2402.10516,interplm,no SAE term
+b9b1600d7479666f4ed2ae1b21a30e0c35401297,2024,One protein is all you need,,2411.02109,interplm,no SAE term
+b3c709f0ea06b35090f70cac05a5e1eddfa3061c,2024,Scaling Structure Aware Virtual Screening to Billions of Molecules with SPRINT,,2411.15418,interplm,no SAE term
+33b3f03a6f4b3039754d01c4c9fcd31fac654d66,2025,A Comprehensive Benchmark of Computational Models for Antibody--Antigen Binding Affinity,,2506.04235,esmc6b,no SAE term
+f68c00dae66367010f677ce7b091eef614c318e1,2025,Adapting Co-Folding Models for Structure-Based Protein-Protein Docking Through Flow Matching,10.1101/2025.11.28.691195,,esmc6b,no SAE term
+6651f4fb585f6b83c45f3b0ff1669537958d854d,2025,Artificial Intelligence Revolution in Transcriptomics: From Single Cells to Spatial Atlases,10.1002/advs.202518949,,interplm,no SAE term
+71fee9e2fd0e41a67a585b866a96c8d7fd9e0db8,2025,BioBlobs: Unsupervised Discovery of Functional Substructures,,2510.01632,interplm,no SAE term
+0322d6eef1567b8b6ce3998d03f955082f9a87b6,2025,Computational Protein Science in the Era of Large Language Models (LLMs),10.48550/arXiv.2501.10282,2501.10282,interplm,no SAE term
+a202298ba5fd4219a3656b165255c1df22f85729,2025,Deep Generative Modeling of Protein Conformations: A Comprehensive Review,10.3390/biochem5030032,,interplm,no SAE term
+87db7a5f2f0185c0d963cddc119ecb9aac98defa,2025,Enhancing protein structural properties through model-guided sequence optimization.,10.1016/j.ijbiomac.2025.147072,,interplm,no SAE term
+d717dabd339d65c4e819a8c0d39e2e58c2de3a12,2025,Explaining how mutations affect AlphaFold predictions,10.64898/2025.12.30.697132,,interprot,no SAE term
+64dfd7e67297044b32ec262f6612a6910cb13905,2025,Graph-Aware Isomorphic Attention for Adaptive Dynamics in Transformers,10.48550/arXiv.2501.02393,2501.02393,interplm,no SAE term
+4f89f1a0998f0aec1b838bed77202de73047ea65,2025,How AlphaFold and related models predict protein-peptide complex structures,10.1101/2025.06.18.660495,,interplm,no SAE term
+f1341f359732d86c4be3f25345184e1dbdf5b69f,2025,Inferring context-specific site variation with evotuned protein language models,10.1093/nargab/lqag018,,interplm,no SAE term
+16228e18957d41eb72f7d35fa3091fa7e0aaedc3,2025,PLM-eXplain: divide and conquer the protein embedding space,10.1093/bioinformatics/btaf631,2504.07156,interplm,no SAE term
+c2cb844d37ecec5596ed60094143dcdeec5d0458,2025,Pretrained protein language models choose between sequence novelty and structural completeness,10.1101/2025.10.01.679905,,interplm,no SAE term
+1fcfd53125b016aa47bbaffb0f6f0f1c85a09d77,2025,Protein Large Language Models: A Comprehensive Survey,10.48550/arXiv.2502.17504,2502.17504,interplm,no SAE term
+20c21eb8f04b0ce9ab6bfaa4fd7c774c92de1d1a,2025,Protein structure-informed bacteriophage genome annotation with Phold,10.1093/nar/gkaf1448,,interplm,no SAE term
+16821f1c8ecf7f08de07ad3e5629841f9b985bac,2025,ProteinZero: Self-Improving Protein Generation via Online Reinforcement Learning,10.48550/arXiv.2506.07459,2506.07459,interplm,no SAE term
+95628228de8f3e7b0b9eac5fa9c7bc16396afd7d,2025,Quantifying the Role of OpenFold Components in Protein Structure Prediction,10.48550/arXiv.2511.14781,2511.14781,interplm,no SAE term
+359e98941a55bb062bd1c85a3fe64c5b50216051,2025,Specific degrader for fusion oncokinase kills tumors and is augmented by bimodal degrader-siRNA,10.1101/2025.04.24.650501,,interplm,no SAE term
+094a3a69858ba0e996294b5eec7d63b5dfe25723,2025,Steering generative models for protein design: Aligning and conditioning strategies,10.1016/j.sbi.2026.103250,2511.21476,interprot,no SAE term
+5caa0e0c8d0101d04918323d3e8197c02a80d3aa,2025,Toward the Explainability of Protein Language Models,,2506.19532,interplm+interprot,no SAE term
+f928871afe54a7e79442f7b5971bd6e38beb4d2d,2025,Towards Mechanistic Interpretability of Graph Transformers via Attention Graphs,10.48550/arXiv.2502.12352,2502.12352,interplm+interprot,no SAE term
+d5b16d3371c2524725dccb4625b310ce6abd65c5,2025,Towards Understanding the Shape of Representations in Protein Language Models,10.48550/arXiv.2509.24895,2509.24895,interplm,no SAE term
+11f28a2847b38c37e53d1fa96b2bbf6e146681b2,2025,Trainable subnetworks reveal insights into structure knowledge organization in protein language models,10.1371/journal.pcbi.1013925,,interplm+interprot,no SAE term
+065f7d9cc989b5b4162a3f3f82b1f4bae6b610be,2025,Training bias and sequence alignments shape protein–peptide docking by AlphaFold and related methods,10.1002/pro.70331,,interplm,no SAE term
+31d65ec458951610d9e748fbd70c773d94124e51,2025,Transparency of medical artificial intelligence systems,10.1038/s44222-025-00363-w,,interplm,no SAE term
+9fae78d371713272d704222a68dd2efaf43c2b3b,2025,Two for the Price of One: Integrating Large Language Models to Learn Biophysical Interactions,,2503.21017,interplm,no SAE term
+238364457369ec35d0d1b97c6fae8ad450243aa1,2025,Zero-shot segmentation using embeddings from a protein language model identifies functional regions in the human proteome,10.1371/journal.pcbi.1012929,,interplm,no SAE term
+45267cf256997ab9e14e962bf1e8145cca9381da,2026,A Long-Context Generative Foundation Model Deciphers RNA Design Principles,10.64898/2026.03.17.712398,,interplm,no SAE term
+57a1a32304c5cf8052da205531361dbd02b19450,2026,A New Beginning of Rational Design in the Age of Large Language Models of Synthetic Biology,10.1145/3809986.3810000,,interplm,no SAE term
+40fdbc5cc9fbd2460dea81c9e5d809745aae2cbb,2026,A Persistent Fleet of AI Scientists Exhibits Cooperative and Autopoietic Behavior,10.64898/2026.08.16.745122,,esmc6b,no SAE term
+287a0e699187bcc79dffb233a8e178d94123cb05,2026,A Shortcut to Structure in AlphaFold 3,10.48550/arXiv.2610.08937,2610.08937,esmc6b,no SAE term
+4726f825831bad401aceabaf0ea2482630a07f51,2026,A Vast Navigable Protein Sequence Subspace,10.64898/2026.10.18.759989,,esmc6b,no SAE term
+5ab2720d3f2b4a7d8b8c1f7ecbd72ba0a9fe2c7f,2026,A geometric atlas of how ESM3 organizes modalities across depth,10.64898/2026.07.08.737319,,interplm,no SAE term
+decd919c1a2666fffd787141e4e452eef8d82de6,2026,A long-context generative foundation model for versatile RNA design,10.1038/s42256-026-01321-w,,interplm,no SAE term
+0b3f114acdf78b57252bfd14d7276940b810dfd9,2026,A low-rank decoder bottleneck bounds reliability in foundation-model perturbation prediction,,2611.05849,interplm+interprot,no SAE term
+e4c4049c2b091ec0e61c408200b80a6f79ae1d67,2026,A survey of theory-grounded interpretability for deep neural networks,10.1007/s44443-026-01061-2,,interplm,no SAE term
+409f6254b5cba6e43882994717af27fc3450f1b6,2026,A systematic review of protein language models for protein structure prediction and a proposed biological readiness taxonomy,10.1007/s44163-026-02333-6,,interprot,no SAE term
+eff5cf43237e6c695d3f57372759a704fac1319b,2026,AI Mindmeld: A Latent Interconnect Protocol,10.48550/arXiv.2610.30215,2610.30215,esmc6b,no SAE term
+b1a6b1ecfdd84d25e0f135e8d138930bdb395af7,2026,AI for Biologists: The Knowledge Boundaries of Foundation Models in the Age of Agentic Systems,,2611.17015,interplm,no SAE term
+c795da4722979cc3b58e1d3bc9f7e627794f6769,2026,AbICL: In-Context Learning for Antigen-Specific Antibody Affinity Ranking,10.48550/arXiv.2607.05846,2607.05846,esmc6b,no SAE term
+54dc5a8c5c73a533c796e04f845d6c7a02b29480,2026,Affinity maturation of a single-domain antibody via rational mutagenesis informed by artificial intelligence,10.64898/2026.10.13.758789,,esmc6b,no SAE term
+a644c5ae1f1d9b59d228bc0f6e56613d404c69c4,2026,AlphaInterp: Mechanistic Interpretability of AlphaFold 3 Reveals How Evolutionary Information Shapes Protein Structure Prediction,10.64898/2026.04.22.720175,,interplm,no SAE term
+308141ec51a0e1ef04241be9ad7b8863e4cdf963,2026,An interpretable model of T-cell receptor MHC-I recognition predicts clinical response to immune checkpoint blockade,10.64898/2026.12.01.770633,,interplm,no SAE term
+8bcd9b7c7b3c554183d4fb991dd4b5bf2f128780,2026,An interpretable open platform for sequence-based antibody developability prediction,10.64898/2026.09.16.750421,,interplm,no SAE term
+d36b7ee5758f923b783ada851c308dee9677b240,2026,Analysis of Quantized and Efficiently Adapted Protein Language Models,10.48550/arXiv.2610.00665,2610.00665,esmc6b,no SAE term
+098ed09baa1a3213911f3f76cf605b6801ccc4c3,2026,AntiSite: Unified paratope prediction for antibodies and nanobodies with or without structure,10.64898/2026.08.24.745914,,esmc6b,no SAE term
+506db8089670d55d71bd4c6f8cfab1fe7c195746,2026,Applications of Explainable Artificial Intelligence in Bioinformatics and Their Experimental Validation,10.26479/2026.1205.04,,interplm,no SAE term
+f886d9f4bbc0b93d7a6fbb956e64866babd61cd5,2026,"Artificial intelligence and biosecurity: capabilities, threat pathways, and defense-in-depth governance",10.48550/arXiv.2609.16213,2609.16213,interplm,no SAE term
+7f45a84ff12f4203253a01f3dc17abf40856034e,2026,Astrolabe: Programmable all-atom biomolecular design through cross-context coordination and structural intervention,10.64898/2026.10.19.760047,,esmc6b,no SAE term
+116a7081db2f25372547dc6ab3ad85f9b6863313,2026,AtlasFold: Protein structure prediction with metagenomic-scale language models,10.64898/2026.09.04.749352,,esmc6b,no SAE term
+6a46a7eeb323c06db93b7683d288aca54e07047a,2026,Attribution-based diagnostics for single-cell foundation models,,2611.02335,esmc6b+interplm+interprot,no SAE term
+40637cbc63cf7a779b2642aa0a4f610ed1abd6d0,2026,AutomataGPT: Transformer‐Based Forecasting and Ruleset Inference for Two‐Dimensional Cellular Automata,10.1002/advs.202511352,,interplm,no SAE term
+31fb9f48f94976a9596c99ea33f8077dc428fb3c,2026,Automated benchmarking with structured variant effect data,10.64898/2026.11.27.769673,,esmc6b,no SAE term
+afb529b235e31926c404f2a6c14ee47ae466c591,2026,BAGEL-CAR: Reflections on the Bits to Binders Competition,10.64898/2026.09.02.748856,,esmc6b,no SAE term
+c5d13cecd7d94979966c2cab20f62d655e88f30c,2026,BIG-TB: A benchmark for prediction and interpretability of sequence-based machine learning using Mycobacterium tuberculosis genomes,10.64898/2026.01.30.702134,,interplm,no SAE term
+b6f877b31a2c045d668cac1fa3acbe19e8afee8f,2026,Benchmarking AlphaFold and related deep learning approaches for modeling antibody and TCR antigen recognition,10.64898/2026.07.04.736425,,esmc6b,no SAE term
+af09b4b364a1ccad7b86cf6f8bdccba586d52554,2026,"Beyond AlphaFold 3: a standardised benchmark of open-source co-folding models for antibody–antigen complexes, from docking accuracy to interaction specificity",10.1080/19420862.2026.2760737,,esmc6b,no SAE term
+a4ce747569c2a0f85ccfb4aed118ca19b2da1221,2026,Binary Patterning as a Probe of Protein Language Model Representations,10.64898/2026.11.11.765943,,interplm+interprot,no SAE term
+9405ee87857dfc1482367929d1c26fa2cbd780a3,2026,BioEmu2: Scalable Emulation of Biomolecular Dynamics,,2611.27924,esmc6b,no SAE term
+699b9d78c1c4e7c4043897c8b04e39a3efa7fe05,2026,Biological meaning in protein embedding space is resolution-dependent,10.64898/2026.06.12.730559,,interplm,no SAE term
+f982a68dc8babe12e585faa54c42d313026821b9,2026,Biomolecular design through latent reasoning with RFD4-Proteina,10.64898/2026.11.12.766037,,esmc6b,no SAE term
+a4a1e4201d14520ae0ccfc403283b4afbd4c8f7c,2026,Breadth over Depth: Predictor-Agnostic Consensus for Improved Antibody–Antigen Structure Prediction,10.64898/2026.11.17.767212,,esmc6b,no SAE term
+1119c89660d1c49d7c5b3c0f743428b46cb1f77d,2026,Building from the ground up: augmentation strategies to improve protein language model performance on protein sets,10.64898/2026.10.20.760553,,esmc6b,no SAE term
+b9977b0d573c1b89787e87e8ae1488f1d795e418,2026,CARTnet: Template-guided B-cell Epitope Prediction with Contact-aware Attention,10.64898/2026.11.03.764112,,esmc6b,no SAE term
+f4608168b7dd8c99872304d036b46e97a24140dd,2026,Calibrating AlphaFold confidence scores for interface quality,,2610.17108,esmc6b,no SAE term
+0d6505176a494f9df02fdae14ebcae5e1330c7bd,2026,Carbon-A: Unified Genome Annotation across Eukaryotic Diversity,10.64898/2026.10.20.760448,,esmc6b,no SAE term
+10ac628ef8076746b5b0a946cb4a196368098375,2026,Catching enhanced flexibility in antibody-antigen recognition: critical evaluation of physics-based and AI-driven methods,10.1080/19420862.2026.2743404,,esmc6b,no SAE term
+f33de2fc94383f2f324c64f165183cbc966dc8b0,2026,Co-folding with a Soup of Representations,,2609.15552,esmc6b,no SAE term
+5c2f4e65277591ed0a62f32a47d3d4a270885df1,2026,Coevolutionary mining of prokaryotic non-coding elements with a genome language model,10.64898/2026.09.22.753630,,esmc6b,no SAE term
+1db2557de4e447640ecbbebe753120dd6b04d9f9,2026,Complete Mutagenesis of the Genome and Proteome of ΦX174,10.64898/2026.07.25.740675,,esmc6b,no SAE term
+8ca9051f56c641c68a1a1ed8df514dab3e2fb535,2026,Contact-gated Jacobians identify functionally coupled residues in proteins,10.64898/2026.12.01.770575,,esmc6b+interplm,no SAE term
+bf1c1092a38d6628de8b2a44ef2488bd775422d1,2026,Controlling Repetition in Protein Language Models,10.48550/arXiv.2602.00782,2602.00782,interplm,no SAE term
+1af92d479c521dab9b89c1261ac3103422d0f347,2026,Correcting the Dropout-LayerNorm Expectation Gap Improves Protein Structure Models,10.48550/arXiv.2609.32062,2609.32062,esmc6b,no SAE term
+d4c0e373ad1f3bba48e33c03739178f2b13e36af,2026,Cross-Objective Blind Source Separation Reveals Functional Sub-Features in ESM-2 Protein Language Model Representations,10.1109/ACCESS.2026.3758376,,interplm+interprot,no SAE term
+1e372ff6bab616ba564eef2807625030fe81184c,2026,DASTevolve: Evolving executable protein-design programs with large language models,10.64898/2026.11.25.769346,,esmc6b,no SAE term
+dca5ea9fcc89ffa2b14b53fc5e4d2d13ea07909f,2026,DPLG-MFP: Enhanced prediction of multi-functional therapeutic peptides via dual-path learning of label sequences and label graphs.,10.1016/j.bbrc.2026.154704,,interplm,no SAE term
+3a0db243e0bc74b1adfd1b5dd6454c33eab686cf,2026,Data scaling consistently improves zero-shot prediction of antibody variant effects,10.64898/2026.12.01.770605,,esmc6b,no SAE term
+82d63e03584e93e0cc997eb3d3aef1e65e8f0d70,2026,Data-Centric Evaluation of Protein Function Prediction Pipelines,10.64898/2026.08.05.742971,,esmc6b,no SAE term
+fad6f7b6e705a7d6ee256da2f63434a2516f6131,2026,"Data-Scarce, Multi-Granular, Multimodal: Benchmark Design for Biosynthetic Gene Clusters",,2611.02275,esmc6b,no SAE term
+c29abdad419aa1a6c9c90fba71b623e8a204f602,2026,De novo designed single-domain antibodies protect against lethal cobra venom neurotoxicity in vivo,10.64898/2026.09.01.748349,,esmc6b,no SAE term
+6e54266f6103e318340af9e32796d32d7e64debe,2026,Decoding structure-function synergies in plant proteins using AlphaFold and deep learning tools.,10.1016/j.foodchem.2026.150801,,esmc6b,no SAE term
+fbfd907656780c276897e870b540dc8c7361d5ac,2026,Deconvolving mutation effects on protein stability and function with disentangled protein language models,10.64898/2026.02.03.703560,,interplm+interprot,no SAE term
+a1d3b2726c6db8e32b0dd12ccbe8787ac0a808eb,2026,Design of full-length agonist and antagonist antibodies for hard targets,10.64898/2026.10.21.760573,,esmc6b,no SAE term
+cf498d5d9b7c2d8d6c734d2bf3b9bf2b8716d064,2026,Detecting and quantifying overparametrization in RNA language models with REDIAL,10.64898/2026.05.11.724344,,interplm,no SAE term
+5820bbf6961bda3f7b0b92c68add8d296258d448,2026,Discovery and Engineering of a Rat Endogenous Retrovirus Reverse Transcriptase for Efficient Prime Editing,10.1002/advs.75888,,interplm,no SAE term
+f3daa679db0a0d07fe7fdab00232191d491c3df2,2026,Do protein representations encode variant function? Diagnosing residue-level protein attributions via embedding-space gradients,10.64898/2026.10.21.760763,,interplm,no SAE term
+b3d38263faeec014e21ca6010186b0b7b0c71e9e,2026,EMAP-SSN: An Embedding- and Multiple-Alignment-Integrated Sequence Similarity Network Platform for Interactive Exploration of Protein Sequence Space,10.64898/2026.09.05.748609,,esmc6b,no SAE term
+f4185652f3bc33871eb17f0e877803c7ed0e9ebb,2026,EMBER: Predicting TCR-pMHC Binding Without a Docked Complex,10.48550/arXiv.2610.27334,2610.27334,esmc6b,no SAE term
+c461d8ce968e7cc289023a4b6f5fa0c40837a2e0,2026,EmmaEmb: A quantitative framework for analyzing embedding spaces in molecular biology,10.1016/j.patter.2026.101635,,interplm,no SAE term
+7ff207a2d9bfc8bba6a00f6a4e526d30a1c1a93e,2026,Engineered TasR genome editors enhance target-motif-independent editing in plants,10.64898/2026.11.23.768706,,esmc6b,no SAE term
+f885bcd22ebe5dce11b313cbe2c4c6b495ae2145,2026,EnsemblePAE: A PAE-Guided Structure-Based Model for Efficient Sampling of Protein Conformational Ensembles from AlphaFold Predictions.,10.1021/acs.jctc.6c01861,,esmc6b,no SAE term
+844c62f42336eec625aaf2f2c823f34df8c10427,2026,Enzymado: Are Protein Language Models Getting Better at Enzyme Tasks?,10.64898/2026.11.26.769339,,esmc6b,no SAE term
+bfc2207e1341439c1a3aa9186cb8fe5cbefa4968,2026,Expanded comparative genomics supports labial gland disease viruses as a distinct and deeply divergent lineage within Naldaviricetes,10.1128/jvi.01093-26,,esmc6b,no SAE term
+21c48e8b24d45839d185435ffc2b35b651ee7caa,2026,Expanding protein language models beyond natural sequences improves single-sequence structure prediction,10.64898/2026.12.04.771313,,esmc6b,no SAE term
+73f8569dfb696a821eba6e98a465c31e173309ee,2026,Expanding the scope of protein language modeling to protein-protein interactions with MSA Pairformer.,10.1016/j.cell.2026.06.029,,esmc6b,no SAE term
+314a3b8639b9887850105151369e03434c406802,2026,"Explainability in transformer-based models: methods, tools, and applications in natural language processing and bioinformatics",10.1093/bib/bbag447,,interplm,no SAE term
+506a60722f3c5a75738f0e37fd8d7dd9a17987c0,2026,Flock: A Negative-Enriched Protein–Protein Interaction Dataset,10.64898/2026.09.30.755672,,esmc6b,no SAE term
+f06de34f024d148ae79769619703abe66bf8307c,2026,"Folding, Reasoning, and Scaling with Open-source Drug Discovery Engine",10.48550/arXiv.2607.03787,2607.03787,esmc6b,no SAE term
+5263902fc2ddc052d202e301388c8d05c889a863,2026,From Observation to Insight: Mechanistic World Models and the Quest for Autonomous Discovery,10.48550/arXiv.2607.12474,2607.12474,interplm,no SAE term
+544f86343b4cfc2e2d626b72f68203019aea2695,2026,From Snapshots to Symphonies: The Evolution of Protein Prediction from Static Structures to Generative Dynamics and Multimodal Interactions,10.48550/arXiv.2603.18505,2603.18505,interprot,no SAE term
+5c15bfa1329fc2f23b81e411fbad0b3b9eb37d52,2026,From conservation scores to language models: a feature engineering perspective on machine learning for genetic variant interpretation,10.1093/bib/bbag552,,interplm,no SAE term
+47020ad0ae8a23eba750b2edfc783e0d386616be,2026,From implicit learning to explicit structural constraints for efficient protein language modeling,10.64898/2026.03.17.712034,,esmc6b,no SAE term
+8b8211248d87ff399a7d40a8bd95e3f84fabfebc,2026,From prediction to creation: How AI-driven design is reshaping microbial biocatalysis.,10.1016/j.cbpa.2026.102816,,esmc6b,no SAE term
+1483f4bd5360f72d0d376bfb700264d82e77ad23,2026,From prediction to discovery: AI as an observatory of physical organization in protein space,10.1088/3050-287X/ae78ea,,interplm,no SAE term
+6d9beac04fbb8f8ca5f24bd6b08dd25f683241e2,2026,FunDLM: A Foundation DNA Language Model for Fungi,10.64898/2026.11.26.769524,,esmc6b,no SAE term
+4525115dd8208d729f61ce1eb30747fbc570a293,2026,Gacha Decoding: Eliciting Diverse Generations Through Instruction Following,10.48550/arXiv.2610.01382,2610.01382,esmc6b,no SAE term
+ee5a1a5b5a8dcfe0af45e9557e0eb054fe5abd1e,2026,Generative Machine Learning and Microfluidics uHTS: An Efficient Partnership for Enzyme Engineering,10.1101/2025.11.02.685536,,esmc6b,no SAE term
+92f60b0eaa714c0ffed22f6be18fec0a3226df07,2026,Generative design of antibody Fc interactions by deep mutational learning,10.1101/2025.10.10.681689,,esmc6b,no SAE term
+19423fe576966a6cefc7b9aef06e6cce539f0d08,2026,Generative design of intrinsically disordered protein regions with IDiom,10.64898/2026.04.10.717777,,interplm,no SAE term
+82ba93d57055fd42cc5f0d2b01a2b8e9faef6a35,2026,Guiding Where the Antibody Binds: Amortised Cross-Subsample Particle Steering for Antibody–Antigen Co-Folding,10.64898/2026.11.26.769440,2611.34973,esmc6b,no SAE term
+f8768c6bf537d1fdc839b3e5a24abac7dde71176,2026,Harnessing Artificial Intelligence to Understand Enzyme Catalysis and Discover New Enzymes,10.1016/j.sbi.2026.103422,,esmc6b,no SAE term
+a10654dffb2da6cdd018069d1cab018c6874b88a,2026,High-resolution dissection of concept acquisition in different families of protein language models,10.64898/2026.07.20.739599,,interplm,no SAE term
+c3b147b7698f882ad556f59f987f9455e49ed4e2,2026,How'Foundational'Are Current Molecular Foundation Models?,,2609.37550,esmc6b,no SAE term
+b8d0c9365209cdd17d89448f7261580ca49415a1,2026,HyInv Technical Report,,2611.11997,esmc6b,no SAE term
+b2cfbbeb631cd243303948626df96fe041433321,2026,HyPLM Technical Report,,2611.12000,esmc6b,no SAE term
+e1459a668c4f0eab2addd83f41cd2be36c1fd183,2026,INB3P: A Multi‐Modal and Interpretable Co‐Attention Framework Integrating Property‐Aware Explanations and Memory‐Bank Contrastive Fusion for Blood–Brain Barrier Penetrating Peptide Discovery,10.1002/advs.202523984,,interplm,no SAE term
+b67dfbc8d573cf2624e34a53db6ad0d1d99941e2,2026,Improved prediction of folding free energy changes with structure-aware and inverse-folding representations,10.21203/rs.3.rs-11575271/v1,,esmc6b,no SAE term
+e3344b792265ec258b1e2f29052609d0b6969344,2026,Induction Meets Biology: Mechanisms of Repeat Detection in Protein Language Models,10.48550/arXiv.2602.23179,2602.23179,interplm+interprot,no SAE term
+26a68b0d5dbcdbee35daa03816522beedb999135,2026,Inference-Time Steering Across Scaffolds and Epitopes for Sample-Efficient De Novo Nanobody Design,10.48550/arXiv.2610.13844,2610.13844,esmc6b,no SAE term
+82b621c450caafcf08fa7a4200f70ac2e623f6db,2026,Inference-Time Toxicity Mitigation in Protein Language Models,10.48550/arXiv.2603.04045,2603.04045,interplm,no SAE term
+35efe16787e8402c680332d9dde482fd90fb7f84,2026,Integrating structural and biological evidence to rerank ESMFold2 protein-protein interactions,10.64898/2026.09.16.751194,,esmc6b,no SAE term
+a615e3f50b05417d5f04c266cef9f2e17c106cd5,2026,Inter-Model Semantic Hub: Training-Free Latent Transfer from a DNA Model into Frozen Language Models,,2611.05401,esmc6b,no SAE term
+c335f84c7fe470767236f941d1ec0bfaf5e44099,2026,Interpreting Protein Language Model Embeddings via Orthogonal Projection for Protein Fitness Prediction,10.48550/arXiv.2608.25548,2608.25548,interplm,no SAE term
+a4ae999147bca8b071bdf96a4939a85be57f08e9,2026,JustEvo: A Prior-Guided Adaptive Mixture-of-Experts Framework for Multifunctional Protein Directed Evolution.,10.1021/acs.jctc.6c01288,,esmc6b,no SAE term
+e3917175737881bdc1545a0fdf8eda15e0d59a1c,2026,LIMBER: A Hybrid RNA Foundation Model for Predicting and Understanding RNA Structure and Function,10.64898/2026.10.28.762670,,interplm,no SAE term
+1e2babd05976a2519fb3ec091057c880b5aa8e94,2026,Learning inhibitor interactions from protein deep mutational scanning data and deep learning models,10.64898/2026.11.01.763444,,esmc6b+interplm+interprot,no SAE term
+188dc4f600e98797e3d0289cd9724f88a300b07d,2026,Learning physical interactions to compose biological large language models,10.1038/s42004-025-01883-7,,interplm,no SAE term
+158112a22854263c1840497c771daea544f21963,2026,Leveraging state-of-the-art AI structure predictors to generate atomic resolution ensembles of intrinsically disordered proteins,10.64898/2026.11.10.765624,,esmc6b,no SAE term
+7d5b5426add3c32f1a5856795f126ee7e32f2a62,2026,MBind: A Web-Based Platform for Metalloprotein and Nonmetalloprotein Docking with Optional ML Docking Integration,10.3390/molecules31152703,,esmc6b,no SAE term
+dcf79bea2a3b0745b1a732117a5bf77be0aeb219,2026,"Machine Learning Empowers Enzyme Discovery, Structure Prediction, Engineering, and Design",10.1021/acscatal.6c07060,,esmc6b,no SAE term
+3ad3276941264afe02b181fb55aae88e328e58f9,2026,Machine learning kinetics from molecular dynamics data,10.48550/arXiv.2609.17736,2609.17736,interplm,no SAE term
+eea91d820ab8718c2fd70e6c5f87d758c9c7788f,2026,Machine-Learning-Guided Design of Antifreezing Peptides,10.1021/acs.jcim.6c01712,,interplm,no SAE term
+f20c7a110828412054d843184a6d788e6a0a394e,2026,Mechanisms overcoming the resistance of human TRPV2 to chemical activation.,10.1016/j.phrs.2026.109678,,esmc6b,no SAE term
+02c90d94099d711dca1810bd2808a04447915d11,2026,Mechanist: AI as a Scientific Instrument for Discovering the Mechanisms of Intelligence,10.48550/arXiv.2608.12036,2608.12036,interplm,no SAE term
+49773f47e87e5045d01d4da83a6aad54ec2c52ea,2026,Mechanistic Interpretability Needs a Logic of Inference,,2611.14483,interplm,no SAE term
+4a092cc08359ed9287b748eef1bbadb1c7ce9761,2026,Mechanistic Interpretability of Protein Language Models Reveals Encoded Structural and Functional Properties of Intrinsically Disordered Proteins,10.64898/2026.09.10.750691,,interplm,no SAE term
+f3bb99fc9f370e0675baaf5b56f409159c9e43fa,2026,Mechanistically Understanding How a Biological Language Model Predicts Beneficial Mutations,10.64898/2026.11.28.767953,,interplm,no SAE term
+ad089d262ce3e83ca4fadf7482d46f511138b95c,2026,Membrane Geometry Reveals Strengths and Limitations of AlphaFold-Predicted Transmembrane Protein Complexes,10.64898/2026.11.09.765245,,esmc6b,no SAE term
+3ceb2071896b1ec788ad415441ea00f9e79186aa,2026,MeqMuon: Matrix-Equilibrating Muon for LLM Pretraining,10.48550/arXiv.2609.35701,2609.35701,esmc6b,no SAE term
+43df6b2b9de8ce833a43ecd91cc2a7e7edd61e52,2026,"MetaMP Ecosystem for Unified, Auditable, and Benchmark-Ready Data for Reliable Membrane Protein Annotation",10.34133/csbj.0165,,esmc6b,no SAE term
+b49de729209730368214aab3e939d01dae58fec6,2026,Mol-1: Open Frontier Biomolecular Intelligence,,2612.08103,esmc6b,no SAE term
+a1d14c08ea596444a2f1ed93bf476f7ccb4cbcb2,2026,Molecular Modeling and machine learning for predicting high-concentration antibody viscosity.,10.1016/j.addr.2026.115839,,interplm,no SAE term
+e28a23bfb7a2b5b34c894672147f86accb921069,2026,Molexar: A Unified Multimodal Molecular Foundation Model for Drug Design,,2606.25865,esmc6b,no SAE term
+c4b455b643ed9dd5176e7cb4aaf460709991e1e6,2026,Nesso-1: Accelerating Open-Source Binding Affinity Predictions,10.64898/2026.08.01.742196,,esmc6b,no SAE term
+58ad9c12d08df4b68afade7402ae0d0cf8b0cc66,2026,Next-substitution prediction maps protein fitness landscapes,10.64898/2026.11.28.769825,,esmc6b,no SAE term
+4a22aff86a67e7e4d7f0bd0dc40667bd53b20035,2026,No Generation without Representation: Efficient Causal Protein Language Models Enable Zero-Shot Fitness Estimation,10.48550/arXiv.2602.01845,2602.01845,interplm+interprot,no SAE term
+f9e79acc6548bfc6848962b82397576147510a0b,2026,OmicsFM brings proteomics into the foundation model era,10.64898/2026.08.25.747021,,esmc6b,no SAE term
+904516efa4e2224962e7a3c70a09848a5b61e417,2026,OriDynamics: Towards a World Model for Biomolecular Dynamics,,2611.11958,esmc6b,no SAE term
+11b429b3f450a683b5e14801e609d852722a8da9,2026,Overestimating zero-shot fitness prediction: Broad benchmarks mask local failures and practical limitations,10.64898/2026.06.04.730121,,esmc6b,no SAE term
+afcc7f3fdadd94fea55a3d84aed0c90a1031ee6f,2026,PREpiBind: Protein Representation-integrated Epitope–MHC Class II Binding Prediction,10.64898/2026.09.15.751749,,esmc6b,no SAE term
+3726902a27c5228828b21f2d87cc2c68056c69fa,2026,PRIZM: combining low-N data and zero-shot models to design enhanced protein variants,10.1093/bioadv/vbag299,,esmc6b,no SAE term
+b6867ccddb1d75a39c05f4f196b8ecce4c11b323,2026,PUFFIN: protein unit discovery with functional supervision,10.1093/bioinformatics/btag265,2604.14796,interplm,no SAE term
+0141b9e9b98fbeb2b029e2cf1ec9db9579e0bbdf,2026,Paired protein and regulatory DNA sequences predict TF perturbation responses shared across cellular contexts,10.64898/2026.11.29.770097,,esmc6b,no SAE term
+e1fb2cf2e7004715db0e4efea960a2f21428a09f,2026,Peptide:MHC Binding Stability Prediction Using Protein Language Models,10.64898/2026.06.28.735023,,interplm+interprot,no SAE term
+6cd63adfabed76e1c6cdfa772bb84f7403202a16,2026,Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction,,2612.04304,interplm+interprot,no SAE term
+08e4363e4be79977d20f5115ee4128447cbb0987,2026,PhageLysData: an evidence-aware and AI-ready dataset of phage lytic enzymes and depolymerases,10.3389/fbinf.2026.1976298,,esmc6b,no SAE term
+3577e500412f325ab9613f438c94b8f756e9d646,2026,"Physics-aware emergent cognition for discovery, materials innovation, and design through agentic modeling",10.1088/2399-1984/ae4152,,interplm,no SAE term
+2bfd6550b1ffc49500a5f59f28a432c2230b237e,2026,Polymorph-Dependent Success of Generative Protein Design Against Amyloid Fibrils: A Cross-Method Benchmark Including AL Amyloidosis,10.21203/rs.3.rs-11106209/v1,,esmc6b,no SAE term
+55653d7041d11de3ba47c31dbbdb73a930590b29,2026,Predicting conformational changes induced by biomolecular interactions,10.64898/2026.10.26.760299,,esmc6b,no SAE term
+8db6ac662de3fbceacecdf8507aa4f2478bcf8e7,2026,Prediction of cyclin-dependent proteins using pre-trained protein language models and effective neural network architectures.,10.1016/j.ab.2026.116116,,interplm,no SAE term
+1bead6496916a6359b14e8f7b19bae7535aca120,2026,Projected Gradient Descent for Hallucination-Based Protein Binder Design,10.64898/2026.10.22.760942,,esmc6b,no SAE term
+e80ead04af596a4bac5f45e873cae4b65c411229,2026,ProtSent: Protein Sentence Transformers,10.48550/arXiv.2605.06830,2605.06830,esmc6b,no SAE term
+1e55fab299ac94fd151f4cfea1260f50412c6431,2026,ProtThermoRank: Sequence-based multi-class prediction model for protein thermal stability changes and its application to CcsZ.,10.1016/j.ijbiomac.2026.154559,,esmc6b,no SAE term
+a558491ea86e402306cd7ebc522ea0a4757ac562,2026,Protein Deimmunization with a Generative Diffusion Model,10.64898/2026.10.09.758136,,esmc6b,no SAE term
+8f9395e4f42c28b21abf5aefe8081d371c44b3f6,2026,Protein Language Models Diverge from Natural Language: Comparative Analysis and Improved Inference,10.48550/arXiv.2602.20449,2602.20449,interplm,no SAE term
+95fc03c60e0e5b5aeb172803fbb06f8754279ca1,2026,"Protein Language Models: Learning From Evolution, Designing Beyond It",10.64898/2026.09.23.753106,,esmc6b,no SAE term
+061f43fc6e4db32cb0f131aa847fa3af2b1b0e6e,2026,Protein contacts are already in the attention: a single-forward-pass alternative to the Categorical Jacobian,10.48550/arXiv.2606.21876,2606.21876,interplm+interprot,no SAE term
+4711b1ad3171efea44aee78fdf81c8f101c0694d,2026,Protein language models and the long tail of functional diversity,10.64898/2026.08.14.744703,,esmc6b,no SAE term
+5faf5267e93f380b465a6539937e20b55b887bfa,2026,ProteinOPD: Towards Effective and Efficient Preference Alignment for Protein Design,10.48550/arXiv.2605.10189,2605.10189,interprot,no SAE term
+7e82055e3dd1c7ae7ad957d2ea926e17800a8a3a,2026,ProteoCraft: Protein Design as Proposal-Verification Search,,2611.03963,esmc6b,no SAE term
+2fafafd85d6fe6addff481ff7304e9266a35d309,2026,Proteome-scale inference of transcription factor binding motifs from predicted protein-DNA structures,10.64898/2026.11.18.767614,,esmc6b,no SAE term
+b1d3a5172c19f9c97ac68d85a688391a67431a3f,2026,Protify: A Benchmarking Platform Revealing Task Dependence and Homology Leakage in Protein Language Model Evaluation,10.64898/2026.11.04.764373,,esmc6b,no SAE term
+e3b989ca327c85dd5745340e666fa353a7df1cdf,2026,Pyrite: Building and Benchmarking Protein-Ligand Pose Ranking Agents,,2611.14511,esmc6b,no SAE term
+5333d98ba840cd2ad6c04ac7b1af02b64db0f69c,2026,Quantitative machine learning of protein interactions reveals the multiscale organization and molecular syntax of signaling networks,10.64898/2026.09.25.754499,,esmc6b,no SAE term
+75d8ea66a80c1cd04a86fa0d68688773a0c8b96f,2026,REAPS: An All-Atom Receptor-Aware Geometric Deep Learning Framework for De Novo Design of Linear and Macrocyclic Peptide Binders,10.1021/acs.jcim.6c02057,,esmc6b,no SAE term
+322e4bd7765784f9d649359f1cac3e6dcd171dd1,2026,REVEAL: RNA Ensemble Validation and Exploration with AI-guided Landscapes,10.64898/2026.11.10.765771,,esmc6b,no SAE term
+26ac0f32583ee20427cb473b6b3a5b645562f089,2026,RNA3D-Decoy: A Large-Scale Benchmark Dataset of AI-Generated RNA Structure Models for Quality Assessment,10.64898/2026.10.07.757332,,esmc6b,no SAE term
+bc5563fb174de28eaa1af7e082437456cd5a8097,2026,Rapid directed evolution guided by protein language models and epistatic interactions,10.1126/science.aea1820,,interplm,no SAE term
+147c28607d3a8d17c81c5a2c49918097bb56a468,2026,ReLaG: A Scalable Framework Generalizing Random Splits to Data with Latent Relations,10.48550/arXiv.2609.38538,2609.38538,esmc6b,no SAE term
+8698987f1f64969bb213cefedd9e0ea3f43a071d,2026,Reasoning in the loop: antibody lead optimization by probing mechanism and measurement,,2611.19812,esmc6b,no SAE term
+519f674daae284a66da0a3d7a935e75a5d0f7ca8,2026,Recycle only when you have to!,10.48550/arXiv.2610.40665,2610.40665,esmc6b,no SAE term
+c45c8a88f4a8924bf5183cbf8212b8cb49dcf032,2026,Refactored intracellular domains enhance CAR expression and function,10.64898/2026.10.28.762481,,interplm+interprot,no SAE term
+1dce12f7e3c95914ac9ace69d729f2a2c84ac6ae,2026,Reformulating Protein Corona Prediction as Universal Protein-conditioned Learning,10.64898/2026.10.09.752255,,esmc6b,no SAE term
+c095c2554cc5048b84f7731d0323d4b1c046c8d0,2026,Reliable and Efficient Agentic Protein Design with Toolset Harnessing,10.64898/2026.10.19.759896,,esmc6b,no SAE term
+c0639d08316fbff1c5df776b015d37efe0055003,2026,Retrieval and competition: how a protein foundation model starts a protein,10.48550/arXiv.2605.16331,2605.16331,interplm,no SAE term
+10a200a6e3e8c46e96c291f0910ce83087e99f15,2026,"Revisiting Structure-Based Filtering for AI-Designed Antibodies: Opportunities, Limits, and What Matters",10.48550/arXiv.2610.23136,2610.23136,esmc6b,no SAE term
+cd2adef35e2dca5f0ecf1999e5643dd14d519b99,2026,Rich structure alphabets enable highest accuracy protein search,10.64898/2026.07.24.740611,,esmc6b,no SAE term
+1b0e8b7112cf681f7ddaeb9b119c2738cdbe4969,2026,SAEKP: A Site Attention Enzyme Kinetics Prediction Method to Facilitate Enzyme Engineering,10.1021/acs.jcim.6c01516,,esmc6b,no SAE term
+4147a8fe1dab823d0dcab8f4f51d7e9aa32957e3,2026,Scaling RNA Foundation Models through Iterative Refinement,10.48550/arXiv.2610.13106,2610.13106,esmc6b,no SAE term
+cd2188b14b29b90fc77745930aac3a31db815cb2,2026,Scanning the horizon: deep mutational scanning approaches in virology,10.1128/jvi.01784-25,,interplm,no SAE term
+e0738debe47535e3c5dbbeaf8f92ed9674a69519,2026,SimpleFold2: Efficient Biomolecular Co-folding with Transformers,,2612.08478,esmc6b,no SAE term
+261f3d6d709a315099ce37c2505b3c1466bd12ef,2026,Soft Non-diagonality Penalty Enables Latent Space-Level Interpretability of Parameter-Efficient Peptide LM at No Performance Cost,10.1021/acs.jcim.6c01253,,interplm,no SAE term
+c424ebdd9aeed4c24ecf4048a56aa24b39b7468b,2026,SoftGene: Protein Language Model-Enhanced Soft Prompting for Interpretable Gene Set Annotation,10.18653/2026.emnlp-main.1048,2610.03029,interplm,no SAE term
+cc114eaf4055306b857c3c8dcc0a877885d45365,2026,StabilityArc: Decoding Protein Sequence Embeddings into Generalizable Stability Landscapes,10.48550/arXiv.2610.00742,2610.00742,esmc6b,no SAE term
+e889c437aa1ad6309983047f0e01900e31a90078,2026,Structural compatibility is not enough: Current challenges in protein-protein interaction prediction.,10.1016/j.molcel.2026.08.030,,esmc6b,no SAE term
+60db0bf19803181a761eee652c80c007ea1d874e,2026,Structure-based minimization of a high-mobility group protein B1 (HMGB1) B box peptide uncouples anti-NETotic activity and anti-biofilm function,10.3389/fimmu.2026.1970789,,esmc6b,no SAE term
+447944c139f1f863247bdfef18fa848f3c940a04,2026,Structure-based virulence factor classification using a dual-driven graph transformer with a pretrained language model,10.1093/bib/bbag508,,esmc6b,no SAE term
+82981a38d935b3eb3ca7aa7e33bbf578d707ada1,2026,Systematic functional annotation of thousands of BAHD acyltransferases in plant genomes using Protein Language Model and phylogenomic tools,10.64898/2026.06.09.730906,,esmc6b,no SAE term
+fe0c5e43700457e93a70525a619e654fa988c7a1,2026,Thal-Kak: unifying biomolecular structure predictors reveals a sampling–selection gap,10.64898/2026.08.19.745680,,esmc6b,no SAE term
+335aad590c5ab3f638a6cb2a24cf9a7d5a4a014c,2026,"The Confessions of a Protein Language Model: Steering, Activations, and What Predicted Confidence Cannot Certify",10.64898/2026.11.10.765136,,interplm,no SAE term
+95cf1cabf025bf6c3d28426273101daf789ad5ac,2026,TheBioCollection: Unified Pre-Training Scale LLM Corpus for Biology,10.48550/arXiv.2607.08803,2607.08803,esmc6b,no SAE term
+b3aa7dc83ad25da052dcf126f9d5b07152453479,2026,Toward Interpretable and Generalizable AI in Regulatory Genomics,,2602.01230,interplm+interprot,no SAE term
+2bb971e5de3de68643c972dd45049e9bfde2e737,2026,Toward generalizable and interpretable AI in regulatory genomics,10.1038/s41588-026-02670-3,,interplm+interprot,no SAE term
+f3c08a4536db04e1e27a1e879b43f29506f13e28,2026,Towards a Unified Framework for Protein Interaction Site Prediction Using Hierarchical Protein Representations,10.64898/2026.10.18.759950,,esmc6b,no SAE term
+2ac02b784d78ce62008982fedc6558c4e9853bed,2026,Towards the explainability of protein language models,10.1038/s42256-026-01232-w,,interplm+interprot,no SAE term
+bae21dbdff85b4d570c32566e7ff53650a92c919,2026,Triangles Are All You Need: Subcubic Protein Structure Prediction with TriHyena,,2611.35055,esmc6b,no SAE term
+9e7227ec7b47737889fedcbd6c2a20f434e34713,2026,Two Stages of Folding: Convergent Mechanisms in AI Protein Folding Trunks,,2602.06020,interplm+interprot,no SAE term
+56ba6214eb39a67154388127c202ac87d88bc974,2026,UPLiFT: Uncertainty Parameterized Activation for Lightweight Fine-Tuning,10.64898/2026.10.05.756747,,esmc6b+interplm,no SAE term
+cec2f618322c0cbd10d5d965cc20c5b807f33243,2026,Understanding language model scaling for protein fitness prediction,10.1038/s43588-026-01010-z,,esmc6b,no SAE term
+a256580a5214d80251e6fbe8e25f412301de29d4,2026,UniRES-GO: Unified residue-level early fusion of sequence and predicted structure for protein function prediction.,10.1016/j.ab.2026.116184,,interplm,no SAE term
+218f397552ef433ba2147e015ef78eacedc3dc58,2026,VAEBAC: a representation-learning framework for proteome-scale prediction of amyloidogenic proteins and functional stratification of nucleic-acid-binding proteins,10.1093/bioinformatics/btag745,,esmc6b,no SAE term
+d45dadfc2bff064ca5ef4fc7bb9099c519513a73,2026,Vermeer: Autoregressive generative modeling of microscopy predicts protein localization,10.64898/2026.06.01.729395,,esmc6b,no SAE term
+59dce77eee06ee3d807c8a99ef789206eedcaa7e,2026,VibeProteinBench: An Evaluation Benchmark for Language-interfaced Vibe Protein Design,,2605.10978,esmc6b,no SAE term
+3baf5971f39341816ea1f2a0aa55473d4082e6a9,2026,Viral Proteins Reveal Geometry of Protein Language Models,10.48550/arXiv.2606.12609,2606.12609,interplm+interprot,no SAE term
+1db399992033f833ea66afb8444d1f6d42f8abbf,2026,Virtual experiments bridge sequence and microscopy with generative models,10.64898/2026.09.13.751243,,esmc6b,no SAE term
+4d66558e0b923e47353afcd1b83ee9fdf059dc1c,2026,What Does Fréchet Distance Measure? A Directional Decomposition,10.48550/arXiv.2610.05518,2610.05518,interplm,no SAE term
+ed3468d83f2fa16efe6fcb62729b764388f4ec0f,2026,When Does Structure Help? The Information Bonus of AlphaFold2 Representations over Protein Language Models,10.48550/arXiv.2606.04228,2606.04228,interplm,no SAE term
+986d88f8096264a4e42506a988d91b1915e5fc4c,2026,Who Moved My $Z$ Boson? Revealing Resonance Features Inside a Neural Network,,2611.26291,interplm,no SAE term
+957fc2cc7b97320b426b1c6699f55d400830b757,2026,Who contributes to whom: following the evidence behind protein language-model predictions of backbone variability,10.64898/2026.10.27.762338,,interplm,no SAE term
+2508004d49d4a30a3ff49ea8258d937fa6994b92,2026,World models for biomedicine.,10.1016/j.cell.2026.08.032,,esmc6b,no SAE term
+4426b9eabde2c2e35b31136639046d1de4d9076d,2026,Zatom-2: Multitask Pretraining on Atomistic Data for Generative Modeling across Domains,10.48550/arXiv.2610.11454,2610.11454,esmc6b,no SAE term
+2d03694def461431270d31b09c5884000e73ec9a,2026,"Zero-shot methionine removal enables protein expression in compact, tunable polycistronic circuits",10.64898/2026.12.01.767726,,esmc6b,no SAE term
+b06d5e74a06625be4d937900495e107982a4bbaf,2026,amyloid-predict and LLPS-predict: Predicting phase separation propensities in the intrinsically disordered proteome,10.1073/pnas.2531932123,,interplm,no SAE term
+0e302c2ed817cabca618a51a7a1d3fcdfef062ff,2026,zPocket: Better Pocket Finding with Frozen Co-Folding Features,10.48550/arXiv.2610.17696,2610.17696,esmc6b,no SAE term
+ac023052ca6e2183c7a824f029c69d5570068a1c,,AlphaInterp: Probing AlphaFold 3’s Internal Representations Reveals Evolutionary Determinants of Predicted Structure and Confidence,,,interplm,no abstract in index
+30bf50e22a01388bb29bf077ee3f244531594b7a,,Autonomous de novo protein binder design with Claude,,,esmc6b,no abstract in index
+e65bc92e6b28c41d29f32d0f1546e45c9f95ba06,,MotifAE Reveals Functional Motifs from Protein Language Model: Unsupervised Discovery and Interpretability Analysis,,,interplm+interprot,no abstract in index
+7812abf722cffbfb1709328cfc108c41ccd1b951,2025,Learning interpretable rules of protein binding from a trillion interactions,10.1101/2025.10.14.682342,,interplm,no abstract in index
+bf46f4465344fa350e66acd4636e313f2cf7c8b3,2025,What does a language model know about proteins?,10.1038/s41592-025-02837-6,,interplm,no abstract in index
+f24988fe8e1b0c44232b770138e53c6eb844a883,2026,AI-Driven Precision Protease Engineering for the Food Industry,10.1016/j.tifs.2026.105611,,interplm,no abstract in index
+15bc931ad0dd54c42fc7030b89db703fdd93f24e,2026,AI-driven de novo protein design coupled with high-throughput screening: Challenges and opportunities,10.1016/j.cej.2026.180351,,esmc6b,no abstract in index
+ac5673731bfe43940170fb395564ad5ea31462c4,2026,Accordion Cloning Enables Rational Antibody Design Using Defined DNA Libraries,10.64898/2026.12.01.770663,,esmc6b,no abstract in index
+b81ee72077796439dd6000a5d6c1150726817266,2026,Decision benchmarking reveals when protein foundation models add experimental value,10.64898/2026.10.13.758966,,interplm,no abstract in index
+722afa90b2977604073f514a60a21c52cc6eb608,2026,DiffTernary: a Diffusion Model for Molecular Glue Ternary Complex Docking,10.64898/2026.11.09.765352,,esmc6b,no abstract in index
+3967e72f77d1aae8e31cb55376a571c46e1aa62c,2026,FoldAbS: Repurposing the Protein Folding Model as a Foundation Encoder for Antibody Screening,10.64898/2026.11.03.763899,,esmc6b,no abstract in index
+b6c53648855d09d08b9d9a52cfb19d5e4d57e783,2026,From Heuristics to Deep Generative Models: A Critical Review of Protein Sequence Analysis Architectures for Clinical Decision Support Systems (CDSS),10.1016/j.eswa.2026.132559,,interplm,no abstract in index
+02f90398437865884eae42bdfc90c710f0b88358,2026,Gene duplication shaped the origin and evolution of the vertebrate olfactory combinatorial code,10.64898/2026.08.31.747588,,esmc6b,no abstract in index
+b14e990e469c65cdac0e169ceb5b4efb9928864e,2026,Generating Hybrid Proteins with the MSA-Transformer,10.1101/2025.11.20.689447,,interprot,no abstract in index
+f9e026fcc0404d45c497aa238026aa8553cbb733,2026,Generative AI for environmental mass spectrometry: Opportunities and challenges,10.1016/j.trac.2026.119023,,interprot,no abstract in index
+7f8f13e25a0a95532eea3cd17b9bc04e7198da39,2026,Multiscale and physically consistent multitask learning for protein melting temperature prediction,10.1007/s13205-026-05122-1,,esmc6b,no abstract in index
+fe2f9c5c2a8b6baa4c2290effa89223c78c5c484,2026,OPUS-Design: a 3D convolutional approach for protein sequence design targeting complex spatial microenvironments,10.1007/s11432-026-5239-1,,esmc6b,no abstract in index
+949ef44d16582a303c5c3a24ba12364d82b4343d,2026,Protein language models for structural biology,10.1038/s43588-026-00993-z,,interplm,no abstract in index
+3ab8b91a81eb2d2b9acedcc4c732883b3d87d889,2026,Rubisco limits plant breeding: can biodiversity unlock it?,10.1007/s00425-026-05106-8,,esmc6b,no abstract in index
+4ccbfe3d6693e48e93711685cbc6ac82965620f9,2026,Targeted Deletions Uncover Previously Uncharacterised C1-fixing Cluster Genes as Essential for Autotrophy in Clostridium autoethanogenum,10.64898/2026.11.07.765054,,esmc6b,no abstract in index
+7af9ce5708030eb29e6e15782bc4f6fe08a77672,2026,Towards a best-in-class IgE disruptor for food allergy with Claude-enabled antibody design,10.64898/2026.11.09.765431,,esmc6b,no abstract in index
+7c6fbf018f84cb5a5325b116b75718910966bc06,2026,Year in review 2025,10.1038/s41592-025-02997-5,,interplm,no abstract in index

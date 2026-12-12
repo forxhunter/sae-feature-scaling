@@ -1,0 +1,5 @@
+representation,arm,auroc
+hidden,standardize,0.4971358850858689
+hidden,standardize_clip,0.4971691448694957
+sae,standardize,0.5118677238644264
+sae,standardize_clip,0.49995497746097484

@@ -1,0 +1,5 @@
+spots 2054, latents 256
+latents nonzero in fewer than 1% of spots: 117; in at most five spots: 59; never: 7
+mean number of nonzero latents per spot: 16.0
+in-sample OMP with two latents: latents [45, 210], R2 0.808 (notebook: [45, 210], 0.808)
+largest difference between the fold loop and cross_val_predict, published arm, seed 0: 0.00e+00

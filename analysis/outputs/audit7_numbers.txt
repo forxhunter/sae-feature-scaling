@@ -1,0 +1,325 @@
+# Round 7: results against the predictions of audit_round7_plan.md
+
+### A1. Enzyme function, 20 new splits (seeds 100 to 119)
+
+padded pooling: 20 splits, 3886 fitting and 972 held-out proteins, 164 classes
+arm | top-1 mean (sd) | top-5 mean (sd) | AUROC mean (sd)
+binary | 79.56 (1.07) | 89.06 (0.94) | 0.9668 (0.0050)
+std | 83.13 (0.86) | 90.68 (1.06) | 0.9493 (0.0068)
+std_clip | 84.39 (0.95) | 91.31 (0.99) | 0.9717 (0.0041)
+center | 83.41 (1.17) | 91.09 (1.11) | 0.9629 (0.0059)
+none | 83.44 (1.17) | 91.15 (1.05) | 0.9621 (0.0060)
+comb_all | 84.32 (1.13) | 91.22 (1.11) | 0.9713 (0.0043)
+comb_train | 83.17 (0.92) | 90.70 (1.05) | 0.9495 (0.0067)
+comb_train_clip | 84.44 (0.91) | 91.34 (1.00) | 0.9720 (0.0043)
+
+residues pooling: 20 splits, 3886 fitting and 972 held-out proteins, 164 classes
+arm | top-1 mean (sd) | top-5 mean (sd) | AUROC mean (sd)
+binary | 83.23 (1.04) | 91.05 (1.05) | 0.9778 (0.0039)
+std | 82.84 (0.90) | 90.40 (1.09) | 0.9512 (0.0064)
+std_clip | 84.29 (1.04) | 91.05 (1.13) | 0.9756 (0.0050)
+center | 83.80 (1.10) | 91.25 (1.01) | 0.9715 (0.0055)
+
+Differences (corrected resampled t interval, 19 degrees of freedom):
+padded, top-1 points, std_clip minus std: mean +1.27, 95% interval +0.79 to +1.74, positive in 20 of 20, range +0.72 to +2.26
+padded, AUROC, binary minus std: mean +0.0175, 95% interval +0.0099 to +0.0252, positive in 20 of 20, range +0.0046 to +0.0296
+padded, AUROC, std_clip minus binary: mean +0.0049, 95% interval +0.0014 to +0.0085, positive in 18 of 20, range -0.0007 to +0.0096
+padded, top-1 points, comb_all minus std: mean +1.19, 95% interval +0.62 to +1.77, positive in 20 of 20, range +0.31 to +2.37
+padded, top-1 points, comb_train minus std: mean +0.05, 95% interval -0.29 to +0.38, positive in 9 of 20, range -0.31 to +0.62
+padded, top-1 points, comb_train_clip minus std_clip: mean +0.05, 95% interval -0.24 to +0.33, positive in 10 of 20, range -0.31 to +0.82
+padded, top-1 points, std minus binary: mean +3.56, 95% interval +2.83 to +4.30, positive in 20 of 20, range +2.06 to +4.63
+padded, top-1 points, std_clip minus binary: mean +4.83, 95% interval +4.07 to +5.59, positive in 20 of 20, range +2.78 to +5.86
+padded, top-1 points, center minus binary: mean +3.85, 95% interval +2.86 to +4.83, positive in 20 of 20, range +2.16 to +5.25
+padded, top-1 points, none minus binary: mean +3.87, 95% interval +2.82 to +4.92, positive in 20 of 20, range +1.65 to +5.25
+residues, top-1 points, std_clip minus std: mean +1.45, 95% interval +0.82 to +2.08, positive in 20 of 20, range +0.62 to +2.78
+residues, AUROC, binary minus std: mean +0.0266, 95% interval +0.0193 to +0.0340, positive in 20 of 20, range +0.0133 to +0.0392
+residues, AUROC, std_clip minus binary: mean -0.0023, 95% interval -0.0057 to +0.0012, positive in 5 of 20, range -0.0074 to +0.0025
+residues, top-1 points, center minus std: mean +0.96, 95% interval +0.14 to +1.78, positive in 19 of 20, range +0.00 to +2.98
+
+Reported without a prediction:
+residues, top-1 points, std minus binary: mean -0.39, 95% interval -1.43 to +0.66, positive in 7 of 20, range -2.06 to +1.54
+residues, top-1 points, std_clip minus binary: mean +1.06, 95% interval +0.14 to +1.99, positive in 19 of 20, range -0.82 to +2.88
+residues, top-1 points, center minus binary: mean +0.57, 95% interval -0.45 to +1.59, positive in 17 of 20, range -1.65 to +2.06
+residues, AUROC, center minus binary: mean -0.0064, 95% interval -0.0104 to -0.0023, positive in 0 of 20, range -0.0132 to -0.0007
+padded, AUROC, center minus binary: mean -0.0039, 95% interval -0.0074 to -0.0004, positive in 1 of 20, range -0.0112 to +0.0004
+padded, AUROC, none minus binary: mean -0.0048, 95% interval -0.0084 to -0.0011, positive in 1 of 20, range -0.0122 to +0.0003
+padded, AUROC, comb_all minus binary: mean +0.0045, 95% interval +0.0011 to +0.0079, positive in 19 of 20, range -0.0017 to +0.0097
+padded, AUROC, comb_train minus std: mean +0.0002, 95% interval -0.0017 to +0.0021, positive in 11 of 20, range -0.0031 to +0.0029
+padded, top-5 points, std_clip minus std: mean +0.63, 95% interval +0.34 to +0.92, positive in 20 of 20
+padded, top-5 points, std minus binary: mean +1.62, positive in 20 of 20; std_clip minus binary: mean +2.25, positive in 20 of 20
+padded: latents nonzero in fewer than 1% of the fitting proteins 203 to 226 of 16384 (1.2% to 1.4%); nonzero in exactly one fitting protein 0 to 1; standardized held-out values outside the fitting range 3326 to 4831; largest standardized held-out value 2157 to 21779; fits at the limit of 500 iterations: none 17
+residues, top-5 points, std_clip minus std: mean +0.65, 95% interval +0.24 to +1.06, positive in 19 of 20
+residues, top-5 points, std minus binary: mean -0.65, positive in 2 of 20; std_clip minus binary: mean -0.01, positive in 9 of 20
+residues: latents nonzero in fewer than 1% of the fitting proteins 221 to 245 of 16384 (1.3% to 1.5%); nonzero in exactly one fitting protein 0 to 1; standardized held-out values outside the fitting range 3597 to 4583; largest standardized held-out value 2105 to 21954; fits at the limit of 500 iterations: no fit
+
+### A2. Neuropeptide classifiers, further numbers of latents
+
+layer 18: mean test accuracy over 10 folds (%); N = 50, 320, 1,000 are the stored fits of round 6
+N | published | standardized | standardized, clipped | centred | unscaled | centred minus standardized (range over folds; folds in which centred is higher)
+50 | 90.519 | 90.519 | 90.523 | 90.664 | 90.693 | +0.145 (-0.45 to +0.55; 6 of 10)
+100 | 91.027 | 91.022 | 91.024 | 91.202 | 91.229 | +0.180 (-0.28 to +0.83; 7 of 10)
+200 | 91.013 | 90.993 | 90.995 | 91.445 | 91.431 | +0.453 (-0.32 to +1.78; 7 of 10)
+320 | 91.985 | 91.971 | 91.974 | 92.399 | 92.433 | +0.429 (-0.18 to +1.54; 8 of 10)
+450 | 91.797 | 91.806 | 91.810 | 93.410 | 93.358 | +1.604 (-0.22 to +10.99; 9 of 10)
+650 | 90.704 | 90.715 | 90.727 | 92.294 | 92.274 | +1.579 (+0.12 to +5.31; 10 of 10)
+800 | 90.562 | 90.561 | 90.580 | 92.670 | 92.701 | +2.109 (+0.34 to +5.76; 10 of 10)
+1000 | 90.015 | 90.015 | 90.025 | 92.325 | 92.393 | +2.310 (+0.69 to +5.16; 10 of 10)
+1500 | not published | 88.326 | 88.331 | 91.842 | 91.834 | +3.516 (+1.11 to +6.25; 10 of 10)
+2000 | not published | 87.182 | 87.174 | 91.676 | 91.668 | +4.494 (+1.48 to +8.51; 10 of 10)
+layer 18: standardized, clipped minus standardized, largest absolute mean difference over N: 0.019
+layer 18: median over folds of centred minus standardized: N = 50: +0.21; N = 100: +0.06; N = 200: +0.08; N = 320: +0.31; N = 450: +0.59; N = 650: +1.00; N = 800: +1.69; N = 1000: +2.14; N = 1500: +2.84; N = 2000: +4.20
+layer 18: largest difference in one fold: +10.99 at N = 450, fold 9; mean over the other folds at that N: +0.56
+layer 18: that fold: published 79.45; re-run standardized 79.47; centred 90.45
+layer 18: standardized mean at N = 320 minus N = 1,500 and 2,000: 3.64, 4.79; centred: 0.56, 0.72
+layer 18: highest mean accuracy, standardized: 91.971 at N = 320
+layer 18: highest mean accuracy, centred: 93.410 at N = 450
+
+layer 60: mean test accuracy over 10 folds (%); N = 50, 320, 1,000 and 540 are the stored fits of round 6
+N | published | standardized | standardized, clipped | centred | unscaled | centred minus standardized (range over folds; folds in which centred is higher)
+50 | 91.964 | 91.927 | 91.927 | 91.932 | 91.934 | +0.005 (-0.04 to +0.12; 2 of 10)
+100 | 92.022 | 92.174 | 92.175 | 92.155 | 92.153 | -0.019 (-0.09 to +0.07; 2 of 10)
+200 | 92.343 | 92.378 | 92.378 | 92.360 | 92.352 | -0.018 (-0.10 to +0.02; 3 of 10)
+320 | 92.023 | 92.105 | 92.108 | 92.123 | 92.095 | +0.017 (-0.09 to +0.13; 5 of 10)
+450 | 92.403 | 92.473 | 92.472 | 92.496 | 92.487 | +0.023 (-0.22 to +0.17; 6 of 10)
+540 | 92.761 | 92.756 | 92.756 | 92.706 | 92.687 | -0.051 (-0.33 to +0.08; 3 of 10)
+650 | 92.556 | 92.621 | 92.618 | 92.559 | 92.538 | -0.062 (-0.24 to +0.03; 2 of 10)
+800 | 92.497 | 92.483 | 92.485 | 92.457 | 92.414 | -0.025 (-0.23 to +0.28; 5 of 10)
+1000 | 91.646 | 91.678 | 91.680 | 91.691 | 91.594 | +0.012 (-0.16 to +0.19; 7 of 10)
+1500 | not published | 89.401 | 89.403 | 89.293 | 89.169 | -0.108 (-0.73 to +0.50; 4 of 10)
+2000 | not published | 87.621 | 87.624 | 86.958 | 86.818 | -0.663 (-2.71 to +0.30; 2 of 10)
+layer 60: standardized, clipped minus standardized, largest absolute mean difference over N: 0.003
+layer 60: median over folds of centred minus standardized: N = 50: +0.00; N = 100: -0.02; N = 200: -0.00; N = 320: +0.01; N = 450: +0.02; N = 540: -0.03; N = 650: -0.05; N = 800: -0.02; N = 1000: +0.02; N = 1500: -0.07; N = 2000: -0.44
+layer 60: largest difference in one fold: +0.50 at N = 1500, fold 9; mean over the other folds at that N: -0.18
+layer 60: that fold: published not published; re-run standardized 76.68; centred 77.18
+layer 60: standardized mean at N = 320 minus N = 1,500 and 2,000: 2.70, 4.48; centred: 2.83, 5.17
+layer 60: highest mean accuracy, standardized: 92.756 at N = 540
+layer 60: highest mean accuracy, centred: 92.706 at N = 540
+
+layer 18, tolerance 1e-8 and at most 50,000 iterations (sensitivity analysis):
+N | standardized | centred | centred minus standardized | largest number of iterations
+800 | 90.565 | 92.731 | +2.165 | 538
+2000 | 87.241 | 91.613 | +4.372 | 1226
+
+### B1. Boltz-1 probing, rebuilt from public parts
+
+labels: 11 of 15 concepts have the committed number of positive residues; the others: beta_strand 2141 (committed 2033); compositional_bias:low_complexity 299 (committed 278); helix 3130 (committed 2810); turn 249 (committed 275)
+
+extraction: 485 of 486 proteins processed (195171 of 196136 residues); out of memory: 1
+proteins not processed: length 965 to 965 residues (median 965); processed: 101 to 955 (median 369)
+processed proteins: MSA depth given to the model 21 to 4096 (median 4096); at the limit of 4,096 sequences: 303; peak GPU memory up to 11.9 GiB; 1.8 h in all
+secondary: 393 proteins and 154299 residues in the probes (committed: 393 and 154299)
+swissprot: 98 proteins and 44003 residues in the probes (committed: 99 and 44968)
+pilot proteins extracted again in the main run: 4 proteins, layers 20 and 47, pilots with one and with three recycling steps; largest absolute difference of an activation 0
+
+layer 20, secondary: F1 by concept (raw activation; SAE code, mean of three seeds)
+concept | raw committed | raw std | raw std_clip | raw center | raw none | SAE committed | SAE std | SAE std_clip
+secondary_structure:helix | 0.841 | 0.838 | 0.838 | 0.838 | 0.838 | 0.842 | 0.839 | 0.839
+secondary_structure:strand | 0.833 | 0.832 | 0.832 | 0.832 | 0.832 | 0.832 | 0.833 | 0.833
+secondary_structure:coil | 0.900 | 0.902 | 0.902 | 0.902 | 0.902 | 0.902 | 0.903 | 0.903
+
+layer 20, swissprot: F1 by concept (raw activation; SAE code, mean of three seeds)
+concept | raw committed | raw std | raw std_clip | raw center | raw none | SAE committed | SAE std | SAE std_clip
+beta_strand | 0.298 | 0.311 | 0.311 | 0.312 | 0.312 | 0.293 | 0.300 | 0.300
+binding_site:substrate | 0.059 | 0.052 | 0.052 | 0.029 | 0.037 | 0.060 | 0.045 | 0.045
+compositional_bias:basic_and_acidic_residues | 0.446 | 0.450 | 0.450 | 0.442 | 0.445 | 0.412 | 0.407 | 0.407
+compositional_bias:low_complexity | 0.235 | 0.280 | 0.280 | 0.214 | 0.284 | 0.247 | 0.238 | 0.238
+compositional_bias:polar_residues | 0.185 | 0.181 | 0.181 | 0.216 | 0.226 | 0.151 | 0.185 | 0.185
+disulfide_bond | 0.453 | 0.494 | 0.492 | 0.479 | 0.492 | 0.445 | 0.497 | 0.496
+glycosylation:n-linked_glcnac_asparagine | 0.153 | 0.156 | 0.156 | 0.095 | 0.417 | 0.150 | 0.138 | 0.138
+helix | 0.405 | 0.401 | 0.401 | 0.401 | 0.401 | 0.403 | 0.391 | 0.391
+modified_residue:phosphoserine | 0.042 | 0.043 | 0.043 | 0.031 | 0.186 | 0.028 | 0.036 | 0.036
+region:disordered | 0.869 | 0.881 | 0.881 | 0.874 | 0.882 | 0.871 | 0.876 | 0.876
+signal_peptide | 0.755 | 0.803 | 0.803 | 0.803 | 0.814 | 0.763 | 0.814 | 0.815
+turn | 0.079 | 0.062 | 0.062 | 0.062 | 0.062 | 0.062 | 0.066 | 0.066
+
+layer 47, secondary: F1 by concept (raw activation; SAE code, mean of three seeds)
+concept | raw committed | raw std | raw std_clip | raw center | raw none | SAE committed | SAE std | SAE std_clip
+secondary_structure:helix | 0.847 | 0.845 | 0.845 | 0.845 | 0.846 | 0.850 | 0.849 | 0.849
+secondary_structure:strand | 0.822 | 0.822 | 0.822 | 0.823 | 0.823 | 0.823 | 0.823 | 0.823
+secondary_structure:coil | 0.903 | 0.904 | 0.904 | 0.903 | 0.904 | 0.904 | 0.905 | 0.905
+
+layer 47, swissprot: F1 by concept (raw activation; SAE code, mean of three seeds)
+concept | raw committed | raw std | raw std_clip | raw center | raw none | SAE committed | SAE std | SAE std_clip
+beta_strand | 0.289 | 0.339 | 0.339 | 0.336 | 0.332 | 0.277 | 0.325 | 0.326
+binding_site:substrate | 0.047 | 0.060 | 0.060 | 0.042 | 0.095 | 0.037 | 0.038 | 0.038
+compositional_bias:basic_and_acidic_residues | 0.408 | 0.369 | 0.369 | 0.372 | 0.372 | 0.375 | 0.337 | 0.337
+compositional_bias:low_complexity | 0.232 | 0.200 | 0.200 | 0.180 | 0.206 | 0.188 | 0.157 | 0.157
+compositional_bias:polar_residues | 0.169 | 0.171 | 0.171 | 0.173 | 0.160 | 0.149 | 0.162 | 0.162
+disulfide_bond | 0.432 | 0.439 | 0.441 | 0.451 | 0.470 | 0.446 | 0.421 | 0.422
+glycosylation:n-linked_glcnac_asparagine | 0.137 | 0.148 | 0.148 | 0.084 | 0.375 | 0.126 | 0.135 | 0.135
+helix | 0.380 | 0.410 | 0.411 | 0.411 | 0.409 | 0.375 | 0.401 | 0.401
+modified_residue:phosphoserine | 0.013 | 0.030 | 0.030 | 0.010 | 0.039 | 0.008 | 0.011 | 0.011
+region:disordered | 0.864 | 0.874 | 0.874 | 0.873 | 0.874 | 0.854 | 0.863 | 0.863
+signal_peptide | 0.758 | 0.786 | 0.786 | 0.729 | 0.769 | 0.738 | 0.774 | 0.774
+turn | 0.089 | 0.066 | 0.066 | 0.066 | 0.069 | 0.064 | 0.057 | 0.057
+
+reproduction, layer 47, raw probe, published scaling: largest absolute difference over helix, strand, coil 0.002 (criterion 0.02); mean absolute difference over 12 SwissProt concepts 0.022 (criterion 0.05); criteria met
+layer 20, raw probe, secondary: mean absolute difference from the committed F1 0.002, largest 0.002
+layer 20, raw probe, swissprot: mean absolute difference from the committed F1 0.017, largest 0.048
+layer 20, SAE probe, secondary: mean absolute difference from the committed F1 0.002, largest 0.003
+layer 20, SAE probe, swissprot: mean absolute difference from the committed F1 0.018, largest 0.052
+layer 47, raw probe, secondary: mean absolute difference from the committed F1 0.001, largest 0.002
+layer 47, raw probe, swissprot: mean absolute difference from the committed F1 0.022, largest 0.051
+layer 47, SAE probe, secondary: mean absolute difference from the committed F1 0.000, largest 0.001
+layer 47, SAE probe, swissprot: mean absolute difference from the committed F1 0.020, largest 0.048
+
+SAE probe, clipped minus published scaling, each SAE and concept (90 values): -0.0008 to +0.0023
+raw probe, clipped minus published scaling, each concept (30 values): -0.0018 to +0.0021
+
+Reported without a prediction: centring and no scaling (SAE: the first of the three SAEs of each layer)
+representation | layer | set | arm | mean change of F1 against the published scaling (range over concepts) | fits at the limit of 2,000 iterations
+raw | 20 | secondary | center | -0.0000 (-0.0001 to +0.0002) | 0 of 15
+raw | 20 | swissprot | center | -0.0130 (-0.0659 to +0.0350) | 0 of 60
+raw | 47 | secondary | center | +0.0001 (-0.0005 to +0.0005) | 0 of 15
+raw | 47 | swissprot | center | -0.0135 (-0.0638 to +0.0123) | 11 of 60
+raw | 20 | secondary | none | -0.0001 (-0.0005 to +0.0001) | 0 of 15
+raw | 20 | swissprot | none | +0.0370 (-0.0146 to +0.2617) | 23 of 60
+raw | 47 | secondary | none | +0.0005 (-0.0000 to +0.0009) | 9 of 15
+raw | 47 | swissprot | none | +0.0232 (-0.0174 to +0.2275) | 27 of 60
+SAE | 20 | secondary | center | -0.0000 (-0.0003 to +0.0002) | 0 of 15
+SAE | 20 | swissprot | center | -0.0148 (-0.0530 to +0.0166) | 17 of 60
+SAE | 47 | secondary | center | -0.0000 (-0.0005 to +0.0004) | 15 of 15
+SAE | 47 | swissprot | center | -0.0169 (-0.0585 to +0.0091) | 37 of 60
+SAE | 20 | secondary | none | -0.0001 (-0.0002 to +0.0001) | 11 of 15
+SAE | 20 | swissprot | none | +0.0343 (-0.0293 to +0.2803) | 27 of 60
+SAE | 47 | secondary | none | -0.0001 (-0.0010 to +0.0010) | 15 of 15
+SAE | 47 | swissprot | none | +0.0142 (-0.0407 to +0.1772) | 27 of 60
+fits at the limit with the published scaling: raw 0, SAE 0
+
+folds, raw: layer | set | columns | columns nonzero in under 1% of fitting residues | smallest fitting set | share of held-out values outside the fitting range | largest absolute standardized held-out value
+20 | secondary | 384 | nan | 123396 | 1.67e-05 | 7.4
+20 | swissprot | 384 | nan | 35163 | 6.44e-05 | 6.9
+47 | secondary | 384 | nan | 123396 | 1.70e-05 | 17.8
+47 | swissprot | 384 | nan | 35163 | 5.95e-05 | 12.7
+
+folds, sae: layer | set | columns | columns nonzero in under 1% of fitting residues | smallest fitting set | share of held-out values outside the fitting range | largest absolute standardized held-out value
+20 | secondary | 758 | 4.4 | 123396 | 8.50e-06 | 134.8
+20 | swissprot | 758 | 4.5 | 35163 | 3.19e-05 | 129.2
+47 | secondary | 760 | 14.7 | 123396 | 8.44e-06 | 682.8
+47 | swissprot | 759 | 14.1 | 35163 | 3.00e-05 | 388.7
+
+negative control (labels exchanged between proteins of similar length, layer 47, raw probe): secondary_structure:helix 0.533 (with the true labels 0.845); secondary_structure:strand 0.206 (with the true labels 0.822); secondary_structure:coil 0.626 (with the true labels 0.904); beta_strand 0.101 (with the true labels 0.339); binding_site:substrate 0.003 (with the true labels 0.060); compositional_bias:basic_and_acidic_residues 0.035 (with the true labels 0.369); compositional_bias:low_complexity 0.008 (with the true labels 0.200); compositional_bias:polar_residues 0.012 (with the true labels 0.171); disulfide_bond 0.053 (with the true labels 0.439); glycosylation:n-linked_glcnac_asparagine 0.002 (with the true labels 0.148); helix 0.171 (with the true labels 0.410); modified_residue:phosphoserine 0.002 (with the true labels 0.030); region:disordered 0.166 (with the true labels 0.874); signal_peptide 0.345 (with the true labels 0.786); turn 0.012 (with the true labels 0.066)
+
+SAE codes of the rebuilt activations: layer 20: reconstruction error relative to the variance 0.028 (published evaluation 0.029), 256 active latents per residue; layer 47: reconstruction error relative to the variance 0.032 (published evaluation 0.030), 256 active latents per residue
+share of the 2,048 latents that are nonzero on a residue of the secondary-structure proteins (published): layer 20 seed 1: 0.3696 (0.3696); layer 20 seed 2: 0.3691 (0.3691); layer 20 seed 3: 0.3711 (0.3711); layer 47 seed 1: 0.3721 (0.3711); layer 47 seed 2: 0.3711 (0.3711); layer 47 seed 3: 0.3706 (0.3706); equal for 5 of 6 SAEs
+
+### B2. interpreTFM gene-level read-out, CosMx section, Geneformer layer 2
+
+representation | arm | mean test AUROC over five splits (sd) | published | concepts per split
+hidden | center | 0.684 (0.009) | 0.684 | 2834
+hidden | none | 0.685 (0.010) | none | 2834
+hidden | standardize | 0.680 (0.007) | 0.681 | 2834
+hidden | standardize_clip | 0.681 (0.007) | none | 2834
+sae | center | 0.667 (0.017) | 0.659 | 2834
+sae | none | 0.666 (0.017) | none | 2834
+sae | standardize | 0.605 (0.014) | 0.620 | 2834
+sae | standardize_clip | 0.642 (0.012) | none | 2834
+
+reproduction (criterion: within 0.03 of the published value): hidden center -0.000; hidden standardize -0.001; sae center +0.008; sae standardize -0.015; criterion met
+sae, standardize_clip minus standardize: mean +0.0363, range over splits +0.0267 to +0.0428
+sae, center minus standardize: mean +0.0615, range over splits +0.0428 to +0.0775
+sae, none minus standardize: mean +0.0604, range over splits +0.0413 to +0.0768
+hidden, standardize_clip minus standardize: mean +0.0002, range over splits +0.0000 to +0.0007
+hidden, center minus standardize: mean +0.0035, range over splits +0.0014 to +0.0062
+hidden, none minus standardize: mean +0.0048, range over splits +0.0013 to +0.0110
+raw minus SAE: standardize +0.075; standardize_clip +0.039; center +0.017; none +0.019; published 0.061 standardized and 0.025 centred
+
+fitting sets (mean over splits): hidden: 851 fitting genes, 1152 columns, 0 nonzero in under 1% of the fitting genes, 0 nonzero in one, 0 with one gene holding over half of the column sum, 0 with a standardized fitting value above 10, largest absolute standardized fitting value 5.1, largest absolute standardized held-out value 4.4, share of held-out values outside the fitting range 0.0022; sae: 851 fitting genes, 9216 columns, 0 nonzero in under 1% of the fitting genes, 0 nonzero in one, 1774 with one gene holding over half of the column sum, 9068 with a standardized fitting value above 10, largest absolute standardized fitting value 29.2, largest absolute standardized held-out value 4654.1, share of held-out values outside the fitting range 0.0012
+largest absolute standardized value over the splits: hidden: held-out genes 4.1 to 4.5 (mean 4.4), fitting genes 5.1 to 5.2; sae: held-out genes 1711.6 to 8229.0 (mean 4654.1), fitting genes 29.2 to 29.2
+
+forward pass: 81236 cells, 10505933 tokens of panel genes, 946 genes observed, mean number of active latents per token 127.3 (quality record of the released SAE: 125.3), peak GPU memory 5.88 GiB
+
+negative control (concept labels permuted between genes, split 0): hidden standardize 0.497; hidden standardize_clip 0.497; sae standardize 0.512; sae standardize_clip 0.500
+
+### B2. interpreTFM, values of its repository for six layers (not results of this work)
+
+layer | raw standardized | raw centred | SAE standardized | SAE centred | SAE centred minus standardized | raw centred minus standardized | raw minus SAE standardized | raw minus SAE centred
+CosMx, scGPT layer 2 | 0.678 | 0.685 | 0.636 | 0.680 | +0.044 | +0.007 | +0.042 | +0.005
+CosMx, Geneformer layer 2 | 0.681 | 0.684 | 0.620 | 0.659 | +0.039 | +0.003 | +0.061 | +0.025
+CosMx, C2S-Scale layer 14 | 0.745 | 0.740 | 0.666 | 0.732 | +0.066 | -0.005 | +0.079 | +0.008
+Xenium, scGPT layer 3 | 0.662 | 0.662 | 0.592 | 0.630 | +0.038 | +0.000 | +0.070 | +0.032
+Xenium, Geneformer layer 2 | 0.666 | 0.669 | 0.608 | 0.636 | +0.028 | +0.003 | +0.058 | +0.033
+Xenium, C2S-Scale layer 14 | 0.678 | 0.673 | 0.613 | 0.680 | +0.067 | -0.005 | +0.065 | -0.007
+SAE, centred minus standardized: +0.028 to +0.067
+raw, centred minus standardized: -0.005 to +0.007
+raw minus SAE, standardized: +0.042 to +0.079
+raw minus SAE, centred: -0.007 to +0.033
+layers with raw above SAE: standardized 6 of 6; centred 5 of 6
+the test of that repository asserts the order raw above SAE on the standardized values at tests/reproduction/test_model_stages.py, line 314 (commit cbfd673)
+
+### B3. SAFFRON read-out, colorectal tutorial data
+
+spots 2054, latents 256
+latents nonzero in fewer than 1% of spots: 117; in at most five spots: 59; never: 7
+mean number of nonzero latents per spot: 16.0
+in-sample OMP with two latents: latents [45, 210], R2 0.808 (notebook: [45, 210], 0.808)
+largest difference between the fold loop and cross_val_predict, published arm, seed 0: 0.00e+00
+latents nonzero in at least one spot and in fewer than 1% of spots: 110; in one to five spots: 52
+
+cross-validated R2, seed 0 (the published folds) and mean over seeds 0 to 9
+model | arm | seed 0 | mean of ten seeds (range)
+omp_2 | all_rows | 0.8077 | 0.8083 (0.8070 to 0.8113)
+omp_2 | fold | 0.8077 | 0.8073 (0.8067 to 0.8077)
+omp_2 | fold_clip | 0.8077 | 0.8074 (0.8068 to 0.8077)
+omp_2 | center | 0.6426 | 0.6428 (0.6420 to 0.6433)
+omp_2 | none | 0.6426 | 0.6428 (0.6420 to 0.6433)
+omp_20 | all_rows | 0.9520 | 0.9533 (0.9520 to 0.9547)
+omp_20 | fold | 0.9535 | 0.9541 (0.9523 to 0.9554)
+omp_20 | fold_clip | 0.9536 | 0.9542 (0.9525 to 0.9554)
+omp_20 | center | 0.9576 | 0.9576 (0.9571 to 0.9582)
+omp_20 | none | 0.9576 | 0.9576 (0.9571 to 0.9582)
+ridge | all_rows | 0.9596 | 0.9606 (0.9596 to 0.9613)
+ridge | fold | 0.9597 | 0.9606 (0.9597 to 0.9613)
+ridge | fold_clip | 0.9607 | 0.9613 (0.9607 to 0.9619)
+ridge | center | 0.9649 | 0.9651 (0.9646 to 0.9657)
+ridge | none | 0.9649 | 0.9651 (0.9646 to 0.9657)
+
+### B5. Low-N fitness probes, every column clipped (audit_round7_lown_note.md)
+
+fits: 1080, 540 per arm; cells (data set and training size): 30; runs per cell, probe and arm: 9 to 9; runs without a test Spearman: 0
+mean lead of the SAE probe over the cells: standard +0.0230; clip_all +0.0193; change -0.0037
+change of the lead in a cell: -0.0288 to +0.0095; median absolute change 0.0029
+standard: SAE ahead in 22 of 30 cells
+clip_all: SAE ahead in 23 of 30 cells
+sign of the lead the same under both arms in 29 of 30 cells
+SAE probe, clip_all minus standard over the cells: mean +0.0143 (-0.0302 to +0.0951); higher in 27 of 30 cells; mean test Spearman 0.4355 standard, 0.4498 clip_all
+dense probe, clip_all minus standard over the cells: mean +0.0180 (-0.0248 to +0.1240); higher in 28 of 30 cells; mean test Spearman 0.4126 standard, 0.4306 clip_all
+
+by training size (mean over six data sets)
+size | dense standard | dense clip_all | SAE standard | SAE clip_all | lead standard | lead clip_all | share of standardized test values outside the training range: dense, SAE | rise under clip_all: dense, SAE
+6 | 0.2001 | 0.2401 | 0.2226 | 0.2518 | +0.0225 | +0.0118 | 0.3299, 0.2486 | +0.0399, +0.0292
+8 | 0.2551 | 0.2884 | 0.2856 | 0.3067 | +0.0305 | +0.0184 | 0.2537, 0.1913 | +0.0332, +0.0211
+24 | 0.3857 | 0.3990 | 0.4181 | 0.4322 | +0.0324 | +0.0332 | 0.0917, 0.0680 | +0.0133, +0.0141
+96 | 0.5555 | 0.5588 | 0.5850 | 0.5898 | +0.0295 | +0.0310 | 0.0228, 0.0170 | +0.0033, +0.0048
+384 | 0.6663 | 0.6666 | 0.6662 | 0.6686 | -0.0001 | +0.0020 | 0.0057, 0.0043 | +0.0004, +0.0024
+share of the summed rise over the training sizes that falls on sizes 6 and 8: dense 81%; SAE 70%
+
+per training size, published scaling: rows that fit the scaler | expected share outside the range for exchangeable rows, 2/(n+1) | penalties chosen (dense; SAE) | SAE columns not constant in the training rows: mean (min to max) | upper bound of the SAE share outside the range over the columns that are not constant
+6 | 5 | 0.3333 (33.3%) | 0.001; 0.001 | 3126 (1708 to 3995) of 4096 | 0.3245 (32.5%)
+8 | 7 | 0.2500 (25.0%) | 0.001; 0.001 | 3137 (1730 to 3996) of 4096 | 0.2474 (24.7%)
+24 | 22 | 0.0870 (8.7%) | 0.001, 10, 30, 100; 0.001, 30, 100 | 3176 (1756 to 4001) of 4096 | 0.0877 (8.8%)
+96 | 87 | 0.0227 (2.3%) | 0.001, 1, 3, 10, 30, 100; 0.001, 10, 100 | 3220 (1800 to 4007) of 4096 | 0.0217 (2.2%)
+384 | 346 | 0.0058 (0.6%) | 10, 30, 100; 0.001, 30, 100 | 3259 (1829 to 4009) of 4096 | 0.0054 (0.5%)
+
+earlier run, clipping of rare columns only: mean lead +0.0233 (standard +0.0230); largest change of a cell 0.0053
+
+### Predictions
+stage | prediction | holds | observed
+A1 | a | yes | mean +1.27, positive in 20 of 20
+A1 | b | yes | binary above std in 20 of 20; std_clip above binary in 18 of 20
+A1 | c | yes | comb_all minus std +1.19; comb_train minus std +0.05
+A1 | d | yes | std above binary in 20 of 20; std_clip above binary in 20 of 20; center above binary in 20 of 20; none above binary in 20 of 20
+A1 | e | yes | std_clip minus std +1.45; binary above std in 20 of 20; AUROC std_clip minus binary -0.0023
+A2 | a | yes | largest deviation 0.020; value at 800 is 1.41 below the value at 320
+A2 | b | no | centred mean minus the centred mean at N = 320: N = 450: +1.01; N = 650: -0.11; N = 800: +0.27; N = 1500: -0.56; N = 2000: -0.72
+A2 | c | no | 450: +1.60; 800: +2.11; 2,000: +4.49; decreases between neighbours: 2 (200 to 320: -0.024, 450 to 650: -0.025)
+A2 | d | no | largest absolute difference 0.663 (N = 2000); decline from 540 to 1,000: standardized 1.08, centred 1.02
+B1 | a | yes | largest absolute change 0.0000
+B1 | b | yes | layer 20: +0.0000; layer 47: +0.0001
+B1 | c | yes | layer 20: 0.010 published scaling, 0.010 clipped; layer 47: 0.017 published scaling, 0.018 clipped
+B2 | a | yes | clipping +0.0363; centring +0.0615
+B2 | b | yes | +0.0002
+B3 | a | yes | largest change over ten seeds: per-fold scaler 0.0001; clipping 0.0012
+B5 | a | yes | lead +0.0230 with the published scaling and +0.0193 with every column clipped; change -0.0037
+
+predictions decided: 16; hold: 13; do not hold: 3

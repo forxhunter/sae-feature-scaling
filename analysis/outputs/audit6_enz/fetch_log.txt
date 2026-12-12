@@ -1,0 +1,10 @@
+fetched (UTC): 2026-12-11T19:05:20Z
+EC1: available 24302, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC2: available 73998, fetched 2500 (cap 2500); UniProt release 2026_04 04-November-2026
+EC3: available 41899, fetched 2500 (cap 2500); UniProt release 2026_04 04-November-2026
+EC4: available 22146, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC5: available 14007, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC6: available 25727, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+EC7: available 10490, fetched 1500 (cap 1500); UniProt release 2026_04 04-November-2026
+cleaning: total 12500, kept 11368, x_or_u 27, short_ec 343, short_row 19, duplicate 743
+after the length filter: 10237; EC subclasses: 239; selected: 5013 (published: 4,868 proteins in 161 subclasses with at least five proteins)

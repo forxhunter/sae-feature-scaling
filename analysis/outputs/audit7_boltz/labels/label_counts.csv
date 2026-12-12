@@ -1,0 +1,16 @@
+concept_set,concept,pos_residues,pos_domains,n_proteins_with_concept,set_n_proteins,set_n_residues,committed_pos_residues,committed_pos_domains,committed_set_n_proteins,committed_set_n_residues
+swissprot,beta_strand,2141,357,24,99,44968,2033,352,99,44968
+swissprot,binding_site:substrate,83,50,15,99,44968,83,50,99,44968
+swissprot,compositional_bias:basic_and_acidic_residues,506,30,18,99,44968,506,30,99,44968
+swissprot,compositional_bias:low_complexity,299,17,13,99,44968,278,16,99,44968
+swissprot,compositional_bias:polar_residues,279,19,12,99,44968,279,19,99,44968
+swissprot,disulfide_bond,1179,25,12,99,44968,1179,25,99,44968
+swissprot,glycosylation:n-linked_glcnac_asparagine,47,47,13,99,44968,47,47,99,44968
+swissprot,helix,3130,329,24,99,44968,2810,295,99,44968
+swissprot,modified_residue:phosphoserine,26,25,10,99,44968,26,25,99,44968
+swissprot,region:disordered,3949,73,39,99,44968,3949,73,99,44968
+swissprot,signal_peptide,480,22,22,99,44968,480,22,99,44968
+swissprot,turn,249,71,23,99,44968,275,80,99,44968
+secondary,secondary_structure:helix,56977,4760,393,393,154299,56977,4760,393,154299
+secondary,secondary_structure:strand,18449,5108,324,393,154299,18449,5108,393,154299
+secondary,secondary_structure:coil,78873,9787,393,393,154299,78873,9787,393,154299

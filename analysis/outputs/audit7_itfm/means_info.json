@@ -1,0 +1,289 @@
+{
+ "info": {
+  "n_cells": 81236,
+  "n_genes": 960,
+  "genes_in_vocabulary": 947,
+  "genes_named_by_their_own_id": 946,
+  "cells_without_vocabulary_gene": 0,
+  "tokens_of_panel_genes": 10505933,
+  "genes_observed": 946,
+  "mean_active_latents_per_token": 127.28925189224032,
+  "sum_squared_error_per_token": 26.58628056731135,
+  "seconds": 272,
+  "peak_gpu_gib": 5.88,
+  "truncation_check_max_abs_diff": 0.0
+ },
+ "published_metrics": {
+  "sae_qc": {
+   "lambda": 1.0,
+   "rule": "l0_frac<=0.02, dead_frac<=0.25, min fvu",
+   "grid": [
+    1.0
+   ],
+   "n_rows": 30720,
+   "fvu": 0.0774742243524081,
+   "l0_mean": 125.3103515625,
+   "l0_frac": 0.013597043355305989,
+   "dead_frac": 0.0,
+   "checkpoint_step": 7543,
+   "untrained": {
+    "fvu": 1.5155587042145087,
+    "l0_mean": 4630.576497395833,
+    "l0_frac": 0.5024497067486798,
+    "dead_frac": 0.0
+   }
+  },
+  "concept_f1": {
+   "row_sae": {
+    "concept_f1": 0.3493717312812805,
+    "n_concepts": 3740,
+    "n_concepts_scored": 5649,
+    "share_test_f1_ge_0.5": 0.12941176470588237,
+    "unit": "row",
+    "representation": "sae"
+   },
+   "row_raw": {
+    "concept_f1": 0.11028900742530823,
+    "n_concepts": 3740,
+    "n_concepts_scored": 5649,
+    "share_test_f1_ge_0.5": 0.0,
+    "unit": "row",
+    "representation": "raw"
+   },
+   "row_untrained": {
+    "concept_f1": 0.16634270548820496,
+    "n_concepts": 3740,
+    "n_concepts_scored": 5649,
+    "share_test_f1_ge_0.5": 0.0,
+    "unit": "row",
+    "representation": "untrained"
+   },
+   "gene_sae": {
+    "concept_f1": 0.017212403938174248,
+    "n_concepts": 2571,
+    "n_concepts_scored": 3095,
+    "share_test_f1_ge_0.5": 0.013224426293271101,
+    "unit": "gene",
+    "representation": "sae"
+   },
+   "gene_raw": {
+    "concept_f1": 0.05423136427998543,
+    "n_concepts": 2571,
+    "n_concepts_scored": 3095,
+    "share_test_f1_ge_0.5": 0.0,
+    "unit": "gene",
+    "representation": "raw"
+   },
+   "gene_untrained": {
+    "concept_f1": 0.03955662250518799,
+    "n_concepts": 2571,
+    "n_concepts_scored": 3095,
+    "share_test_f1_ge_0.5": 0.0007779074290159471,
+    "unit": "gene",
+    "representation": "untrained"
+   }
+  },
+  "concept_f1_summary": {
+   "tau": 0.15,
+   "concept_size": [
+    5,
+    100
+   ]
+  },
+  "features": {
+   "rule": {
+    "tau": 0.15,
+    "min_valid_f1": 0.4,
+    "concept_size": [
+     5,
+     100
+    ],
+    "min_features": 10,
+    "unit": "row"
+   },
+   "n_eligible_concepts": 3740,
+   "n_concepts_kept": 1223,
+   "n_features": 261,
+   "enough_features": true,
+   "valid_f1_mean": 0.5088522670498085,
+   "test_f1_mean": 0.5083094759003832,
+   "test_f1_median": 0.48672432
+  },
+  "specificity": {
+   "sae": {
+    "gsi": {
+     "n_features": 9216,
+     "n_shuffles": 5,
+     "excess_mean": 0.14629672467708588,
+     "excess_median": 0.1362617164850235,
+     "excess_p90": 0.22570884227752686,
+     "gini_mean": 0.21094371378421783,
+     "shuffled_mean": 0.06464698910713196,
+     "excess_mean_retained": 0.15496163070201874
+    },
+    "mhr": {
+     "mhr": 0.6153333336114883,
+     "null_mean": 0.1354866667855531,
+     "null_sd": 0.0209296397798045,
+     "chance": 0.10416666666666667,
+     "k": 100
+    }
+   },
+   "raw": {
+    "gsi": {
+     "n_features": 2302,
+     "n_shuffles": 5,
+     "excess_mean": 0.07914279401302338,
+     "excess_median": 0.0710243433713913,
+     "excess_p90": 0.1256820112466812,
+     "gini_mean": 0.09256498515605927,
+     "shuffled_mean": 0.013422188349068165
+    },
+    "mhr": {
+     "mhr": 0.5170000050216913,
+     "null_mean": 0.1353266670713201,
+     "null_sd": 0.019934614188107425,
+     "chance": 0.10416666666666667,
+     "k": 100
+    }
+   },
+   "genes": {
+    "gsi": {
+     "n_features": 960,
+     "n_shuffles": 5,
+     "excess_mean": 0.19416499137878418,
+     "excess_median": 0.18017014861106873,
+     "excess_p90": 0.328473299741745,
+     "gini_mean": 0.30080702900886536,
+     "shuffled_mean": 0.10664201527833939
+    },
+    "mhr": {
+     "mhr": 0.567666663043201,
+     "null_mean": 0.10273333352431656,
+     "null_sd": 0.020932165589762283,
+     "chance": 0.10416666666666667,
+     "k": 100
+    }
+   }
+  },
+  "specificity_params": {
+   "n_cells_sampled": 81236,
+   "shards_read": 60,
+   "n_shards": 60
+  },
+  "tis": {
+   "n_cells": 81236,
+   "hidden_dim": 1152,
+   "gain": 0.17088216543197632,
+   "tis_mean": 0.6710622310638428,
+   "tis_shuffled_mean": 0.5001800656318665,
+   "tis_pca_mean": 0.5231391191482544
+  },
+  "readout": {
+   "celltype": {
+    "mean_probe_test_auroc_standardize_mean": 0.6136387004,
+    "mean_probe_test_auroc_standardize_std": 0.0124202261,
+    "mean_probe_test_auroc_center_mean": 0.6145172593,
+    "mean_single_test_auroc_mean": 0.594790684,
+    "n_splits": 5
+   },
+   "coexpression_pc50": {
+    "mean_probe_test_auroc_standardize_mean": 0.6038227364,
+    "mean_probe_test_auroc_standardize_std": 0.0137312577,
+    "mean_probe_test_auroc_center_mean": 0.6342308603,
+    "mean_single_test_auroc_mean": 0.5702265883,
+    "n_splits": 5
+   },
+   "coexpression": {
+    "mean_probe_test_auroc_standardize_mean": 0.5877720476,
+    "mean_probe_test_auroc_standardize_std": 0.0102432526,
+    "mean_probe_test_auroc_center_mean": 0.6323044505,
+    "mean_single_test_auroc_mean": 0.6059453417,
+    "n_splits": 5
+   },
+   "hidden": {
+    "mean_probe_test_auroc_standardize_mean": 0.6774986344,
+    "mean_probe_test_auroc_standardize_std": 0.007230209,
+    "mean_probe_test_auroc_center_mean": 0.6811256662,
+    "mean_single_test_auroc_mean": 0.5731656058,
+    "n_splits": 5
+   },
+   "random_1152": {
+    "mean_probe_test_auroc_standardize_mean": 0.5005376266,
+    "mean_probe_test_auroc_standardize_std": 0.0168377462,
+    "mean_probe_test_auroc_center_mean": 0.5009396507,
+    "mean_single_test_auroc_mean": 0.5018338493,
+    "n_splits": 5
+   },
+   "sae": {
+    "mean_probe_test_auroc_standardize_mean": 0.6018223002,
+    "mean_probe_test_auroc_standardize_std": 0.0143027148,
+    "mean_probe_test_auroc_center_mean": 0.6635823243,
+    "mean_single_test_auroc_mean": 0.5583251508,
+    "n_splits": 5
+   },
+   "trivial": {
+    "mean_probe_test_auroc_standardize_mean": 0.5542394761,
+    "mean_probe_test_auroc_standardize_std": 0.0224771835,
+    "mean_probe_test_auroc_center_mean": 0.5324729153,
+    "mean_single_test_auroc_mean": 0.5396754294,
+    "n_splits": 5
+   },
+   "untrained": {
+    "mean_probe_test_auroc_standardize_mean": 0.6688557292,
+    "mean_probe_test_auroc_standardize_std": 0.0117595147,
+    "mean_probe_test_auroc_center_mean": 0.6857714027,
+    "mean_single_test_auroc_mean": 0.5662707269,
+    "n_splits": 5
+   }
+  },
+  "layer_table": {
+   "layer": "layer_1",
+   "hidden_dim": 1152,
+   "tis_n_cells": 81236,
+   "tis_mean": 0.6710622310638428,
+   "tis_shuffled_mean": 0.5001800656318665,
+   "tis_gain": 0.17088216543197632,
+   "tis_pca_mean": 0.5231391191482544,
+   "sae_lambda": 1.0,
+   "sae_n_latents": 9216,
+   "sae_fvu": 0.0774742243524081,
+   "sae_l0_frac": 0.013597043355305989,
+   "sae_dead_frac": 0.0,
+   "concept_f1_row_sae": 0.3493717312812805,
+   "concept_f1_row_raw": 0.11028900742530823,
+   "concept_f1_row_untrained": 0.16634270548820496,
+   "n_concepts_row": 3740,
+   "concept_f1_gene_sae": 0.017212403938174248,
+   "concept_f1_gene_raw": 0.05423136427998543,
+   "concept_f1_gene_untrained": 0.03955662250518799,
+   "n_concepts_gene": 2571,
+   "readout_auroc_hidden": 0.6774986344,
+   "readout_auroc_hidden_sd": 0.007230209,
+   "readout_auroc_sae": 0.6018223002,
+   "readout_auroc_untrained": 0.6688557292,
+   "readout_auroc_random": 0.5005376266,
+   "readout_auroc_expression_control": 0.6136387004,
+   "readout_expression_control": "celltype",
+   "n_features_retained": 261,
+   "n_concepts_kept": 1223,
+   "enough_features": true,
+   "min_features": 10,
+   "retained_test_f1_mean": 0.5083094759003832,
+   "gsi_excess_sae": 0.14629672467708588,
+   "mhr_sae": 0.6153333336114883,
+   "mhr_null_sae": 0.1354866667855531,
+   "gsi_excess_raw": 0.07914279401302338,
+   "mhr_raw": 0.5170000050216913,
+   "mhr_null_raw": 0.1353266670713201,
+   "gsi_excess_genes": 0.19416499137878418,
+   "mhr_genes": 0.567666663043201,
+   "mhr_null_genes": 0.10273333352431656,
+   "gsi_excess_sae_retained": 0.15496163070201874,
+   "mhr_chance": 0.10416666666666667,
+   "mhr_k": 100,
+   "specificity_n_cells": 81187,
+   "specificity_n_populations": 20
+  }
+ }
+}

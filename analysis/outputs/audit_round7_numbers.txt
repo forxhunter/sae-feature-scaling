@@ -1,0 +1,28 @@
+entries of the frame: 330
+read in round 6: 76; in the batches of round 7: 222; audited earlier in the manuscript or set aside on title and abstract in round 6: 32
+round 7, entries with a record: 203; batches without a results file: R04 (19 entries)
+round 7, no SAE or transcoder in the full text: 180
+round 7, full text not obtained from two sources: 15
+round 7, further versions of another entry: 1
+round 7, distinct works that use an SAE: 7
+
+== round 7, protein or nucleic acid
+works that use an SAE: 7; no supervised read-out on SAE latents: 6; read-out described: 1 (code read: 0; code not public: 1); undecided: 0
+of the 0 with code read: standardization of each latent 0
+
+== round 7, other biological or chemical
+works that use an SAE: 0; no supervised read-out on SAE latents: 0; read-out described: 0 (code read: 0; code not public: 0); undecided: 0
+of the 0 with code read: standardization of each latent 0
+
+== whole frame, protein or nucleic acid (rounds 6 and 7)
+distinct works that use an SAE: 46
+no supervised read-out on SAE latents: 22
+read-out on SAE latents described: 19 (code read: 12); undecided: 5
+of the 12 with code read: standardization of each latent 4
+with the two protein studies audited earlier: 14 pipelines with code read, standardization of each latent 5, share 36%
+entries of the frame whose use of an SAE is not known: 34 (15 full text not obtained, 19 without a record)
+entries assigned to a reading in the two rounds: 298; of these read: 264
+
+entries that are further versions of another entry: 3 in round 6, 1 in round 7, 4 in all
+entries of round 7 with a second reading: 1; pipelines of round 6 with a second reading: 15
+round 7, second reading, Antifreeze peptides (not_inspectable): logistic regression on ten selected features, one of them an SAE latent; rows: pooled (mean); scaling: standardization; zenodo.org/records/21269941, data/final_model_settings.json; fitting code not released; the one SAE latent is nonzero in 689 of 719 peptides and its largest standardized value is 8.8

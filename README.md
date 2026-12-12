@@ -57,6 +57,85 @@ recovery from clipping. With 96 rows for fitting and validation the gap of the l
 L1 code under z-scoring is 1.18, against 0.39 with all rows; at 48 and 96 rows the
 convention selected on validation is less reliable than centring.
 
+An audit of works that cite the three SAE releases is in
+`outputs/audit_round6_numbers.txt`, with one record per work in
+`outputs/audit_round6_records.csv`. The citation lists were taken from the Semantic
+Scholar API on 2026-12-11 (`outputs/audit_round6_frame.csv`, 330 works). Of 14 protein or
+nucleic-acid pipelines with public code for a supervised read-out on SAE latents, five
+standardize each latent, four of them after pooling the latents over the sequence. Two
+of the pooled pipelines were re-run with the scaling varied.
+
+- Two classifiers of neuropeptide precursors on max-pooled codes
+  (`outputs/audit6_np_numbers.txt`). The published test accuracies are reproduced (mean
+  absolute difference per fold 0.03 and 0.08 percentage points). Clipping changes the
+  accuracy by at most 0.01 points. Centring in place of standardization raises the
+  accuracy of the classifier on the L1 code by 0.43 points at 320 latents and by 2.31 at
+  1,000, and changes the classifier on the Top-k code by 0.05 points or less; the
+  published difference between the two classifiers, 0.78 points, is 0.31 under centring,
+  and neither differs significantly from zero over the ten folds.
+- A classifier of enzyme subclass on mean-pooled block-60 ESMC-6B codes, all 16,384
+  latents standardized (`outputs/audit6_enz_numbers.txt`), on a data set rebuilt from
+  UniProt with the logic of the published scripts. Clipping the standardized held-out
+  values raises the top-1 accuracy by 1.17 points on average over five splits (0.62 to
+  1.75) and the macro AUROC from 0.951 to 0.973. In a post hoc split, clipping only the
+  latents that are nonzero in fewer than 1% of the training proteins gives 0.12 points
+  and clipping only the others 0.84 points. In macro AUROC the binary input of the study
+  is above its standardized magnitudes before clipping and below them after it.
+
+The protocol of the audit and the notes written before each re-run are
+`outputs/audit_round6_protocol.md`, `audit_round6_rerun_plan.md`,
+`audit_round6_rerun_stage2.md`, `audit_round6_posthoc_note.md`, `audit_round6_stage3.md`,
+`audit_round6_stage3_posthoc_note.md` and `audit_round6_stage3_posthoc_note2.md`;
+`outputs/audit_round6_outcomes.md` lists the outcomes, including the predictions that
+failed, and the departures.
+
+A second stage completed the audit and tested what the first stage had left open. Its
+plan with all predictions (`outputs/audit_round7_plan.md`), the addendum to the reading
+protocol (`audit_round7_protocol_addendum.md`) and the settings of the Boltz-1 rebuild
+(`audit_round7_boltz_note.md`) were written before the steps they describe, and a
+further note (`audit_round7_lown_note.md`) before the low-N run with every column
+clipped; `outputs/audit_round7_outcomes.md` lists the outcomes. Numbers are in
+`outputs/audit7_numbers.txt` and `outputs/audit_round7_numbers.txt`, with one row per
+prediction in `outputs/audit7_predictions.csv`.
+
+- The other 222 works of the frame were read in full text. 203 have a record
+  (`outputs/audit_round7_records.csv`): 180 name no SAE, 15 were not obtained, one is a
+  further version of another entry, and seven use an SAE. One batch of 19 has no record.
+  No further pipeline with public read-out code was found, so the counts above stand for
+  the frame, with 34 entries unclassified.
+- Enzyme-subclass classifier, 20 new splits (`outputs/audit7_enz/`). All five predictions
+  held. Clipping raises the top-1 accuracy by 1.27 points (corrected resampled t
+  interval 0.79 to 1.74; 20 of 20 splits). In macro AUROC the binary input is above the
+  standardized magnitudes in 20 of 20 splits and below the clipped magnitudes in 18.
+  The lead of the concatenated input, 1.19 points as published, is 0.05 points when both
+  scalers are fitted on the training proteins.
+- Neuropeptide classifiers at 50 to 2,000 latents (`outputs/audit7_np/`). One of
+  four predictions held. The published decline of the L1 classifier beyond 320 latents
+  is reproduced; under centring it is smaller (0.72 points at 2,000 latents against
+  4.79) and not absent, as had been predicted.
+- Gene-level concept probes of a single-cell model, one layer rebuilt from public parts
+  (`outputs/audit7_itfm/`). Both predictions held. Clipping raises the AUROC of the SAE
+  probe from 0.605 to 0.642 and changes the raw probe by less than 0.001; centring
+  gives 0.667.
+- Spatial read-out on per-spot codes (`outputs/audit7_saffron/`). The prediction held:
+  fitting the scaler in each fold and clipping change the ridge R2 by 0.0012 or less.
+- Per-residue probes of Boltz-1 on activations rebuilt from public parts
+  (`outputs/audit7_boltz/`). All three predictions held. The two reproduction criteria
+  for the raw probe at layer 47 are met: its F1 is within 0.002 of the committed value
+  for helix, strand and coil, and the mean absolute difference over the 12 SwissProt
+  concepts is 0.022. Clipping changes the F1 of the SAE probe by -0.0008 to +0.0023
+  over 90 combinations of SAE and concept. Of the 486 proteins, 485 were processed.
+  The activations (8 GB) are not in the archive; `audit7_boltz_extract.py` regenerates
+  them from alignments of the public ColabFold server.
+- Low-N fitness probes with every column clipped (`outputs/audit7_lown/`). The earlier
+  re-run (`outputs/lownsae/`) clips the rare columns only. The prediction, written when
+  that result was known, held: the mean lead of the SAE probe is 0.019 against 0.023.
+  Clipping raises the mean test Spearman of the SAE probe by 0.014 and of the dense
+  probe by 0.018, mostly at training sets of six and eight variants, where the
+  validation set is one variant and every fit uses the smallest penalty, as in the
+  published script. The published scaling of this run equals the stored values of the
+  earlier run in all 540 fits.
+
 The later runs were specified before they were started. `outputs/prereg_round3.md`,
 `outputs/prereg_round4.md` and `outputs/prereg_round5.md` hold the predictions and
 decision rules with their timestamps, and the three `outputs/prereg_round*_outcomes.md`
@@ -71,8 +150,17 @@ The repository mirrors the working tree of the analysis, so the scripts run from
 | Directory | Files | Size | Content |
 |---|---|---|---|
 | `./` | 1 | 0.0 MB | The reference module of the exploratory two-objective analysis. |
-| `analysis/` | 99 | 0.7 MB | Extraction, analysis, summary, table and figure scripts, and tests. |
-| `analysis/outputs/` | 109 | 7.6 MB | Statistical outputs: wide tables of per-assay results, the summary files from which every reported number is taken, and the outputs of the exploratory analysis. |
+| `analysis/` | 124 | 1.1 MB | Extraction, analysis, summary, table and figure scripts, and tests. |
+| `analysis/outputs/` | 133 | 7.8 MB | Statistical outputs: wide tables of per-assay results, the summary files from which every reported number is taken, and the outputs of the exploratory analysis. |
+| `analysis/outputs/audit6_enz/` | 6 | 0.1 MB | Results of the re-run of a published classifier of enzyme subclass, and the proteins of the rebuilt data set. |
+| `analysis/outputs/audit6_np/` | 6 | 0.1 MB | Per-fold results of the re-run of two published classifiers of neuropeptide precursors. |
+| `analysis/outputs/audit7_boltz/` | 10 | 0.1 MB | Per-residue probes on rebuilt Boltz-1 activations: per-concept F1, fold descriptions, the label-swap control, and length, MSA depth, peak memory and status of each protein of the evaluation set. |
+| `analysis/outputs/audit7_boltz/labels/` | 1 | 0.0 MB | Positive residues per concept of the rebuilt labels beside the committed counts. |
+| `analysis/outputs/audit7_enz/` | 2 | 0.0 MB | The enzyme-subclass classifier on 20 further splits, both poolings. |
+| `analysis/outputs/audit7_itfm/` | 6 | 0.5 MB | Gene-level concept probes of one layer of a single-cell model: per-split results, the record of the forward pass and the concepts used. |
+| `analysis/outputs/audit7_lown/` | 1 | 0.1 MB | Low-N fitness probes with the published scaling and with every column clipped. |
+| `analysis/outputs/audit7_np/` | 3 | 0.1 MB | The two neuropeptide classifiers at seven further numbers of latents, per fold. |
+| `analysis/outputs/audit7_saffron/` | 3 | 0.0 MB | Spatial read-out on per-spot codes under five scalings. |
 | `analysis/outputs/lownsae/` | 6 | 0.2 MB | Per-assay results of the re-run of a published low-N pipeline. |
 | `analysis/outputs/ss_store/` | 2 | 0.1 MB | Proteins of the secondary-structure data used by the classification probes, and the three draws. |
 | `analysis/outputs/study10/` | 84 | 0.6 MB | Per-assay probe results, one file per assay. |
@@ -138,12 +226,20 @@ python make_tables_r3.py           # tables of the 84-assay analysis -> outputs/
 python make_tables_round3.py       # tables of the round-3 runs -> outputs/tables/
 python make_tables_round4.py       # tables of the round-4 runs -> outputs/tables/
 python make_tables_round5.py       # tables of the round-5 analyses -> outputs/tables/
+python summarize_audit6.py         # re-runs of published classifiers -> outputs/audit6_np_numbers.txt, audit6_enz_numbers.txt
+python make_tables_round6.py       # tables of the audit and the re-run -> outputs/tables/
+python audit7_records.py           # counts of the whole frame -> outputs/audit_round7_numbers.txt
+python summarize_audit7.py         # second audit stage -> outputs/audit7_numbers.txt, audit7_predictions.csv
+python make_tables_round7.py       # tables of the second audit stage -> outputs/tables/
+python make_fig_pipelines.py       # figure of the re-run pipelines -> outputs/
 python make_figures_r3.py          # figures -> outputs/
 python make_figure_released.py     # figure of the ten released codes
 python make_figure_residue.py      # figure of the classification probes
 python test_scaling_primitives.py  # scaling conventions against direct computation
 python test_round3.py              # helpers of the round-3 runs, each with a control
 python test_round5.py              # helpers of the round-5 runs, each with a control
+python test_audit6.py              # ranking and scaling of the re-run against the published code
+python test_audit7.py              # helpers and decision rules of the second audit stage, each with a control
 python synthetic_demo.py           # the effect in a design with no protein model
 ```
 
@@ -169,6 +265,32 @@ per-residue classification probes on the store written by `extract_esm2_ss.py`
 `study27_magnitude.py` clips the standardized values of the L1 codes by frequency and
 magnitude of the latents, and `study28_size_curve.py` repeats the probes with 48 to 384
 rows.
+`audit6_np_embed.py` and `audit6_np_embed_l60.py` compute the max-pooled codes of the
+sequences of `akulikova64/neuropeptide_SAE_project` (commit `d6c9bc8`) from a clone of
+that repository, `audit6_np_probe.py` fits its two classifiers under four scalings,
+`audit6_np_posthoc.py` holds the post hoc analysis, and `audit6_np_converged.py` repeats
+the fits with a tight solver tolerance. `audit6_enz_fetch.py` rebuilds the data set of
+`YueHuLab/esmc-sae-enzyme-function` (commit `3438608`) from UniProt, `audit6_enz_embed.py`
+computes its mean-pooled codes, and `audit6_enz_probe.py` fits its classifier under five
+scalings. `audit6_records.py` documents how
+the records of the audit were assembled; without the records of the first reading, which
+are not in this repository, it recomputes `outputs/audit_round6_numbers.txt` from
+`outputs/audit_round6_records.csv` and the frame.
+`audit7_records.py` does the same for the second reading. `audit7_enz_confirm.py` fits
+the enzyme classifier on 20 further splits and `audit7_np_grid.py` the neuropeptide
+classifiers at further numbers of latents; both read the pooled codes written by the
+`audit6_*_embed.py` scripts. `audit7_itfm.py` rebuilds the gene-level read-out of
+`maiziezhoulab/interpreTFM` (commit `cbfd673`) for one layer from the public model, SAE
+and CosMx data, `audit7_lown_clip.py` repeats the splits of `study18_lownsae.py` on the
+representations that script stores, and `audit7_saffron.py` refits the read-out of `chitra-lab/SAFFRON`
+(commit `c11c6d1`) on the features committed there. `audit7_boltz_extract.py` retrieves
+MSAs from the public ColabFold server and stores Boltz-1 trunk activations (it needs the
+`boltz` package, version 2.2.1, and a GPU), `audit7_boltz_labels.py` rebuilds the labels
+from UniProt and AlphaFold DB, and `audit7_boltz_probe.py` encodes the activations with
+the public SAE checkpoints (`evolve-away/Boltz1-SAEs-L2`) and fits the probes of
+`EvolvereLabs/Boltz-interp` (commit `3f99955`). The code of these repositories was read
+and re-implemented, not executed. Sequences, MSAs, activations, model weights and
+downloaded data sets are not in this repository; the scripts regenerate them.
 `run_round3_*.sh`, `run_round4_*.sh` and `run_round5_cpu.sh` are the job chains as they were run; they call a
 local job queue (`gpuq`) and are kept as a record. These scripts, the
 `extract_*.py` scripts and `revision_numbers.py` read representation stores, which are

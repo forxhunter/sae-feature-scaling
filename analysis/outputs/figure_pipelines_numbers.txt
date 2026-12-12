@@ -1,0 +1,8 @@
+pipeline | published | re-run with the published scaling | clipping: mean (min to max) | centring: mean (min to max) | prediction for clipping
+Gene-level concept probes [gene means of $L_1$ latents; AUROC, 5 splits] | 0.6200 | 0.6055 | +0.0363 (+0.0267 to +0.0428) | +0.0615 (+0.0428 to +0.0775) | held
+Low-$N$ fitness probes [mean-pooled Top-$k$ code; Spearman $\rho$, 30 cells] | none | 0.4355 | +0.0143 (-0.0302 to +0.0951) | -0.0086 (-0.0826 to +0.0492) | held
+Enzyme subclass [mean-pooled Top-$k$ code; top-1 accuracy, 20 splits] | 0.8337 | 0.8313 | +0.0127 (+0.0072 to +0.0226) | +0.0028 (-0.0093 to +0.0257) | held
+Spatial read-out [per-spot Batch Top-$k$ code; $R^2$, 10 seeds] | none | 0.9606 | +0.0008 (+0.0006 to +0.0012) | +0.0045 (+0.0038 to +0.0053) | held
+Neuropeptide classifier, $L_1$ code [max-pooled, 320 latents; accuracy, 10 folds] | 0.9198 | 0.9197 | +0.0000 (-0.0001 to +0.0003) | +0.0043 (-0.0018 to +0.0154) | held
+Structure-model probes [per-residue Top-$k$ code, layer 47; $F_1$, 3 concepts, 3 SAEs] | 0.8590 | 0.8588 | +0.0000 (-0.0001 to +0.0001) | -0.0000 (-0.0005 to +0.0004) | held
+Neuropeptide classifier, Top-$k$ code [max-pooled, 540 latents; accuracy, 10 folds] | 0.9276 | 0.9276 | -0.0000 (-0.0002 to +0.0001) | -0.0005 (-0.0033 to +0.0008) | none written

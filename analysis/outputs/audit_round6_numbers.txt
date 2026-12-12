@@ -1,0 +1,29 @@
+works in the frame: 330
+keyword screen: 80 with an SAE term in title or abstract, 228 without, 22 without an abstract in the index
+of the 80: 2 already audited in the manuscript, 30 on models that are not of biological sequences, structures, cells or molecules (not read), 39 on protein or nucleic-acid models, 9 on single-cell, spatial or chemical models
+works without an SAE term in title or abstract read in full text: 28
+works read: 76
+works of the frame neither read, nor audited earlier, nor set aside on title and abstract: 222
+second reading of the code at the location given: all 15 pipelines with code read; classifications changed: 0
+
+== protein or nucleic acid
+entries read: 67; duplicates: 3; no SAE: 25; distinct works that use an SAE: 39
+no supervised read-out on SAE latents: 16
+read-out on SAE latents described: 18 (code read: 12; code not public: 6); undecided: 5
+of the 12 with code read: standardization of each latent 4 (Enzyme function, Boltz-1 probing, Neuropeptide classifier, ProtGPT2 collapse); another scaling 2; no scaling 6
+standardization of latents that are not pooled over the sequence: 1 (Boltz-1 probing)
+standardization followed by a linear or logistic model: 3
+
+== other biological or chemical
+entries read: 9; duplicates: 0; no SAE: 0; distinct works that use an SAE: 9
+no supervised read-out on SAE latents: 2
+read-out on SAE latents described: 6 (code read: 3; code not public: 3); undecided: 1
+of the 3 with code read: standardization of each latent 2 (interpreTFM, SAFFRON); another scaling 1; no scaling 0
+standardization of latents that are not pooled over the sequence: 1 (SAFFRON)
+standardization followed by a linear or logistic model: 2
+
+== with the two protein studies of the frame audited earlier (InterProt: no scaling; low-N SAE probes: standardization, pooled)
+pipelines with code read: 14; standardization of each latent: 5; share 36%
+read-outs outside the types listed in the protocol: 3 (Hidden State Genomics: convolutional network, MotifAE: one gate per latent, BiRNA-BERT: k nearest neighbours); scaling of these: none
+without them: 9 pipelines with code read, standardization of each latent 4; with the two studies audited earlier: 11 pipelines, standardization of each latent 5
+works of the frame without an abstract in the index that were not read: 16

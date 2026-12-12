@@ -1,0 +1,165 @@
+sequences: 69098; positives 35483; negatives 33615
+
+#### InterPLM layer 18 (ESM-2 650M), L1 code
+folds: 10; sequences: 69098; fitting sequences per fold: 58838 to 63608
+all 10,240 latents, over folds: nonzero in fewer than 1% of the fitting sequences 49 to 58; nonzero in at most ten 14 to 15; never nonzero 14 to 14
+published N with the highest validation accuracy, by fold: [130, 245, 210, 100, 260, 110, 100, 150, 160, 205]
+
+== N = 50 (median number of latents 50)
+published mean test accuracy 90.52; re-run with the published scaling 90.52; mean |difference| per fold 0.00, largest 0.00
+mean test AUROC with the published scaling 0.9533
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 22799
+held-out values outside the fitting range: 119 of 69098 sequences x latents (0.0034%); largest |standardized held-out value| 52.2
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 90.52; std_clip - std: mean +0.004 points (range +0.00 to +0.02; folds changed 3 of 10, higher in 3); AUROC +0.0000
+center: mean test accuracy 90.66; center - std: mean +0.145 points (range -0.45 to +0.55; folds changed 9 of 10, higher in 6); AUROC +0.0020
+none: mean test accuracy 90.69; none - std: mean +0.174 points (range -0.43 to +0.62; folds changed 8 of 10, higher in 6); AUROC +0.0018
+
+== N = 320 (median number of latents 320)
+published mean test accuracy 91.99; re-run with the published scaling 91.97; mean |difference| per fold 0.03, largest 0.11
+mean test AUROC with the published scaling 0.9774
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 19987
+held-out values outside the fitting range: 475 of 69098 sequences x latents (0.0021%); largest |standardized held-out value| 98.2
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 91.97; std_clip - std: mean +0.003 points (range -0.01 to +0.03; folds changed 3 of 10, higher in 2); AUROC +0.0001
+center: mean test accuracy 92.40; center - std: mean +0.429 points (range -0.18 to +1.54; folds changed 9 of 10, higher in 8); AUROC +0.0008
+none: mean test accuracy 92.43; none - std: mean +0.462 points (range -0.15 to +1.77; folds changed 10 of 10, higher in 9); AUROC +0.0011
+
+== N = 1000 (median number of latents 1000)
+published mean test accuracy 90.02; re-run with the published scaling 90.01; mean |difference| per fold 0.03, largest 0.10
+mean test AUROC with the published scaling 0.9640
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 18421
+held-out values outside the fitting range: 1576 of 69098 sequences x latents (0.0023%); largest |standardized held-out value| 98.2
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 90.02; std_clip - std: mean +0.010 points (range -0.02 to +0.04; folds changed 6 of 10, higher in 5); AUROC -0.0001
+center: mean test accuracy 92.32; center - std: mean +2.310 points (range +0.69 to +5.16; folds changed 10 of 10, higher in 10); AUROC +0.0112
+none: mean test accuracy 92.39; none - std: mean +2.378 points (range +0.72 to +5.45; folds changed 10 of 10, higher in 10); AUROC +0.0108
+
+== N = selected (median number of latents 155)
+published mean test accuracy 91.16; re-run with the published scaling 91.15; mean |difference| per fold 0.01, largest 0.05
+mean test AUROC with the published scaling 0.9626
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 22799
+held-out values outside the fitting range: 287 of 69098 sequences x latents (0.0025%); largest |standardized held-out value| 80.5
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 91.16; std_clip - std: mean +0.008 points (range +0.00 to +0.02; folds changed 5 of 10, higher in 5); AUROC +0.0001
+center: mean test accuracy 91.32; center - std: mean +0.162 points (range -0.64 to +1.68; folds changed 10 of 10, higher in 5); AUROC +0.0067
+none: mean test accuracy 91.34; none - std: mean +0.181 points (range -0.57 to +1.67; folds changed 10 of 10, higher in 6); AUROC +0.0069
+
+#### ESMC-6B layer 60, Top-k code
+folds: 10; sequences: 69098; fitting sequences per fold: 58838 to 63608
+all 16,384 latents, over folds: nonzero in fewer than 1% of the fitting sequences 7015 to 7369; nonzero in at most ten 3 to 5; never nonzero 0 to 0
+published N with the highest validation accuracy, by fold: [440, 90, 500, 625, 520, 115, 305, 540, 90, 160]
+
+== N = 50 (median number of latents 50)
+published mean test accuracy 91.96; re-run with the published scaling 91.93; mean |difference| per fold 0.04, largest 0.13
+mean test AUROC with the published scaling 0.9637
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 22344
+held-out values outside the fitting range: 88 of 69098 sequences x latents (0.0025%); largest |standardized held-out value| 12.8
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 91.93; std_clip - std: mean +0.000 points (range +0.00 to +0.00; folds changed 0 of 10, higher in 0); AUROC +0.0000
+center: mean test accuracy 91.93; center - std: mean +0.005 points (range -0.04 to +0.12; folds changed 6 of 10, higher in 2); AUROC -0.0001
+none: mean test accuracy 91.93; none - std: mean +0.007 points (range -0.05 to +0.13; folds changed 8 of 10, higher in 4); AUROC -0.0000
+
+== N = 320 (median number of latents 320)
+published mean test accuracy 92.02; re-run with the published scaling 92.11; mean |difference| per fold 0.10, largest 0.54
+mean test AUROC with the published scaling 0.9670
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 16835
+held-out values outside the fitting range: 571 of 69098 sequences x latents (0.0026%); largest |standardized held-out value| 18.1
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 92.11; std_clip - std: mean +0.003 points (range +0.00 to +0.01; folds changed 2 of 10, higher in 2); AUROC +0.0004
+center: mean test accuracy 92.12; center - std: mean +0.017 points (range -0.09 to +0.13; folds changed 8 of 10, higher in 5); AUROC -0.0004
+none: mean test accuracy 92.10; none - std: mean -0.010 points (range -0.13 to +0.12; folds changed 10 of 10, higher in 5); AUROC -0.0002
+
+== N = 540 (median number of latents 540)
+published mean test accuracy 92.76; re-run with the published scaling 92.76; mean |difference| per fold 0.08, largest 0.36
+mean test AUROC with the published scaling 0.9652
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 14483
+held-out values outside the fitting range: 1160 of 69098 sequences x latents (0.0031%); largest |standardized held-out value| 18.1
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 92.76; std_clip - std: mean -0.000 points (range -0.02 to +0.01; folds changed 2 of 10, higher in 1); AUROC +0.0001
+center: mean test accuracy 92.71; center - std: mean -0.051 points (range -0.33 to +0.08; folds changed 10 of 10, higher in 3); AUROC -0.0003
+none: mean test accuracy 92.69; none - std: mean -0.070 points (range -0.40 to +0.07; folds changed 10 of 10, higher in 2); AUROC -0.0002
+
+== N = 1000 (median number of latents 1000)
+published mean test accuracy 91.65; re-run with the published scaling 91.68; mean |difference| per fold 0.16, largest 0.72
+mean test AUROC with the published scaling 0.9732
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 8735
+held-out values outside the fitting range: 1770 of 69098 sequences x latents (0.0026%); largest |standardized held-out value| 29.2
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 91.68; std_clip - std: mean +0.002 points (range +0.00 to +0.02; folds changed 1 of 10, higher in 1); AUROC +0.0003
+center: mean test accuracy 91.69; center - std: mean +0.012 points (range -0.16 to +0.19; folds changed 10 of 10, higher in 7); AUROC -0.0005
+none: mean test accuracy 91.59; none - std: mean -0.084 points (range -0.37 to +0.48; folds changed 10 of 10, higher in 3); AUROC +0.0003
+
+== N = selected (median number of latents 372)
+published mean test accuracy 92.24; re-run with the published scaling 92.23; mean |difference| per fold 0.11, largest 0.36
+mean test AUROC with the published scaling 0.9660
+selected latents nonzero in fewer than 1% of the fitting sequences: median 0, largest 0; nonzero in at most ten: largest 0; smallest number of fitting sequences with a nonzero value 16736
+held-out values outside the fitting range: 496 of 69098 sequences x latents (0.0023%); largest |standardized held-out value| 18.1
+fits that reached 3,000 iterations: 0
+std_clip: mean test accuracy 92.23; std_clip - std: mean +0.003 points (range +0.00 to +0.02; folds changed 2 of 10, higher in 2); AUROC +0.0000
+center: mean test accuracy 92.22; center - std: mean -0.010 points (range -0.11 to +0.10; folds changed 9 of 10, higher in 3); AUROC +0.0003
+none: mean test accuracy 92.21; none - std: mean -0.021 points (range -0.13 to +0.07; folds changed 9 of 10, higher in 2); AUROC +0.0001
+
+#### Layer 60 with 540 latents minus layer 18 with 320 latents, test accuracy, paired over folds
+published: layer 18 91.99, layer 60 92.76, difference +0.78 points (SD over folds 1.81; layer 60 higher in 6 of 10 folds; paired t test p = 0.21, Wilcoxon p = 0.38)
+published scaling: layer 18 91.97, layer 60 92.76, difference +0.79 points (SD over folds 1.81; layer 60 higher in 6 of 10 folds; paired t test p = 0.20, Wilcoxon p = 0.38)
+clipped: layer 18 91.97, layer 60 92.76, difference +0.78 points (SD over folds 1.81; layer 60 higher in 6 of 10 folds; paired t test p = 0.20, Wilcoxon p = 0.38); change of the difference against the published scaling -0.00 (range -0.03 to +0.01; lower in 2 of 10 folds)
+centred: layer 18 92.40, layer 60 92.71, difference +0.31 points (SD over folds 2.07; layer 60 higher in 4 of 10 folds; paired t test p = 0.65, Wilcoxon p = 0.85); change of the difference against the published scaling -0.48 (range -1.61 to +0.15; lower in 9 of 10 folds)
+unscaled: layer 18 92.43, layer 60 92.69, difference +0.25 points (SD over folds 2.12; layer 60 higher in 5 of 10 folds; paired t test p = 0.71, Wilcoxon p = 0.85); change of the difference against the published scaling -0.53 (range -1.82 to +0.09; lower in 9 of 10 folds)
+
+#### Layer 60 minus layer 18, both with 1,000 latents (not listed in the plan)
+published scaling: layer 18 90.01, layer 60 91.68, difference +1.66 points (SD over folds 2.52; layer 60 higher in 7 of 10 folds; paired t test p = 0.07, Wilcoxon p = 0.11)
+clipped: layer 18 90.02, layer 60 91.68, difference +1.65 points (SD over folds 2.52; layer 60 higher in 6 of 10 folds; paired t test p = 0.07, Wilcoxon p = 0.11)
+centred: layer 18 92.32, layer 60 91.69, difference -0.63 points (SD over folds 2.34; layer 60 higher in 4 of 10 folds; paired t test p = 0.41, Wilcoxon p = 0.49)
+unscaled: layer 18 92.39, layer 60 91.59, difference -0.80 points (SD over folds 2.31; layer 60 higher in 4 of 10 folds; paired t test p = 0.30, Wilcoxon p = 0.43)
+
+#### Layer 18: test accuracy with 320 latents minus test accuracy with 1,000 latents, paired over folds
+published: +1.97 points (320 higher in 8 of 10 folds)
+published scaling: +1.96 points (range -0.07 to +4.97; 320 higher in 8 of 10 folds)
+clipped: +1.95 points (range -0.11 to +4.94; 320 higher in 8 of 10 folds)
+centred: +0.07 points (range -0.95 to +1.88; 320 higher in 4 of 10 folds)
+unscaled: +0.04 points (range -1.02 to +1.60; 320 higher in 4 of 10 folds)
+published scaling, solver tolerance 1e-8: +1.94 points (320 higher in 8 of 10 folds)
+centred, solver tolerance 1e-8: +0.04 points (320 higher in 4 of 10 folds)
+
+#### Post hoc: one common divisor in place of per-latent standardization (audit6_np_posthoc.py)
+layer 18, 320 latents: fitting SD of the selected latents, mean over folds of the median 0.066 (10th and 90th percentile 0.020 and 0.167); test accuracy published scaling 91.97, common divisor 92.01, centred 92.40; training accuracy 96.96, 96.95, 96.66; common divisor minus published scaling +0.03 (largest |difference| in a fold 0.34); common divisor minus centred -0.39
+layer 18, 1000 latents: fitting SD of the selected latents, mean over folds of the median 0.071 (10th and 90th percentile 0.021 and 0.144); test accuracy published scaling 90.01, common divisor 90.08, centred 92.32; training accuracy 97.99, 97.99, 97.67; common divisor minus published scaling +0.07 (largest |difference| in a fold 0.33); common divisor minus centred -2.24
+layer 60, 540 latents: fitting SD of the selected latents, mean over folds of the median 1.828 (10th and 90th percentile 1.265 and 3.294); test accuracy published scaling 92.76, common divisor 92.74, centred 92.71; training accuracy 98.00, 98.00, 98.00; common divisor minus published scaling -0.02 (largest |difference| in a fold 0.14); common divisor minus centred +0.03
+layer 60, 1000 latents: fitting SD of the selected latents, mean over folds of the median 1.668 (10th and 90th percentile 1.092 and 2.893); test accuracy published scaling 91.68, common divisor 91.72, centred 91.69; training accuracy 98.46, 98.46, 98.46; common divisor minus published scaling +0.05 (largest |difference| in a fold 0.22); common divisor minus centred +0.03
+
+#### Solver tolerance 1e-8 in place of the default 1e-4 (audit6_np_converged.py)
+layer 18, 320 latents
+  published scaling: mean test accuracy 91.96, iterations 287 to 315; at the published tolerance 91.97, iterations 75 to 93; largest |change| of a fold 0.15
+  clipped: mean test accuracy 91.96, iterations 287 to 315; at the published tolerance 91.97, iterations 75 to 93; largest |change| of a fold 0.15; minus published scaling +0.003 (range -0.01 to +0.03; higher in 2 of 10 folds)
+  centred: mean test accuracy 92.45, iterations 211 to 233; at the published tolerance 92.40, iterations 43 to 55; largest |change| of a fold 0.84; minus published scaling +0.487 (range +0.04 to +1.08; higher in 10 of 10 folds)
+  unscaled: mean test accuracy 92.45, iterations 282 to 366; at the published tolerance 92.43, iterations 49 to 76; largest |change| of a fold 0.80; minus published scaling +0.487 (range +0.04 to +1.08; higher in 10 of 10 folds)
+  common divisor: mean test accuracy 91.99, iterations 915 to 1059; minus published scaling +0.031 (range -0.03 to +0.12; higher in 6 of 10 folds)
+layer 18, 1000 latents
+  published scaling: mean test accuracy 90.02, iterations 582 to 668; at the published tolerance 90.01, iterations 116 to 147; largest |change| of a fold 0.31
+  clipped: mean test accuracy 90.03, iterations 582 to 668; at the published tolerance 90.02, iterations 116 to 147; largest |change| of a fold 0.33; minus published scaling +0.013 (range -0.02 to +0.04; higher in 6 of 10 folds)
+  centred: mean test accuracy 92.41, iterations 232 to 252; at the published tolerance 92.32, iterations 47 to 62; largest |change| of a fold 0.76; minus published scaling +2.386 (range +0.69 to +5.61; higher in 10 of 10 folds)
+  unscaled: mean test accuracy 92.41, iterations 378 to 466; at the published tolerance 92.39, iterations 62 to 93; largest |change| of a fold 0.48; minus published scaling +2.386 (range +0.69 to +5.61; higher in 10 of 10 folds)
+  common divisor: mean test accuracy 90.09, iterations 1451 to 1682; minus published scaling +0.070 (range -0.02 to +0.19; higher in 8 of 10 folds)
+layer 60, 540 latents
+  published scaling: mean test accuracy 92.74, iterations 555 to 625; at the published tolerance 92.76, iterations 121 to 145; largest |change| of a fold 0.12
+  clipped: mean test accuracy 92.74, iterations 555 to 625; at the published tolerance 92.76, iterations 121 to 145; largest |change| of a fold 0.12; minus published scaling -0.002 (range -0.02 to +0.01; higher in 1 of 10 folds)
+  centred: mean test accuracy 92.70, iterations 447 to 482; at the published tolerance 92.71, iterations 152 to 172; largest |change| of a fold 0.16; minus published scaling -0.047 (range -0.10 to -0.01; higher in 0 of 10 folds)
+  unscaled: mean test accuracy 92.70, iterations 1966 to 2877; at the published tolerance 92.69, iterations 853 to 973; largest |change| of a fold 0.24; minus published scaling -0.047 (range -0.10 to -0.01; higher in 0 of 10 folds)
+  common divisor: mean test accuracy 92.71, iterations 444 to 482; minus published scaling -0.035 (range -0.15 to +0.01; higher in 2 of 10 folds)
+layer 60, 1000 latents
+  published scaling: mean test accuracy 91.73, iterations 809 to 874; at the published tolerance 91.68, iterations 149 to 180; largest |change| of a fold 0.19
+  clipped: mean test accuracy 91.73, iterations 809 to 874; at the published tolerance 91.68, iterations 149 to 180; largest |change| of a fold 0.19; minus published scaling +0.000 (range -0.01 to +0.02; higher in 1 of 10 folds)
+  centred: mean test accuracy 91.65, iterations 688 to 778; at the published tolerance 91.69, iterations 213 to 253; largest |change| of a fold 0.13; minus published scaling -0.077 (range -0.13 to +0.01; higher in 1 of 10 folds)
+  unscaled: mean test accuracy 91.65, iterations 2765 to 4731; at the published tolerance 91.59, iterations 450 to 563; largest |change| of a fold 0.36; minus published scaling -0.077 (range -0.13 to +0.01; higher in 1 of 10 folds)
+  common divisor: mean test accuracy 91.72, iterations 689 to 768; minus published scaling -0.009 (range -0.05 to +0.04; higher in 2 of 10 folds)
+layer 60 with 540 latents minus layer 18 with 320
+  published scaling: layer 18 91.96, layer 60 92.74, difference +0.78 points (SD over folds 1.86; layer 60 higher in 6 of 10 folds; paired t test p = 0.22)
+  clipped: layer 18 91.96, layer 60 92.74, difference +0.78 points (SD over folds 1.85; layer 60 higher in 6 of 10 folds; paired t test p = 0.22)
+  centred: layer 18 92.45, layer 60 92.70, difference +0.25 points (SD over folds 2.08; layer 60 higher in 4 of 10 folds; paired t test p = 0.72)
+  unscaled: layer 18 92.45, layer 60 92.70, difference +0.25 points (SD over folds 2.08; layer 60 higher in 4 of 10 folds; paired t test p = 0.72)
+layer 60 minus layer 18, both with 1,000 latents (not listed in the plan)
+  published scaling: layer 18 90.02, layer 60 91.73, difference +1.71 points (SD over folds 2.46; layer 60 higher in 7 of 10 folds; paired t test p = 0.06)
+  clipped: layer 18 90.03, layer 60 91.73, difference +1.69 points (SD over folds 2.45; layer 60 higher in 7 of 10 folds; paired t test p = 0.06)
+  centred: layer 18 92.41, layer 60 91.65, difference -0.76 points (SD over folds 2.32; layer 60 higher in 3 of 10 folds; paired t test p = 0.33)
+  unscaled: layer 18 92.41, layer 60 91.65, difference -0.76 points (SD over folds 2.32; layer 60 higher in 3 of 10 folds; paired t test p = 0.33)
